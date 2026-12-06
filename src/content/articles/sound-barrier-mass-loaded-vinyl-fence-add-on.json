@@ -1,0 +1,157 @@
+{
+  "slug": "sound-barrier-mass-loaded-vinyl-fence-add-on",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/sound-barrier-mass-loaded-vinyl-fence-add-on/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mass loaded vinyl fence soundproofing cost",
+  "title": "Adding Mass-Loaded Vinyl (MLV) to a Cedar Fence: Decibel Drop vs. Cost",
+  "seoTitle": "Mass Loaded Vinyl Fence Soundproofing Cost: dB Drop & Math",
+  "metaDescription": "Mass-loaded vinyl (MLV) fence soundproofing adds $24–$45/LF to a 6-ft cedar fence for a 6–10 dB drop. See post weight math and run our fence calculator.",
+  "excerpt": "Adding 1-lb/sq-ft exterior mass-loaded vinyl (MLV) to a 6-foot cedar privacy fence costs $24 to $45 per linear foot installed, turning a standard 100-LF road-facing run into a $2,400 to $4,500 acoustic upgrade. Here is the realistic decibel reduction, structural post load, and installation math.",
+  "quickAnswer": "The cost for mass-loaded vinyl (MLV) fence soundproofing runs $24 to $45 per linear foot (LF) installed—or $16 to $26 per LF in materials alone ($1,600 to $2,600 for a 100-LF, 6-foot-tall road-facing run). Properly sealed from the bottom kickboard to the top cap with zero air gaps, exterior UV-grade MLV cuts perceived traffic or AC-condenser noise by 6 to 10 dB (roughly a 40% to 50% reduction in perceived loudness), provided your posts are upgraded to carry the extra 60+ lbs per 8-foot section.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic construction progress shot of an acoustic residential cedar privacy fence in a US suburb, showing dark charcoal 1-lb mass-loaded vinyl acoustic membrane stapled and battened across horizontal cedar rails before the outer board-on-board cedar pickets are installed, natural overcast daylight, sharp framing detail, zero text or watermarks.",
+    "alt": "Charcoal mass-loaded vinyl acoustic membrane mounted on cedar fence rails during installation"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mass-Loaded Vinyl (MLV) Fence Cost Breakdown per Linear Foot"
+    },
+    {
+      "type": "p",
+      "text": "Standard 1x6 Western Red Cedar pickets have tiny shrinkage gaps between boards that let high-frequency traffic, barking dogs, and lawn-equipment noise pass straight through. Mass-loaded vinyl (MLV) is a dense, flexible 1/8-inch-thick barrier—typically weighing 1 lb per square foot (1-lb/sf)—made from barium sulfate or calcium carbonate suspended in UV-stabilized PVC. For a 6-foot-tall fence, every linear foot requires 6 square feet of MLV, adding 6 lbs per LF."
+    },
+    {
+      "type": "table",
+      "caption": "Acoustic Cedar Fence Upgrade Cost Breakdown (100 LF Road-Facing Run, 6-ft Tall)",
+      "headers": [
+        "Acoustic Layer / Scope",
+        "Material Cost / LF",
+        "Pro Labor / LF",
+        "Total Cost / LF",
+        "100 LF Total",
+        "Expected Acoustic Gain"
+      ],
+      "rows": [
+        [
+          "1-lb/sf Exterior UV-Grade MLV (DIY Roll + Cap Nails)",
+          "$16 – $24",
+          "$0 (DIY)",
+          "$16 – $24",
+          "$1,600 – $2,400",
+          "6 – 8 dB (if air-sealed)"
+        ],
+        [
+          "1-lb/sf MLV + Second Cedar Layer (Double-Sided)",
+          "$26 – $36",
+          "$10 – $18",
+          "$36 – $54",
+          "$3,600 – $5,400",
+          "8 – 11 dB (STC ~26–29)"
+        ],
+        [
+          "2-lb/sf Heavy MLV + Steel Posts + Rot Board",
+          "$34 – $46",
+          "$14 – $24",
+          "$48 – $70",
+          "$4,800 – $7,000",
+          "10 – 13 dB (best for 8-ft)"
+        ],
+        [
+          "Board-on-Board Cedar Only (No MLV Baseline)",
+          "$6 – $9 extra",
+          "$4 – $6 extra",
+          "$10 – $15 extra",
+          "$1,000 – $1,500",
+          "2 – 4 dB (blocks direct line)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Realistic Decibel Drop: Why Height and Air Gaps Matter More Than Thickness"
+    },
+    {
+      "type": "p",
+      "text": "Sound waves diffract over the top of a 6-foot fence and leak underneath any 2-inch grass-trimmer gap at the bottom. Even if you hang 1-lb/sf MLV rated at STC 26–27 in a lab, an unsealed 2-inch gap under the fence can cut your real-world yard attenuation in half. To get a true 6 to 10 dB drop (which the human ear perceives as roughly half as loud), you must bury or pin a pressure-treated 2x6 or 2x8 rot-board kickplate tight to the soil and overlap MLV seams by 2 inches with exterior acoustic seam tape."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "6-Foot vs. 8-Foot Height Limits Acoustic Performance",
+      "text": "If the noise source is an elevated highway or second-story AC unit, a 6-foot MLV fence cannot break the direct line-of-sight acoustic wave. Check if your city allows an 8-foot variance on arterial roads before spending $3,000+ on MLV."
+    },
+    {
+      "type": "h2",
+      "text": "Structural Post Upgrades Required for Heavy MLV Walls"
+    },
+    {
+      "type": "p",
+      "text": "An 8-foot section of 6-foot-tall 1-lb/sf MLV weighs 48 lbs on its own—plus another 90 to 120 lbs if you sandwich it between two layers of cedar pickets (good-neighbor acoustic style). Standard 4x4 wood posts spaced 8 feet apart will bow or rot prematurely under that sustained dead load and zero-airflow wind resistance. For new acoustic builds, switch to 2-3/8-inch galvanized steel pipe posts set 36 inches deep in concrete, clamping your 2x4 cedar rails directly to the steel pipe with 12-gauge ZMAX galvanized steel pipe-to-2x4 rail tie brackets."
+    },
+    {
+      "type": "p",
+      "text": "If you are building with heavy timber 4x4 or 6x6 wood posts, capping every post with marine cast-aluminum pyramid caps or solid copper-and-cedar pyramid caps sheds rainwater away from the top end grain, preventing top-down checking that loosens rail screws on heavy acoustic panels."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Installation on an Existing or New Cedar Fence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Seal the ground line with a rot board",
+          "text": "Install a ground-contact 2x6 pressure-treated kickboard along the base of the fence so there is zero air gap between the soil and the bottom of the MLV."
+        },
+        {
+          "name": "Hang MLV vertically or horizontally with cap fasteners",
+          "text": "Unroll 4-ft or 4.5-ft wide UV-grade MLV across the rails, overlapping seams by 2 inches. Fasten every 6 inches along top, middle, and bottom rails using 1-inch plastic-cap roofing nails or stainless fender-washer screws so the heavy vinyl doesn't tear under its own weight."
+        },
+        {
+          "name": "Tape seams and clamp with batten strips",
+          "text": "Seal every vertical seam with exterior foil or PVC acoustic tape, then sandwich the membrane behind 1x2 cedar batten strips or a second layer of cedar pickets for UV protection and curb appeal."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Pricing a road-facing acoustic fence? Calculate your base cedar framing, steel posts, and concrete bags in our Fence Cost Calculator or Material & Post Takeoff Calculator before adding MLV rolls."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I staple mass-loaded vinyl onto an existing cedar fence without removing pickets?",
+      "a": "Yes. You can fasten exterior UV-grade MLV across the inside face of your existing rails and posts, then cover it with thin 1x2 cedar batten strips or a second row of 1x6 pickets so you don't stare at a black vinyl sheet."
+    },
+    {
+      "q": "Will regular interior-grade MLV survive outdoors on a fence?",
+      "a": "No. Standard indoor wall MLV lacks UV inhibitors and becomes brittle, cracks, and chalks within 12 to 24 months of direct sunlight. Always buy exterior UV-stabilized MLV or fully sandwich it between two layers of cedar."
+    },
+    {
+      "q": "How much does MLV reduce highway traffic noise?",
+      "a": "On a well-sealed 6-foot to 8-foot fence within 15 to 30 feet of the noise source, 1-lb/sf MLV typically delivers a 6 to 10 dB reduction—enough to turn jarring tire roar into softer background hum, though low-frequency diesel rumble will still carry over the top."
+    },
+    {
+      "q": "Do I need thicker concrete footings for an MLV sound fence?",
+      "a": "Yes. Because MLV eliminates all wind gaps and adds 6 to 12 lbs per linear foot of wall weight, bury posts at least 30 to 36 inches deep (1/3 of above-ground height plus frost allowance) using two to three 80-lb bags of concrete ($7.25/bag) per post."
+    }
+  ],
+  "amazonProductIds": [
+    "pyramid-black-aluminum-4x4-post-caps-12pk",
+    "solid-copper-4x4-pyramid-post-caps",
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/stepped-fence-gap-fill-and-kickboard-cost/",
+    "/gate-grading-removal-and-add-on-costs/clearing-trees-stumps-and-brush-for-fence-line/",
+    "/gate-hardware-latches-hinges-and-openers/best-automatic-gate-safety-photo-eyes/"
+  ]
+}

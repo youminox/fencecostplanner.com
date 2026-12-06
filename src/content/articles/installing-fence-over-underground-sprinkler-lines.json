@@ -1,0 +1,169 @@
+{
+  "slug": "installing-fence-over-underground-sprinkler-lines",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/installing-fence-over-underground-sprinkler-lines/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence installation with irrigation sprinklers",
+  "title": "Building a Fence Over Underground Sprinkler Lines: Re-Routing & Hand Digging",
+  "seoTitle": "Fence Installation Over Sprinkler Lines: 2026 Hand-Dig & Reroute Costs",
+  "metaDescription": "Installing a fence over sprinkler lines adds $2.50–$6/LF for hand digging or $150–$450 per zone reroute. Learn 811 limits, PVC sleeve tricks, and takeoff math.",
+  "excerpt": "Power augers shred shallow PVC irrigation mains and lateral lines in seconds. Learn what hand-digging surcharges, sprinkler head relocations, and zone re-routing add to your fence estimate before crew arrival.",
+  "quickAnswer": "Building a fence over underground sprinkler lines adds $2.50 to $6.00 per linear foot for careful hand-digging ($375 to $900 on a 150-LF run) plus $150 to $450 per irrigation zone if lateral pipes or pop-up heads must be capped or re-routed. Calling 811 marks public utilities—not private backyard irrigation—so flagging every sprinkler head beforehand prevents costly mid-build leaks.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic outdoor construction photograph of a US residential backyard fence line with orange survey flags marking underground sprinkler heads next to neatly hand-dug 30-inch fence post holes and white PVC irrigation pipe exposed cleanly without damage, natural daylight, zero text or watermarks",
+    "alt": "Hand-dug fence post holes marked with orange flags next to an intact underground PVC sprinkler line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Underground Sprinklers Change Fence Installation Costs"
+    },
+    {
+      "type": "p",
+      "text": "Most residential irrigation lateral lines sit just 6 to 12 inches below turf, while main supply lines and low-voltage valve wiring run 12 to 18 inches deep. A tractor-mounted or two-man gas auger digging 30-inch to 36-inch post holes slices through Schedule 40 PVC or polyethylene tubing before the operator even feels resistance. Because fence contracts almost universally exclude liability for unmarked private irrigation lines, homeowners end up paying twice: once for the emergency plumber or irrigation tech, and again for crew downtime."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Sprinkler-Zone Fence Add-On Costs (150-LF Yard Benchmark)",
+      "headers": [
+        "Irrigation Scope / Mitigation",
+        "Unit Cost",
+        "Typical 150-LF Yard Impact",
+        "When It Applies"
+      ],
+      "rows": [
+        [
+          "Manual Hand-Digging Post Holes (Clamshell + Bar)",
+          "$15–$30 / post hole",
+          "$300–$600 (20 posts)",
+          "Known PVC/poly lines within 18\" of fence line"
+        ],
+        [
+          "Relocate Pop-Up Sprinkler Head (Swing-Pipe Offset)",
+          "$65–$125 / head",
+          "$195–$375 (3 heads)",
+          "Heads sitting directly on property-line string"
+        ],
+        [
+          "Re-Route Lateral PVC Zone Around Concrete Footings",
+          "$150–$450 / zone",
+          "$300–$900 (2 zones)",
+          "Pipe runs parallel right down the post trench"
+        ],
+        [
+          "Repair Severed 3/4\"–1\" PVC Line + Valve Wire Splice",
+          "$185–$350 / break",
+          "$370–$700 (2 breaks)",
+          "Unmarked lines hit by gas or skid-steer auger"
+        ],
+        [
+          "Dense Clay / Tree Roots + Hand-Digging Multiplier",
+          "+12% labor factor",
+          "+$350–$650 total",
+          "Compacted clay soil requiring digging bar"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "811 Locates vs. Private Irrigation Mapping"
+    },
+    {
+      "type": "p",
+      "text": "Calling 811 at least 3 business days before digging is mandatory in all 50 US states, but 811 locators only mark public utility lines up to the meter (electric, gas, telecom, municipal water). They do not locate private backyard sprinkler mains, French drains, pool plumbing, or landscape lighting wires. To map your irrigation before post layout, run every zone for 3 minutes, stick colored survey flags at every pop-up head, and trace the straight lines connecting heads back toward the valve manifold box."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Pour Concrete Directly Around a Pressurized PVC Pipe",
+      "text": "If a hand-dug post hole exposes an intact sprinkler pipe, never encase the pipe inside the 80-lb concrete footing. Ground frost heave and fence wind flex will shear the rigid PVC at the concrete edge within one season. Offset the post 6 inches along the line or sleeve the pipe inside a 2-inch split foam/PVC conduit before shifting the footing."
+    },
+    {
+      "type": "h2",
+      "text": "Post-Spacing Adjustments & No-Sag Gate Framing Over Lines"
+    },
+    {
+      "type": "p",
+      "text": "Standard wood and vinyl privacy fences use 8-foot (96-inch) post centers, while ornamental metal uses 6-foot or 8-foot bays. If a critical 1-1/4-inch irrigation main crosses directly at the 16-foot mark, you can shorten two adjacent bays to 7 feet 6 inches and 8 feet 6 inches—or 7 feet each—to straddle the pipe cleanly without cutting a single fitting. Keep the variation under 12 inches so picket rhythm and rail stiffness stay uniform."
+    },
+    {
+      "type": "p",
+      "text": "Gate openings are the most sensitive spots for irrigation because gate posts carry heavy cantilevered loads and require wider 10-inch to 12-inch holes buried 36 inches deep with 2 to 3 bags of 80-lb concrete. If a sprinkler head sits inside a new walk-gate swing path, cap or relocate it 18 inches inward so foot traffic and lawnmowers do not snap the riser. Using an Adjust-A-Gate steel frame kit or stainless-steel vinyl gate hardware ensures the gate stays square without needing oversized diagonal bracing posts that crowd nearby valve boxes."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Protocol for Digging Fence Posts Near Sprinklers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run Zones and Flag Every Head & Valve Box",
+          "text": "Cycle each irrigation zone and place bright flags on every pop-up rotor, drip manifold, and green valve box. Mark suspected pipe corridors with spray chalk."
+        },
+        {
+          "name": "Shut Off the Irrigation Main and Relieve Pressure",
+          "text": "Close the backflow preventer or main isolation valve and bleed pressure at the lowest head so any accidental nick does not flood open post holes."
+        },
+        {
+          "name": "Hand-Dig the Top 14 Inches at Every Post Mark",
+          "text": "Use a manual clamshell post-hole digger and probing rod for the top 14 inches. Once clear of lateral pipes, you can safely finish the bottom 16 to 22 inches with a power auger."
+        },
+        {
+          "name": "Pressure-Test Every Zone Before Pouring Concrete",
+          "text": "Briefly open the main valve and run all zones while holes are still open. Fixing a nicked coupling before setting 80-lb concrete bags takes 15 minutes instead of a jackhammer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gate Hardware That Holds Up in Irrigated Yards"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "White or Black Stainless-Steel Vinyl Fence Gate Hinge & Latch Kit: 304 stainless powder-coated wrap-around hinges with 1/2\" to 1-1/2\" gap adjustment and self-drilling vinyl screws resist daily sprinkler overspray without rusting.",
+        "Adjust-A-Gate Steel Frame Gate Building Kit (36\"–60\" Openings): Powder-coated galvanized steel telescoping frame with diagonal truss cable keeps 4-ft to 6-ft wood gates from warping under wet lawn humidity.",
+        "Weatherproof Wireless Gate Opener Keypad & Driveway Exit Sensor Wand: IP65 weatherproof housing with 100-ft wireless range lets lawn crews and irrigation techs enter PIN codes without damaging manual latches."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Building over irrigated turf or dense clay soil? Calculate your exact post count, concrete bags, and soil-difficulty multiplier in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I install the fence first or the sprinkler system first?",
+      "a": "Always install the fence first if both projects are planned together. Setting fence posts first lets the irrigation contractor trench lateral lines cleanly 12 to 18 inches inside the fence line and place quarter-circle heads right along the corners without hitting concrete footings."
+    },
+    {
+      "q": "How far should sprinkler heads be placed from a wood fence?",
+      "a": "Keep spray and rotor heads at least 12 to 18 inches inside a wood fence and aim nozzles away from cedar or pressure-treated pickets. Constant daily wetting at ground level accelerates sapwood rot and darkens stain years ahead of schedule."
+    },
+    {
+      "q": "Can I use expanding polyurethane post foam instead of concrete near sprinklers?",
+      "a": "Yes, for line posts on light-to-moderate wind lots, two-part expanding post foam ($19.50 per pouch vs. $7.25 per 80-lb concrete bag) sets in 15 minutes and weighs almost nothing. Still, never pour foam or concrete directly onto an exposed PVC pipe—shift the hole first."
+    },
+    {
+      "q": "Who pays if a fence contractor hits an unmarked sprinkler line?",
+      "a": "Standard US fence contracts state that the homeowner is responsible for marking all private underground lines (sprinklers, invisible dog fences, pool lines). Unless you paid specifically for hand-digging or an irrigation locate, repair costs fall on the homeowner."
+    }
+  ],
+  "amazonProductIds": [
+    "vinyl-fence-gate-hardware-kit-stainless",
+    "adjust-a-gate-steel-no-sag-kit-60",
+    "wireless-weatherproof-gate-keypad-exit-wand"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/removing-ivy-and-vines-off-wood-and-chain-link/",
+    "/gate-grading-removal-and-add-on-costs/double-driveway-fence-gate-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-hidden-gate-latches-for-horizontal-fences/"
+  ]
+}

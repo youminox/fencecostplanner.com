@@ -1,0 +1,189 @@
+{
+  "slug": "811-call-before-you-dig-fence-rules",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/811-call-before-you-dig-fence-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "811 call before you dig fence",
+  "title": "811 Call Before You Dig for Fences: Wait Times, Paint Colors & Hand-Dig Zones",
+  "seoTitle": "811 Call Before You Dig Fence Rules: Wait Times & Hand-Dig Zones",
+  "metaDescription": "811 call before you dig is free & mandatory before augering fence post holes. Learn APWA paint colors, 18-24\" hand-dig zones + plan in our Fence Calculator.",
+  "excerpt": "Before you sink a single 24-to-36-inch fence post hole, federal and state laws require calling 811 at least 2 to 3 business days ahead so utility locators can paint buried gas, electric, fiber, and water lines. Knowing the APWA color codes, 18-to-24-inch hand-dig tolerance zones, and private-line blind spots prevents $10,000+ utility strike bills.",
+  "quickAnswer": "Calling 811 before digging fence post holes is free nationwide and legally required 2 to 3 business days (excluding weekends and holidays) before any powered auger or shovel hits the dirt. Once utilities spray-paint your lawn, you must hand-dig with a post-hole digger inside an 18-to-24-inch tolerance zone on either side of the marks—and remember that 811 does not mark private lines like backyard pool heaters, detached-garage power, or sprinkler pipes.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Realistic outdoor daytime photograph of bright yellow and red utility locate spray-paint markings and small colored plastic flags on green suburban lawn grass along a planned fence line, wooden stake and white string visible nearby, crisp natural light, zero text or watermarks.",
+    "alt": "Yellow and red 811 utility locate spray-paint marks and flags on suburban grass along a fence line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 811 Is Mandatory Even for Shallow Fence Post Holes"
+    },
+    {
+      "type": "p",
+      "text": "Many homeowners assume buried utilities sit 4 to 6 feet underground and that a 30-inch fence post hole is safe. In reality, residential fiber-optic internet drops are routinely buried just 4 to 8 inches deep, residential gas service laterals often sit 12 to 24 inches below grade, and secondary electric feeds can sit 18 to 24 inches down—right in the path of a 2-person gas auger or skid-steer bit."
+    },
+    {
+      "type": "p",
+      "text": "Dialing 811 (or submitting an online e-ticket through your state's one-call center) routes your address to every public utility member in your area at zero cost. If you skip 811 and slice a buried fiber trunk or 1-inch gas lateral, you are personally liable for emergency repair bills—often $1,500 to $15,000+—plus statutory state fines, and your homeowner's insurance may deny the claim."
+    },
+    {
+      "type": "table",
+      "caption": "APWA Uniform Color Code for 811 Fence Line Markings",
+      "headers": [
+        "Paint / Flag Color",
+        "Buried Utility Type",
+        "Typical Residential Depth",
+        "Fence Crew Action Required"
+      ],
+      "rows": [
+        [
+          "Red",
+          "Electric Power Lines & Conduit",
+          "18 – 36 inches",
+          "No mechanical auger within 18–24 in; hand-dig carefully"
+        ],
+        [
+          "Yellow",
+          "Natural Gas, Oil, or Propane",
+          "12 – 30 inches",
+          "Hand-dig only in tolerance zone; shift post spacing if needed"
+        ],
+        [
+          "Orange",
+          "Fiber Optic, Cable TV & Telecom",
+          "4 – 18 inches",
+          "Extremely shallow; probe gently with blunt spade"
+        ],
+        [
+          "Blue",
+          "Potable Water Mains & Services",
+          "24 – 48 inches (below frost)",
+          "Hand-dig near mark; avoid cracking PVC or copper"
+        ],
+        [
+          "Green",
+          "Sanitary Sewer & Storm Drains",
+          "36 – 72+ inches",
+          "Usually deeper than posts, but check shallow cleanouts"
+        ],
+        [
+          "White",
+          "Proposed Excavation (Your Marks)",
+          "Surface layout",
+          "Use white paint/flags to show locators your exact fence line"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wait Times, Ticket Expiration & White-Lining Your Yard"
+    },
+    {
+      "type": "p",
+      "text": "Every US state sets its own notice window, typically 2 to 3 full business days (not counting the day you call, weekends, or state holidays). If you plan to rent a post-hole auger on Saturday morning, submit your 811 ticket no later than Tuesday morning. Most tickets remain valid for 10 to 15 business days—or as long as the paint marks remain clearly visible."
+    },
+    {
+      "type": "p",
+      "text": "Before locators arrive, 'white-line' your proposed fence route using white marking paint or white whisker flags along the exact perimeter. Without white-lining, locators must mark your entire parcel, which takes longer and leaves confusing paint across your whole lawn."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The 18-to-24-Inch Hand-Dig Tolerance Zone",
+      "text": "Under state excavation laws, you cannot run a powered auger within 18 to 24 inches on either side of a painted utility mark (36 to 48 inches total width). Inside that zone, you must hand-dig with a manual clamshell digger or rounded spade until you visually expose the conduit or confirm clear soil."
+    },
+    {
+      "type": "h2",
+      "text": "What 811 Does NOT Mark (Private Yard Lines)"
+    },
+    {
+      "type": "p",
+      "text": "811 only notifies public utility companies up to the meter or main service drop. Any line installed past your meter or between buildings on your own property is considered a private facility and will NOT be marked by 811:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Underground irrigation / sprinkler zones and low-voltage landscape lighting wires",
+        "Electric power runs from your house panel to a detached garage, shed, or hot tub",
+        "Gas lines feeding a backyard pool heater, outdoor kitchen, or fire pit",
+        "Septic tank lids, distribution boxes, and perforated drainfield trenches",
+        "Invisible pet-containment boundary wires"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Adjust Post Spacing Around Marked Utilities"
+    },
+    {
+      "type": "p",
+      "text": "If a yellow gas line or red electric conduit runs right through your planned 8-foot post center, do not try to straddle it with concrete. Instead, shift that single post 18 to 24 inches left or right—making two adjacent spans 6.5 ft and 9.5 ft, or 6 ft and 6 ft—so the 80-lb concrete footing sits completely outside the tolerance zone. You can also bridge a narrow utility corridor by setting posts on either side and spanning up to 8 feet with standard 2x4 rails."
+    },
+    {
+      "type": "p",
+      "text": "Once your posts are safely set and cured, fast framing and picket attachment keeps the rest of the build moving. Using a cordless 15-degree coil fencing nailer or 21-degree framing nailer drives ring-shank cedar picket nails flush in half a second without dragging an air compressor hose across freshly dug soil. Pair it with hot-dipped galvanized or 304 stainless ring-shank fence nails (1-7/8\" to 2-1/4\") so boards never cup loose and cedar tannins do not bleed black streaks. For acreage or livestock runs where you only need perimeter deterrence over buried lines, a solar low-impedance electric fence energizer (5–30 mile rating) mounts on driven T-posts without deep concrete excavation."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step 811 Checklist Before Fence Digging Day"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "White-Line Your Fence Perimeter",
+          "text": "Mark your proposed post line with white paint or stakes so locators know the exact 10-foot corridor you plan to excavate."
+        },
+        {
+          "name": "Submit Your 811 Ticket 3 Business Days Early",
+          "text": "Call 811 or file online, record your ticket number, and confirm positive response status from every listed utility before picking up an auger."
+        },
+        {
+          "name": "Photograph All Paint Marks & Flags",
+          "text": "Take dated wide-angle photos of every painted utility line before mowing or rain fades the marks, protecting you if a locator mis-marked a line."
+        },
+        {
+          "name": "Hand-Dig Inside Tolerance Zones",
+          "text": "Use a manual post-hole digger within 24 inches of any mark, and shift post spacing by 1–2 feet if a utility sits directly on your 8-foot layout mark."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to map out your post count and concrete bags after 811 clears your yard? Run your exact linear footage, slope, and soil type in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a manual post-hole digger without calling 811?",
+      "a": "In most US states, any excavation—even with a manual shovel or clamshell post-hole digger—requires an 811 ticket. A sharp steel spade can easily slice a 4-inch-deep fiber cable or puncture a shallow PVC irrigation or gas riser."
+    },
+    {
+      "q": "What if one utility says 'No Conflict' on my 811 ticket?",
+      "a": "A 'No Conflict' or 'Clear' response in the 811 portal means that specific utility checked its maps and has no buried facilities in your white-lined work area. Wait until every utility on your ticket shows either 'Marked' or 'Clear' before digging."
+    },
+    {
+      "q": "How do I locate private backyard gas or electric lines that 811 skips?",
+      "a": "Hire a private utility locator (typically $150–$300 for a 1-hour residential sweep) using electromagnetic induction and ground-penetrating radar. This is essential if you have a detached garage, pool heater, or septic system."
+    },
+    {
+      "q": "What if a utility line runs directly down my entire property line?",
+      "a": "Parallel utility easements are common along rear lot lines. If a gas or electric line runs directly under your planned fence line, check your setback rules and shift the fence 18 to 24 inches inward—or use shallow-driven steel posts only where permitted by your utility easement."
+    }
+  ],
+  "amazonProductIds": [
+    "solar-electric-fence-energizer-charger",
+    "cordless-framing-fence-picket-nailer-21deg",
+    "hot-dipped-galvanized-ring-shank-fence-nails"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/gas-line-and-water-main-hand-dig-clearance/",
+    "/fence-permits-property-lines-and-hoa-rules/fence-permit-inspection-open-hole-footing-check/",
+    "/gate-hardware-latches-hinges-and-openers/best-anti-sag-gate-cable-turnbuckle-kits/"
+  ]
+}

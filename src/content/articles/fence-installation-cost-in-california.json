@@ -1,0 +1,289 @@
+{
+  "slug": "fence-installation-cost-in-california",
+  "pillar": "state-and-city-fence-cost-guides",
+  "path": "/state-and-city-fence-cost-guides/fence-installation-cost-in-california/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence cost in california (statewide)",
+  "title": "Fence Installation Cost in California (Statewide): Labor, Frost Line & Permit Guide",
+  "seoTitle": "California Fence Installation Cost: 2026 $/LF & Good Neighbor Guide",
+  "metaDescription": "California fence installation averages $37.54–$63.39/LF with 1.28x labor, 30-inch holes, and CA Civil Code 841 rules. Check your yard in our calculator.",
+  "excerpt": "Estimate 2026 California fence installation costs across redwood, cedar, vinyl, and aluminum using the statewide 1.28x labor multiplier and 30-inch footing standards. Includes Civil Code 841 Good Neighbor 50/50 cost-sharing rules and adobe clay excavation math.",
+  "quickAnswer": "Across California, a 180-linear-foot, 6-foot-tall fence with one walk gate averages $8,217 ($45.65/LF) for Western red cedar, $10,113 ($56.18/LF) for California redwood, and $8,622 ($47.90/LF) for white vinyl PVC at the statewide 1.28x labor multiplier. Standard builds require 30-inch post holes and 50 80-lb concrete bags across 25 posts, while DIY homeowners save $4,061 to $5,746 in labor—or split costs 50/50 with neighbors under California Civil Code 841.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "40mm architectural photograph of a newly built 6-foot California redwood privacy fence with cap-and-trim top rail separating two suburban California yards with drought-tolerant landscaping, decomposed granite path, and fresh concrete post collars in clear late-afternoon sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Newly installed 6-foot California redwood privacy fence dividing two landscaped suburban California yards"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2026 California Fence Cost Benchmarks by Material (180 LF)"
+    },
+    {
+      "type": "p",
+      "text": "California ranks among the most expensive residential fencing markets in the country, driven by a **1.28x statewide labor multiplier** (rising from 1.16x in the Central Valley up to 1.42x in the Bay Area). While pickets, posts, and hardware follow West Coast distribution pricing, contractor wages, workers' compensation insurance, and disposal fees push total labor roughly 28% above the US baseline."
+    },
+    {
+      "type": "p",
+      "text": "On a flat 180-LF lot with one walk gate, **Western red cedar** averages **$45.65/LF** installed, while regional favorite **California redwood** reaches **$56.18/LF** due to higher heartwood lumber pricing ($27.50/LF materials) and slightly heavier crew framing labor ($4,723 at 1.28x)."
+    },
+    {
+      "type": "table",
+      "caption": "2026 California Statewide Fence Cost Breakdown (180 LF, 6-Ft Height, Flat Loam, 1 Walk Gate, 1.28x Labor)",
+      "headers": [
+        "Fence Material (6 ft)",
+        "Material Cost",
+        "Pro Labor (1.28x)",
+        "Pro Installed Total ($/LF)",
+        "DIY Total ($/LF)",
+        "Gross DIY Savings",
+        "Posts / 80-lb Bags"
+      ],
+      "rows": [
+        [
+          "Pressure-Treated Pine Privacy",
+          "$2,520",
+          "$3,917",
+          "$6,757 ($37.54/LF)",
+          "$2,696 ($14.98/LF)",
+          "$4,061",
+          "25 posts / 50 bags"
+        ],
+        [
+          "Western Red Cedar Privacy",
+          "$3,690",
+          "$4,147",
+          "$8,217 ($45.65/LF)",
+          "$3,899 ($21.66/LF)",
+          "$4,318",
+          "25 posts / 50 bags"
+        ],
+        [
+          "California Redwood Privacy",
+          "$4,950",
+          "$4,723",
+          "$10,113 ($56.18/LF)",
+          "$5,192 ($28.84/LF)",
+          "$4,921",
+          "25 posts / 50 bags"
+        ],
+        [
+          "Board-on-Board Cedar Privacy",
+          "$4,500",
+          "$4,838",
+          "$9,758 ($54.21/LF)",
+          "$4,731 ($26.28/LF)",
+          "$5,027",
+          "25 posts / 63 bags"
+        ],
+        [
+          "Horizontal Modern Cedar Slat",
+          "$5,400",
+          "$5,530",
+          "$11,410 ($63.39/LF)",
+          "$5,664 ($31.47/LF)",
+          "$5,746",
+          "32 posts / 80 bags"
+        ],
+        [
+          "White Vinyl Privacy (PVC)",
+          "$4,140",
+          "$4,032",
+          "$8,622 ($47.90/LF)",
+          "$4,388 ($24.38/LF)",
+          "$4,234",
+          "25 posts / 50 bags"
+        ],
+        [
+          "Black Aluminum Ornamental",
+          "$5,040",
+          "$4,032",
+          "$9,532 ($52.96/LF)",
+          "$5,293 ($29.41/LF)",
+          "$4,239",
+          "32 posts / 64 bags"
+        ],
+        [
+          "Galvanized Chain-Link",
+          "$1,980",
+          "$2,534",
+          "$4,754 ($26.41/LF)",
+          "$2,112 ($11.73/LF)",
+          "$2,642",
+          "20 posts / 30 bags"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Yard Size Scaling and California Soil & Slope Multipliers"
+    },
+    {
+      "type": "p",
+      "text": "California's geology shifts dramatically between coastal sand, **baked adobe clay** (+12% labor), and **foothills granite** (+25% labor). On sloped hillside lots in Orange County, the East Bay, or Sierra foothills, racking panels adds **+14% labor** while stepping panels on steep grades adds **+28% labor plus +6% material** for taller 8-foot and 10-foot stepped boards."
+    },
+    {
+      "type": "table",
+      "caption": "California Statewide Yard-Size & Terrain Cost Benchmarks (6-Ft Fence, 1 Walk Gate)",
+      "headers": [
+        "Lot Footage / Terrain Scenario",
+        "Posts & 80-lb Concrete Bags",
+        "Western Red Cedar Installed",
+        "White Vinyl Installed"
+      ],
+      "rows": [
+        [
+          "100 LF (Townhome / Side Yard, Flat)",
+          "15 posts / 30 bags",
+          "$4,734 ($47.34/LF)",
+          "$4,990 ($49.90/LF)"
+        ],
+        [
+          "150 LF (Standard Suburban, Flat)",
+          "21 posts / 42 bags",
+          "$6,911 ($46.07/LF)",
+          "$7,260 ($48.40/LF)"
+        ],
+        [
+          "180 LF (Benchmark Backyard, Flat)",
+          "25 posts / 50 bags",
+          "$8,217 ($45.65/LF)",
+          "$8,622 ($47.90/LF)"
+        ],
+        [
+          "200 LF (Larger Lot, Flat)",
+          "27 posts / 54 bags",
+          "$9,088 ($45.44/LF)",
+          "$9,530 ($47.65/LF)"
+        ],
+        [
+          "250 LF (Corner / Half-Acre Perimeter)",
+          "34 posts / 68 bags",
+          "$11,265 ($45.06/LF)",
+          "$11,800 ($47.20/LF)"
+        ],
+        [
+          "180 LF + Moderate Slope (Racked, +14%)",
+          "25 posts / 50 bags",
+          "$8,798 ($48.88/LF)",
+          "$9,186 ($51.03/LF)"
+        ],
+        [
+          "180 LF + Dense Adobe Clay (+12%)",
+          "25 posts / 50 bags",
+          "$8,715 ($48.42/LF)",
+          "$9,106 ($50.59/LF)"
+        ],
+        [
+          "180 LF + Foothills Granite (+25%)",
+          "25 posts / 50 bags",
+          "$9,254 ($51.41/LF)",
+          "$9,630 ($53.50/LF)"
+        ],
+        [
+          "180 LF + Steep Slope & Granite Rock",
+          "25 posts / 50 bags",
+          "$10,927 ($60.71/LF)",
+          "$11,289 ($62.72/LF)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Remember to factor in add-ons: removing an existing rotted wood fence adds **$4.50/LF ($810 on 180 LF)**, a municipal zoning permit averages **$125**, and California boundary surveys typically run **$650 to $1,200** due to hillside monuments. Front-yard 4-foot setbacks average **$3,476 ($34.76/LF)** for 100 LF of white vinyl picket or **$4,252 ($42.52/LF)** for 100 LF of 4-foot black aluminum."
+    },
+    {
+      "type": "h2",
+      "text": "California Good Neighbor Fence Act, Permits, and 30-Inch Footings"
+    },
+    {
+      "type": "p",
+      "text": "Except for high-altitude Sierra counties where frost lines plunge below 36 inches, most populated California valleys and coastal basins carry a **12-inch frost line**. Contractors routinely set 8-foot posts **30 inches deep** using **2.0 80-lb bags per post** (50 bags for 25 posts, or $362.50 in bagged concrete at $7.25/bag). In expansive adobe clay, keeping concrete collars 2 inches above grade with a sloped trowel crown prevents seasonal wet-dry soil shrinkage from trapping standing water against wood posts."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "California Civil Code Section 841 (Good Neighbor Fence Act)",
+      "text": "Under California's Good Neighbor Fence Act, adjoining property owners are presumed equally responsible for reasonable boundary fence construction and maintenance. To enforce a **50/50 cost split**, you must deliver written notice at least **30 days before work starts** detailing the shared problem, proposed fence design, itemized cost estimates, and a project timeline."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**6-Foot Rear & Side-Yard Threshold:** Most California cities exempt fences up to 6 feet from structural building permits (though front yards above 3 to 4 feet and 7-to-8-foot privacy extensions usually require zoning clearance or variances).",
+        "**Wildfire WUI & Pool Codes:** Homes in Cal Fire Very High Fire Hazard Severity Zones increasingly face ember-resistant non-combustible fence requirements within 5 feet of the structure; pool gates must self-close and latch at 54 to 60 inches.",
+        "**Modern Horizontal Gate Hardware:** California architects frequently pair horizontal cedar slats with [hidden gate latches](/gate-hardware-latches-hinges-and-openers/best-hidden-gate-latches-for-horizontal-fences/) and 2-3/8-inch steel posts to stop wide 4-foot cedar gates from sagging.",
+        "**Check Regional Comparisons:** Compare California's 1.28x labor against coastal [Seattle, WA](/state-and-city-fence-cost-guides/fence-installation-cost-in-seattle-wa/) or Midwest [Ohio](/state-and-city-fence-cost-guides/fence-installation-cost-in-ohio/) in our [US State & City Fence Cost Guides](/state-and-city-fence-cost-guides/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DIY Cleaning and Staining Workflow for Redwood & Cedar Fences"
+    },
+    {
+      "type": "p",
+      "text": "Because California contractor labor runs **$3,917 to $5,530** on a 180-LF build—and often splits 50/50 on shared lines—maintaining existing redwood or cedar yourself protects a $8,200+ investment. A 180-LF 6-foot fence totals **2,160 sq ft** across both faces, needing **15 gallons** of penetrating stain. Follow this three-tool restoration sequence:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dissolve UV Graying and Mildew With Sodium Percarbonate",
+          "text": "Apply an **Oxygenated Wood Fence Cleaner & Mill-Glaze Brightener Concentrate** (2.5-lb to 1-gal tub making **5 to 10 gallons**). Let the solution dwell 15 minutes and lightly scrub knots to strip gray oxidation without bleaching redwood's natural tannins."
+        },
+        {
+          "name": "Rinse Controlled With 2000–2300 PSI Electric Pressure",
+          "text": "Wash off loosened fibers using a **2000–2300 PSI Electric Pressure Washer** (**1.2–1.7 GPM** flow, 13A motor, 20–35 ft hose) fitted with a **25° or 40° quick-connect fan tip**. Keep the wand 10 to 12 inches off cedar or redwood boards so you never gouge soft springwood."
+        },
+        {
+          "name": "Back-Brush Penetrating Oil Into Vertical Pickets",
+          "text": "Once wood moisture drops below 12–15%, work stain deep into rough grain using a **5-Inch Heavy-Duty Exterior Deck & Fence Stain Brush + Pad Applicator** (**4\"–7\" head** on a threaded extension pole). Its natural/synthetic bristle blend lays down clean, drip-free edges near shared neighbor plantings."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should You Split a Pro Bid or Build DIY in California?"
+    },
+    {
+      "type": "p",
+      "text": "If two neighbors split a **$8,217** cedar quote 50/50 under Civil Code 841, each household pays roughly **$4,109**—nearly matching the **$3,899** DIY material cost of doing the entire run alone. Where you own all three sides yourself (or a corner perimeter not shared with an adjacent lot), building DIY saves **$4,318** on cedar or **$4,921** on redwood before tool rentals. In baked adobe clay or foothills granite, always rent a two-person hydraulic auger or hire a crew with a rock bit rather than burning a weekend with manual clamshell diggers."
+    },
+    {
+      "type": "cta",
+      "text": "Select California or your specific California metro in our [Fence Cost Calculator](/fence-cost-calculator/) to calculate exact Good Neighbor 50/50 split estimates, or build a redwood and concrete takeoff in the [Material & Post Takeoff Calculator](/fence-material-and-post-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost per linear foot for a fence in California?",
+      "a": "Across California's 1.28x labor baseline on flat terrain with one gate, 6-foot installed fencing averages $37.54/LF for pressure-treated pine, $45.65/LF for Western red cedar, $47.90/LF for white vinyl PVC, and $56.18/LF for California redwood. Steep hillside lots or coastal metros like Los Angeles and the Bay Area raise totals 10% to 35% higher."
+    },
+    {
+      "q": "How does California's Good Neighbor Fence Act affect my fence budget?",
+      "a": "California Civil Code Section 841 presumes both adjoining owners share equal financial responsibility for maintaining or replacing a shared boundary fence. Serving formal written notice with itemized bids at least 30 days ahead allows you to split a $8,217 cedar project down to roughly $4,109 per homeowner."
+    },
+    {
+      "q": "How deep should fence posts be dug in California?",
+      "a": "While coastal and valley California frost lines are mild at 12 inches, standard engineering practice for a 6-foot privacy fence sets 8-foot posts 30 inches deep (1/3 burial rule) with two 80-lb bags of concrete per post—50 bags on a 180-LF run—or 32 to 36 inches deep in high-wind hillside canyons."
+    },
+    {
+      "q": "When is DIY worth it vs. hiring a fence contractor in California?",
+      "a": "DIY saves $4,061 to $5,746 in labor on a flat 180-LF lot, making it worthwhile if you own non-shared perimeters in loam or sandy soil. However, if you can split a contractor bill 50/50 with neighbors—or if your yard has baked adobe clay, foothills granite, or steep slopes—a licensed crew is usually the smarter call."
+    }
+  ],
+  "amazonProductIds": [
+    "oxygenated-wood-fence-cleaner-brightener",
+    "electric-pressure-washer-2100psi-fence-prep",
+    "5in-stain-brush-extension-pole-pad-kit"
+  ],
+  "related": [
+    "/state-and-city-fence-cost-guides/",
+    "/fence-cost-calculator/",
+    "/state-and-city-fence-cost-guides/fence-installation-cost-in-seattle-wa/",
+    "/state-and-city-fence-cost-guides/fence-installation-cost-in-ohio/",
+    "/gate-hardware-latches-hinges-and-openers/best-hidden-gate-latches-for-horizontal-fences/"
+  ]
+}

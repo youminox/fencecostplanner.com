@@ -1,0 +1,172 @@
+{
+  "slug": "chain-link-tension-bands-and-tie-wires-count",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/chain-link-tension-bands-and-tie-wires-count/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many tension bands per chain link post",
+  "title": "Chain-Link Fittings Math: Tension Bands, Brace Bands & Tie Wires Per Post",
+  "seoTitle": "How Many Tension Bands Per Chain-Link Post? (Fittings Math)",
+  "metaDescription": "Use 1 tension band per foot of fence height minus 1 (3 for 4-ft, 5 for 6-ft). Get exact brace band, rail end & tie wire counts and run our fence calculator.",
+  "excerpt": "Nothing stalls a chain-link fence build faster than coming up two tension bands or a handful of aluminum tie wires short on Sunday afternoon. Here is the exact per-post fitting formula for 4-foot, 5-foot, and 6-foot chain-link fences.",
+  "quickAnswer": "To calculate how many tension bands per chain-link post, take the fence height in feet and subtract 1: a 4-foot fence needs 3 tension bands per terminal connection, a 5-foot fence needs 4, and a 6-foot fence needs 5. Corner posts require two sets (6 for 4-ft, 10 for 6-ft). Add 1 brace band + 1 rail end per incoming top rail, plus 1 tie wire per foot of line post height and 1 every 24 inches along the top rail.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a galvanized 2-3/8 inch chain-link terminal corner post showing 5 carriage-bolt tension bands clamping a flat tension bar, a brace band holding a 1-3/8 inch top rail end cup, and a pressed dome cap in clear daylight, zero text or logos",
+    "alt": "Galvanized chain-link terminal post fitted with tension bands, brace band, and rail end"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Tension Band Formula: Fence Height in Feet Minus One"
+    },
+    {
+      "type": "p",
+      "text": "Tension bands are the pressed-steel collars that wrap around a 2-3/8-inch terminal post and bolt onto the flat tension bar woven into the end of your chain-link fabric. Spacing them roughly every 12 to 15 inches prevents the fabric from hourglassing when you pull it tight with a fence stretcher."
+    },
+    {
+      "type": "p",
+      "text": "The universal US fencing rule is Height (in feet) − 1 per fabric termination. On a 4-foot fence, use 3 tension bands per end or gate post; on a 5-foot fence, use 4; on a 6-foot fence, use 5. Because a corner post terminates two separate stretches of fabric (coming in at 90 degrees), a corner post takes double: 6 tension bands for 4-foot, 8 for 5-foot, and 10 for 6-foot."
+    },
+    {
+      "type": "table",
+      "caption": "Per-Post Chain-Link Fittings & Tie Wire Count by Fence Height",
+      "headers": [
+        "Fence Height",
+        "Tension Bands (End / Gate)",
+        "Tension Bands (Corner)",
+        "Brace Bands + Rail Ends",
+        "Tie Wires (Line Post / Top Rail)"
+      ],
+      "rows": [
+        [
+          "4-Ft Residential",
+          "3 per post",
+          "6 per corner",
+          "1/end, 2/corner",
+          "4 per line post + 1 per 24\" rail"
+        ],
+        [
+          "5-Ft Residential",
+          "4 per post",
+          "8 per corner",
+          "1/end, 2/corner",
+          "5 per line post + 1 per 24\" rail"
+        ],
+        [
+          "6-Ft Privacy / Dog",
+          "5 per post",
+          "10 per corner",
+          "1/end, 2/corner",
+          "6 per line post + 1 per 24\" rail"
+        ],
+        [
+          "8-Ft Commercial",
+          "7 per post",
+          "14 per corner",
+          "2/end, 4/corner (+mid rail)",
+          "8 per line post + 1 per 18\" rail"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Brace Bands vs. Tension Bands: Never Mix Them Up"
+    },
+    {
+      "type": "p",
+      "text": "Tension bands have a flat, squared-off bolt ear designed to pinch a vertical flat tension bar. Brace bands have a wider, beveled ear designed to clamp a cup-shaped rail end onto the 2-3/8-inch post—and also to hold bottom tension wire or mid-rails on 8-foot fences. Every terminal post needs one brace band and one rail end for each top rail meeting that post (1 for an end or gate post, 2 for a corner post, and 2 for a 3-way T-intersection if one rail passes through)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Slip All Bands Onto the Post Before Hanging the Top Rail",
+      "text": "Always slide your tension bands, brace bands, and dome cap onto the 2-3/8\" terminal post from the top before bolting on the top rail. Forgetting one band forces you to unbolt the rail end and pry the loop cap off."
+    },
+    {
+      "type": "h2",
+      "text": "How Many Aluminum Tie Wires Per Line Post and Top Rail?"
+    },
+    {
+      "type": "p",
+      "text": "Nine-gauge aluminum tie wires (6-1/2\" or 8-1/4\" length) secure the stretched mesh to 1-5/8-inch line posts and 1-3/8-inch top rails. Budget 1 tie wire per vertical foot of line post (4 ties on a 4-ft post, 6 ties on a 6-ft post) plus 1 tie wire every 24 inches along the top rail (50 ties per 100 LF). On a 100-LF, 6-foot chain-link fence with 9 line posts, that equals (9 × 6) + 50 = 104 tie wires—so order one 100-pack plus a spare 25-pack."
+    },
+    {
+      "type": "h2",
+      "text": "Mounting Terminal Posts on Existing Concrete Slabs or Retaining Walls"
+    },
+    {
+      "type": "p",
+      "text": "When a chain-link or wood-steel hybrid run crosses a driveway apron or concrete retaining wall, you cannot dig a 30-inch hole. Instead, bolt flange base plates or 6x6 standoff anchors directly to the slab using 304 stainless steel concrete wedge anchors (minimum 2-inch embedment) so coastal rain and de-icing salts never rust out the base bolts."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Galvanized or Black Chain-Link Terminal Post Hardware Kit (Bands & Caps): Pressed-steel carriage-bolt tension bands, brace bands, rail ends, and dome caps for 2-3/8\" terminal posts.",
+        "3/8\" x 3-3/4\" 304 Stainless Steel Concrete Wedge Anchors (25-Pack): Rust-proof expansion anchors requiring a 3/8\" masonry bit and 2-inch minimum concrete embedment.",
+        "Heavy-Duty 6x6 Structural Post Base Anchor: 12-gauge ZMAX galvanized or black steel standoff anchor for heavy gate posts mounted on concrete."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Hardware Assembly Order on Terminal Posts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Load bands onto the cured post",
+          "text": "Slide tension bands onto the 2-3/8\" post first (flat ear facing the fence run), followed by the brace band at top-rail height, then tap on the dome cap."
+        },
+        {
+          "name": "Attach rail ends with 5/16\" carriage bolts",
+          "text": "Insert the 1-3/8\" top rail into the aluminum rail end cup and bolt it through the brace band with the carriage bolt head facing the outside of the yard."
+        },
+        {
+          "name": "Stretch fabric and weave the tension bar",
+          "text": "Thread the flat steel tension bar vertically through the end diamond knuckles and bolt it into all 3 to 5 tension bands."
+        },
+        {
+          "name": "Tie line posts and top rail last",
+          "text": "After tensioning, hook 9-gauge aluminum tie wires around the line posts (1 per foot of height) and along the top rail every 24 inches."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact fence height, terminal post count, and linear footage in our Material & Post Takeoff Calculator to get every band, cap, and tie wire counted automatically."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many tension bands do I need for a 4-foot chain-link fence?",
+      "a": "Use 3 tension bands per end or gate post, and 6 tension bands per corner post (3 for each incoming stretch of fabric)."
+    },
+    {
+      "q": "Which way should the carriage bolt heads face on chain-link tension bands?",
+      "a": "Always place the smooth rounded carriage bolt head on the outside (street or neighbor side) of the fence and the nut on the inside of your yard for security and clean appearance."
+    },
+    {
+      "q": "How many tie wires are in a standard bag for chain-link fencing?",
+      "a": "Most residential tie-wire packs contain 50 or 100 pre-formed 9-gauge aluminum ties. A 100-foot, 4-foot-tall fence needs roughly 86 ties (one 100-pack)."
+    },
+    {
+      "q": "What size carriage bolts do chain-link tension and brace bands use?",
+      "a": "Standard residential 2-3/8\" tension bands and brace bands use 5/16\" x 1-1/4\" galvanized or black-coated carriage bolts."
+    }
+  ],
+  "amazonProductIds": [
+    "chain-link-tension-brace-bands-hardware-kit",
+    "stainless-steel-concrete-wedge-anchors-38",
+    "heavy-duty-6x6-post-base-standoff-anchor"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/fence-post-hole-diameter-3x-rule/",
+    "/fence-post-concrete-and-takeoff-math/concrete-bags-for-4x4-post-at-24-30-36-inches/",
+    "/gate-hardware-latches-hinges-and-openers/best-automatic-gate-safety-photo-eyes/"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "how-to-measure-property-perimeter-in-linear-feet",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/how-to-measure-property-perimeter-in-linear-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how to measure yard for fence linear feet",
+  "title": "Measuring Yard Perimeter Accurately: Property Pins, House Returns & Gates",
+  "seoTitle": "How to Measure Yard for Fence Linear Feet: Pins, Returns & Gates",
+  "metaDescription": "Learn how to measure your yard for fence linear feet accurately: find property pins, subtract house widths, mark gates, and avoid 10% takeoff errors.",
+  "excerpt": "Estimating fence linear feet from a county GIS map or pacing off your lawn routinely creates 10% to 15% material errors. This field guide walks through locating iron property pins, measuring house returns, deducting gate openings, and accounting for slope length.",
+  "quickAnswer": "To measure your yard for fence linear feet accurately, locate your corner iron property pins with a metal detector or plat survey ($650 benchmark if missing), pull a 100-foot or 300-foot fiberglass tape along each straight segment, add both house-to-side-lot returns, and record gate openings separately. Never subtract gate widths until after you map your total perimeter so you don't under-order corner and gate posts.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Overhead angled photograph of a residential backyard corner where an orange surveyor string line is stretched tight between a wooden corner stake and an exposed iron property pin in green grass, alongside a yellow 100-foot open-reel fiberglass tape measure, morning light, realistic US suburb, zero text or logos",
+    "alt": "Orange surveyor string line and 100-foot tape measure stretched to a residential property corner stake"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Online Satellite Maps Are Only a Rough Starting Point"
+    },
+    {
+      "type": "p",
+      "text": "Measuring tools in Google Earth or county GIS parcel viewers are great for a ballpark budget check, but they routinely drift by 3 to 8 feet per boundary because aerial imagery is tilted (parallax) and parcel overlay lines are not survey-grade. On a 220-foot backyard perimeter, a 6% measurement error means ordering 2 extra panels and 2 extra posts—or worse, running short by 12 feet on installation day."
+    },
+    {
+      "type": "p",
+      "text": "Equally important, building a fence 18 inches over your neighbor's lot line based on a satellite overlay can trigger an encroachment dispute or forced tear-out. Always pull physical measurements from verified property corners before buying materials or paying for a permit ($125 benchmark allowance)."
+    },
+    {
+      "type": "h2",
+      "text": "Sample Yard Perimeter Worksheet: Standard Suburban Lot"
+    },
+    {
+      "type": "p",
+      "text": "When measuring a typical US backyard that ties into the left and right corners of the house, break your perimeter into labeled straight segments (A through E) rather than lumping everything into one total number. That makes it easy to place gates, count corner posts, and apply slope multipliers."
+    },
+    {
+      "type": "table",
+      "caption": "Field Measurement Worksheet for a 1/4-Acre Suburban Backyard Fence",
+      "headers": [
+        "Segment Label",
+        "Run Description",
+        "Measured Length",
+        "Gate Deduction",
+        "Net Fence LF"
+      ],
+      "rows": [
+        [
+          "Segment A (Left Return)",
+          "House left wall to left property line",
+          "18 ft",
+          "4-ft Walk Gate",
+          "14 LF + 1 gate"
+        ],
+        [
+          "Segment B (Left Side Line)",
+          "Front setback corner to rear left pin",
+          "68 ft",
+          "None",
+          "68 LF"
+        ],
+        [
+          "Segment C (Rear Line)",
+          "Rear left pin to rear right pin",
+          "84 ft",
+          "None",
+          "84 LF"
+        ],
+        [
+          "Segment D (Right Side Line)",
+          "Rear right pin to front right corner",
+          "68 ft",
+          "None",
+          "68 LF"
+        ],
+        [
+          "Segment E (Right Return)",
+          "Right property line to house right wall",
+          "16 ft",
+          "10-ft Double Gate",
+          "6 LF + 1 double gate"
+        ],
+        [
+          "TOTAL PROJECT",
+          "Gross Perimeter: 254 LF",
+          "254 LF",
+          "14 LF of Gates",
+          "240 LF Net + 2 Gates"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Finding Property Pins, Setbacks, and Easements"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Locate iron rebar pins: Most subdivisions have 1/2-inch or 5/8-inch iron rebar pins driven flush or 2 inches below sod at lot corners. Sweep a basic metal detector near the corners shown on your closing plat.",
+        "Check HOA and municipal setbacks: Many cities require fences to sit inside your property line (often 0 to 6 inches inside, or 10 to 25 feet back from corner-lot street curbs for sight-triangle clearance). Never assume you can fence right up to a corner-lot sidewalk.",
+        "Watch utility easements: Rear 5-foot to 10-foot utility easements allow fences in most US counties, but you cannot block drainage swales—and utility crews have the legal right to cut your fence if they need trench access.",
+        "When to hire a surveyor: If pins are missing or a neighbor disputes the boundary, budget a $650 survey allowance for a licensed boundary stakeout before digging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Measure Slope Distance, Not Flat Map Distance, on Hills",
+      "text": "A horizontal plat map shows 80 feet between rear pins, but if your yard drops 10 feet across that span, the actual sloped ground length is 80.6 feet—and stepped panels may require a +14% to +28% material/labor adjustment. Always pull your tape tight along the ground contour."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Yard Measuring Routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Sketch Your House Footprint and Lot Lines",
+          "text": "Draw a top-down box for your house, mark where existing trees, AC condensers, and sprinkler heads sit, and note any existing fence tear-out (budget $4.50/LF benchmark for removal and haul-away)."
+        },
+        {
+          "name": "Stake Corners and Pull a 100-Ft or 300-Ft Tape",
+          "text": "Drive wooden stakes at each corner pin (or setback offset), hook your fiberglass tape on the stake, and walk straight to the next corner. Record measurements in feet and inches."
+        },
+        {
+          "name": "Mark Gate Locations With Paint Before Deducting",
+          "text": "Spray-paint gate openings on the turf—4 feet wide for mowers/wheelbarrows, or 10 to 12 feet wide for trailers—and keep both gross LF and net LF on your sheet."
+        },
+        {
+          "name": "Note Soil Conditions and Concrete Mixing Access",
+          "text": "Probe the soil with a rod at three spots. Dense clay/roots add roughly +12% labor/digging difficulty, while rocky limestone/caliche adds +25%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Preparing for Excavation & Concrete Mixing on Site"
+    },
+    {
+      "type": "p",
+      "text": "Once your linear-foot measurement is locked in, your post count tells you how much digging and mixing gear you need. On rocky or caliche-heavy lots discovered during your yard walkthrough, an SDS-Max clay spade chisel bit breaks hardpan quickly, while a heavy-duty polyethylene concrete mixing tub with a 60-inch hoe or a cordless variable-speed paddle mixer keeps 80-lb concrete batches ($7.25/bag) clean and off your lawn."
+    },
+    {
+      "type": "cta",
+      "text": "Got your segment lengths ready? Plug your net linear feet, gate openings, and soil type into our Material & Post Takeoff Calculator or get a full installed vs. DIY budget in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I include gate widths when measuring total linear feet for a fence?",
+      "a": "Record both numbers. Contractors quote gross perimeter linear feet (or net fence LF plus a flat per-gate charge), while material takeoffs subtract gate widths from picket/panel counts while still counting the two heavy gate posts."
+    },
+    {
+      "q": "How close to the property line can I build my fence?",
+      "a": "In most US municipalities, you can build right up to your side of the property line—often 2 to 6 inches inside so the concrete post collars do not cross onto your neighbor's lot. Always check local zoning and HOA covenants first."
+    },
+    {
+      "q": "How do I measure a curved or pie-shaped cul-de-sac lot?",
+      "a": "Break the curve into short straight chords matching your panel or post spacing (6-foot or 8-foot increments) using stakes and string, then sum each straight chord length to get your true linear footage."
+    },
+    {
+      "q": "Can I tie my fence directly into my neighbor's existing fence?",
+      "a": "Only with your neighbor's written permission—and even then, it is usually smarter to set your own independent end post 2 to 4 inches away from theirs so you control your own structural support if they ever remove their fence."
+    }
+  ],
+  "amazonProductIds": [
+    "cordless-sds-max-rotary-hammer-clay-spade",
+    "heavy-duty-concrete-mixing-tub-hoe",
+    "cordless-mud-concrete-paddle-mixer"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/sloped-concrete-collar-crown-above-grade/",
+    "/fence-post-concrete-and-takeoff-math/board-on-board-picket-overlap-takeoff-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-baby-and-toddler-proof-yard-gate-latches/"
+  ]
+}

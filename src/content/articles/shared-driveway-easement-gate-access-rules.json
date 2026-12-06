@@ -1,0 +1,173 @@
+{
+  "slug": "shared-driveway-easement-gate-access-rules",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/shared-driveway-easement-gate-access-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "shared driveway gate easement law",
+  "title": "Installing a Gate on a Shared Access Easement: Keypads & Notice Rules",
+  "seoTitle": "Shared Driveway Easement Gate Law: Access, Keypads & Hardware Costs",
+  "metaDescription": "Can you put a gate on a shared driveway easement? Learn US access law, keypad/clicker rules, 12–16 ft gate framing & hardware costs in our Fence Cost Calculator.",
+  "excerpt": "Putting a gate across a shared driveway or ingress-egress easement is one of the fastest ways to trigger a neighbor lawsuit if you block or unreasonably burden their access. Learn what US easement law allows, when keypads and fire-department boxes are required, and what a compliant driveway gate costs.",
+  "quickAnswer": "Under US easement law, the property owner (servient estate) can generally install a gate across a shared driveway easement ONLY if it does not 'unreasonably interfere' with the neighbor's (dominant estate) right of passage—and you must provide free remotes, keypad codes, or keys plus maintain full emergency-vehicle width (typically 12 to 20 feet clear). Expect $1,600 to $4,200 installed for a manual or automated double driveway gate.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a 14-foot double black steel-framed cedar driveway gate spanning a paved shared rural-suburban driveway with a wireless keypad pedestal and solar panel post beside the entrance, crisp daylight, zero text or logos",
+    "alt": "Double steel-framed cedar driveway gate with keypad pedestal on a shared access drive"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What US Easement Law Says About Gating a Shared Driveway"
+    },
+    {
+      "type": "p",
+      "text": "When two or more parcels share an ingress-egress easement, one owner holds the underlying dirt (the servient estate) while the neighbor holds a recorded legal right to drive across it (the dominant estate). Because the easement language in your deed controls everything, your first step is reading the exact wording: if the deed expressly prohibits gates or requires 'unobstructed open passage,' you cannot install any gate without a recorded written amendment signed by every easement holder."
+    },
+    {
+      "type": "p",
+      "text": "If the deed is silent on gates, most US courts apply a 'reasonableness' balancing test. A servient owner may install a gate to contain livestock, keep children safe, or deter trespassers—provided the gate does not unreasonably burden the neighbor. In practice, courts routinely strike down padlocked manual gates on busy residential driveways, while upholding automatic opener gates or well-lit keypad gates where the neighbor receives free clickers, exit sensors, and uninterrupted access."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Fire Department Knox-Box & Minimum Clear Width Rules",
+      "text": "International Fire Code (IFC) Section 503 requires fire-apparatus access roads serving multiple homes to maintain at least 12 to 20 feet of unobstructed clear width and carry a fire-department rapid-entry key switch (Knox-Box) or SOS siren sensor on any locked or automated gate."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Breakdown: Manual vs. Keypad-Automated Shared Driveway Gates"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are framing a 12-foot double wood gate with no-sag steel kits or installing a 16-foot automated dual-swing barrier, driveway gates require heavier posts, deeper concrete footings, and dedicated access controls. Here is how typical shared-easement gate setups price out."
+    },
+    {
+      "type": "table",
+      "caption": "12-Ft to 16-Ft Shared Driveway Easement Gate Cost Comparison (Loam Soil)",
+      "headers": [
+        "Gate Configuration",
+        "Clear Opening",
+        "DIY Material & Hardware",
+        "Pro Installed Total",
+        "Easement Access Compliance"
+      ],
+      "rows": [
+        [
+          "Double Wood Gate w/ Steel No-Sag Frame",
+          "12 ft (two 6-ft leaves)",
+          "$450–$750 (frames + lumber + $165 kit)",
+          "$1,400–$2,400",
+          "Manual latch (often contested on shared drives)"
+        ],
+        [
+          "Double Aluminum/Steel Gate + Solar Opener",
+          "14–16 ft",
+          "$1,650–$2,500",
+          "$3,200–$4,800",
+          "High (free remotes + keypad + exit wand)"
+        ],
+        [
+          "Sliding / Cantilever Gate + Keypad",
+          "14–16 ft",
+          "$1,900–$2,800",
+          "$3,600–$5,500",
+          "High (zero swing clearance needed)"
+        ],
+        [
+          "Pedestrian Walk Gate Bypass (Side)",
+          "36\"–48\" wide",
+          "$180–$320 (frame + $75 kit)",
+          "$550–$950",
+          "Keeps delivery/foot traffic off main gate"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Structural Footings, Setbacks, and Neighbor Notice Best Practices"
+    },
+    {
+      "type": "p",
+      "text": "A 6-foot to 8-foot wide gate leaf exerts massive leverage on its hinge post. If the post shifts even 1/2 inch over winter, an automated gate binds and locks your neighbor out—creating immediate legal liability."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set 6x6 timber or 3-inch steel gate posts deep: Bury gate posts 36 to 48 inches deep (at least 1/3 post height and below your frost line) with 3 to 4 bags of 80-lb concrete ($7.25/bag, or $21.75–$29.00 per post).",
+        "Pull-off setback from the road: Set the gate 15 to 20 feet back from the public road edge so delivery trucks and neighbors do not block traffic while entering a keypad code.",
+        "Provide 30-day written notice & free access gear: Send your neighbor written notice before installation, supply at least two free remotes per household, and program a dedicated neighbor PIN code.",
+        "Call 811 before digging gate or keypad posts: Shared driveway aprons frequently hide buried electric, fiber, and water lines; get 811 locates before augering."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Easement Gate Approval & Build Process"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull the Recorded Easement Deed",
+          "text": "Review the exact grant language in your title policy or county recorder's office for any ban on gates or minimum width requirements."
+        },
+        {
+          "name": "Confirm Fire Marshal & County Permit Rules",
+          "text": "Verify clear opening width (12–20 ft), turnaround space, and Knox-Box requirements with your local fire district and building department ($125 permit allowance)."
+        },
+        {
+          "name": "Agree in Writing with Easement Neighbors",
+          "text": "Document who pays for installation, electricity/solar battery maintenance, and repair splits before ordering materials."
+        },
+        {
+          "name": "Frame Leaves with Steel No-Sag Kits",
+          "text": "Use telescoping steel gate frames with diagonal truss cables so heavy 6- to 8-foot leaves never sag or drag across the driveway."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "No-Sag Gate Frame & Safety Latch Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Building wide shared-driveway gates out of plain 2x4s almost guarantees sag within 12 months. For a 10- to 16-foot double driveway opening, a Heavy-Duty Wide Steel Gate Frame Kit (60\" to 96\" per leaf, heavy structural steel with heavy hinges and truss kit) keeps both leaves dead-square for years. If you are adding a companion 36- to 60-inch pedestrian bypass gate beside the driveway, an Adjust-A-Gate Steel Frame Gate Building Kit (36\"–60\" openings, powder-coated galvanized steel with diagonal truss cable, hinges, and latch) prevents sag, and pairing a backyard pool-adjacent walk gate with a MagnaLatch Top-Pull Magnetic Safety Gate Latch (Series 3, UV-stabilized polymer and stainless steel, 6-pin rekeyable lock) ensures child-safe latching."
+    },
+    {
+      "type": "cta",
+      "text": "Planning a shared driveway gate or pedestrian bypass? Price your posts, concrete bags, and double-gate hardware in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put a locked gate across a shared driveway easement?",
+      "a": "Only if your deed allows gates AND you give every easement holder keys, remotes, or keypad codes so their access is not unreasonably obstructed. Even then, courts often disfavor manual padlocked gates in favor of automated keypad gates."
+    },
+    {
+      "q": "How wide must a shared driveway gate be?",
+      "a": "Most residential shared-driveway gates need at least 12 to 14 feet of clear opening for passenger vehicles and delivery vans, while fire codes often mandate 16 to 20 feet if the drive serves multiple homes."
+    },
+    {
+      "q": "Can my neighbor force me to pay for half of a gate on my easement?",
+      "a": "No. Unless an existing recorded maintenance agreement covers gates, the owner who wants the gate generally pays 100% of the installation and opener maintenance costs."
+    },
+    {
+      "q": "How deep should 14-foot double-gate posts be buried?",
+      "a": "Set 6x6 wood or 3-inch steel driveway gate posts at least 36 to 48 inches deep—always below your local frost line—using 3 to 4 bags of 80-lb concrete ($7.25/bag) per post."
+    }
+  ],
+  "amazonProductIds": [
+    "adjust-a-gate-steel-no-sag-kit-60",
+    "adjust-a-gate-wide-double-kit-96",
+    "magnalatch-pool-code-safety-gate-latch"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/hoa-no-dig-temporary-pet-panel-loopholes/",
+    "/fence-permits-property-lines-and-hoa-rules/land-survey-cost-before-installing-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-vehicle-exit-sensor-wands-for-gates/"
+  ]
+}

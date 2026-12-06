@@ -1,0 +1,169 @@
+{
+  "slug": "horizontal-fence-board-takeoff-1x6-vs-1x4",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/horizontal-fence-board-takeoff-1x6-vs-1x4/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many boards for horizontal fence",
+  "title": "Horizontal Fence Board Takeoff: 1x6 vs. 1x4 Cedar With 1/4\" Shadow Gaps",
+  "seoTitle": "Horizontal Fence Board Takeoff: 1x6 vs. 1x4 With 1/4\" Gaps",
+  "metaDescription": "Horizontal cedar fence board takeoff: compare 1x6 (5.5\") vs. 1x4 (3.5\") boards with 1/4\" shadow gaps on 6-ft and 8-ft runs in our Material Calculator.",
+  "excerpt": "Modern horizontal cedar fences replace vertical pickets with long 1x6 or 1x4 boards stacked horizontally between posts. Use these height-and-gap formulas to calculate exact 8-foot board counts, mid-span stiffeners, and concealed steel post framing.",
+  "quickAnswer": "For a 6-foot-tall (72-inch) horizontal fence with 1/4-inch shadow gaps, you need 13 courses of 1x6 cedar boards (5.5-inch actual width; 5.75-inch pitch) or 20 courses of 1x4 cedar boards (3.5-inch actual width; 3.75-inch pitch) per 8-foot bay. On a 200 LF fence (25 bays), that equals 325 8-foot 1x6 boards or 500 8-foot 1x4 boards before adding a 10% waste buffer for end-trimming and knots.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic modern US backyard horizontal Western Red Cedar fence with crisp 1x6 horizontal boards separated by uniform 1/4-inch shadow gaps, concealed steel posts, green manicured lawn, warm golden hour sunlight, architectural photography, zero text or logos",
+    "alt": "Modern horizontal 1x6 Western Red Cedar fence with uniform 1/4-inch shadow gaps"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Vertical Course Formula: 1x6 vs. 1x4 Actual Dimensions"
+    },
+    {
+      "type": "p",
+      "text": "Unlike vertical fences where boards run side-by-side along the linear footage, horizontal fences stack boards vertically from the bottom clearance (typically 1.5 to 2 inches above turf) up to the 6-foot or 8-foot top rail. A surfaced 1x6 cedar board measures 5.5 inches tall, while a 1x4 measures 3.5 inches tall. Adding a 1/4-inch (0.25-inch) shadow gap gives you a vertical pitch of 5.75 inches for 1x6 boards and 3.75 inches for 1x4 boards."
+    },
+    {
+      "type": "p",
+      "text": "Divide your net board stack height (72 inches minus a 1.5-inch bottom grass clearance = 70.5 inches for a 6-foot fence) by the pitch: 70.5 / 5.75 = 12.26, rounding up to 13 courses of 1x6 boards (or 12 courses with a 1-inch top cap trim). With narrower 1x4 boards, 70.5 / 3.75 = 18.8, requiring 19 to 20 courses per bay—nearly 54% more boards and 54% more screws."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Span 8 Feet Without a Vertical Center Stiffener",
+      "text": "Horizontal 1x6 and 1x4 cedar boards spanning 8 feet between posts will twist, cup, and sag within two summers. Either space posts at 6-foot centers or screw a vertical 2x2 or 1x4 cedar stiffener batten down the center (4-foot mark) of every 8-foot bay."
+    },
+    {
+      "type": "h2",
+      "text": "Horizontal Board Takeoff Table for 6-Foot & 8-Foot Fences"
+    },
+    {
+      "type": "p",
+      "text": "Buying 8-foot or 12-foot horizontal boards minimizes butt-joint seams, though 6-foot post spacing (using 12-foot boards staggered over two bays) yields the straightest long-term lines. Below are exact 8-foot board counts for 100 LF, 200 LF, and 300 LF runs."
+    },
+    {
+      "type": "table",
+      "caption": "Horizontal 8-Foot Cedar Board Takeoff (1/4\" Shadow Gap + 10% Waste Buffer)",
+      "headers": [
+        "Board Size & Fence Height",
+        "Courses / Bay",
+        "100 LF (13 Bays)",
+        "200 LF (25 Bays)",
+        "300 LF (38 Bays)"
+      ],
+      "rows": [
+        [
+          "1x6 (5.5\") — 6-ft Fence",
+          "13 courses",
+          "186 boards",
+          "358 boards",
+          "544 boards"
+        ],
+        [
+          "1x4 (3.5\") — 6-ft Fence",
+          "20 courses",
+          "286 boards",
+          "550 boards",
+          "836 boards"
+        ],
+        [
+          "1x6 (5.5\") — 8-ft Fence",
+          "17 courses",
+          "243 boards",
+          "468 boards",
+          "711 boards"
+        ],
+        [
+          "1x4 (3.5\") — 8-ft Fence",
+          "26 courses",
+          "372 boards",
+          "715 boards",
+          "1,087 boards"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Post Upgrades, Concealed Steel Brackets, and End-Grain Caps"
+    },
+    {
+      "type": "p",
+      "text": "Standard 4x4 wood posts ($17.50 each) often twist as they dry, throwing horizontal shadow lines out of level across adjacent bays. Many builders upgrade to concealed galvanized steel structural post systems rated for 75–90 mph winds and face-wrap them with cedar trim so the posts never warp or rot at ground level. If you use 4x4 wood posts, crown every post with cast aluminum pyramid post caps or waterproof solar LED post cap lights to block top-down water rot."
+    },
+    {
+      "type": "p",
+      "text": "On sloped yards, horizontal fences are noticeably harder to build than vertical fences. On a moderate slope (+14% factor), you must either step each 8-foot bay cleanly—keeping every horizontal board dead level—or scribe tapered bottom starter boards. Never rack horizontal boards to follow a steep hill (+28% factor) unless your HOA approves angled slats, as it creates awkward wedge gaps at the posts."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use #8 x 2-inch 304 or 316 stainless steel trim-head screws ($38.00/box benchmark) so cedar tannins never leave black rust streaks down the horizontal boards.",
+        "Budget 6 screws per 8-foot 1x6 board (2 at each end post + 2 into the 4-foot center vertical stiffener) and 4 screws per 1x4 board.",
+        "Use a 1/4-inch tile spacer or plywood strip on both ends of each course to keep shadow gaps razor-consistent.",
+        "Note IRC pool safety rules: horizontal fences with 1/4-inch gaps are often climbable—check local pool barrier codes before enclosing a pool."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Installation Steps for Level Horizontal Shadow Lines"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Set Posts Dead Plumb at 6-Ft or 8-Ft Centers",
+          "text": "Space posts cleanly (ideally 6 feet on-center, or 8 feet with a vertical 2x2 center stiffener) and let concrete cure 24–48 hours."
+        },
+        {
+          "name": "Level the Bottom Starter Course",
+          "text": "Snap a laser or water-level line 1.5 to 2 inches above the highest turf point so the first board starts perfectly horizontal."
+        },
+        {
+          "name": "Stack Courses With 1/4-Inch Spacers",
+          "text": "Rest each new 1x6 or 1x4 course on 1/4-inch spacer shims and drive stainless trim screws 3/4 inch in from the board ends."
+        },
+        {
+          "name": "Cover Butt Joints With Trim Strips",
+          "text": "Screw vertical 1x2 or 1x4 cedar cover battens over the post faces to conceal cut board ends and create crisp architectural framing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 1x6 vs. 1x4 horizontal cedar lumber costs, screw boxes, and concealed steel post options in our Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use 1x6 or 1x4 boards for a horizontal fence?",
+      "a": "1x6 boards (5.5 inches) cost less per square foot, install 35% faster, and use fewer screws. 1x4 boards (3.5 inches) create a sleeker, more modern architectural rhythm with tighter shadow lines, but add roughly 45% to 55% to lumber and labor costs."
+    },
+    {
+      "q": "Can I use regular 5/8-inch dog-ear fence pickets turned sideways?",
+      "a": "You can, after trimming off the dog-ear corners, to save money—standard 5.5-inch cedar pickets ($3.45 each) are much cheaper than surfaced 1x6x8 S4S cedar boards. Just be sure to add a vertical center stiffener every 3 to 4 feet because 5/8-inch pickets warp faster than 3/4-inch 1x6 lumber."
+    },
+    {
+      "q": "How big should the gap be between horizontal fence boards?",
+      "a": "A 1/4-inch gap is standard for modern privacy—wide enough to allow air circulation and drainage, yet narrow enough to block direct views. For full zero-gap privacy, use tongue-and-groove horizontal cedar boards instead."
+    },
+    {
+      "q": "Are horizontal fences allowed around backyard swimming pools?",
+      "a": "Usually not without modification. Most US building codes following the IRC prohibit horizontal rails or boards spaced between 1-3/4 inches and 45 inches apart if they create a 'ladder effect' for small children. Always verify with your city inspector."
+    }
+  ],
+  "amazonProductIds": [
+    "postmaster-steel-fence-post-concealed-system",
+    "solar-led-4x4-fence-post-cap-lights-8pk",
+    "pyramid-black-aluminum-4x4-post-caps-12pk"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/gate-wheel-support-capacity-by-gate-weight/",
+    "/fence-post-concrete-and-takeoff-math/mixing-concrete-water-ratio-for-fence-posts/",
+    "/gate-hardware-latches-hinges-and-openers/best-smart-keypad-deadbolts-for-outdoor-gates/"
+  ]
+}

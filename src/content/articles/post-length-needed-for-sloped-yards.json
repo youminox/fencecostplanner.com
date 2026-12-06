@@ -1,0 +1,176 @@
+{
+  "slug": "post-length-needed-for-sloped-yards",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/post-length-needed-for-sloped-yards/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence post length on a hill",
+  "title": "Ordering Extra-Long 9-Ft & 10-Ft Posts for Sloped & Stepped Fence Bays",
+  "seoTitle": "Fence Post Length on a Hill: 9-Ft & 10-Ft Slope Math",
+  "metaDescription": "Calculate fence post length on a hill for racked (+14%) vs. stepped (+28%) yards. See 9-ft and 10-ft post math, frost depth rules, and run our fence calculator.",
+  "excerpt": "Standard 8-foot fence posts leave your concrete footing dangerously shallow the moment your yard drops more than a few inches per bay. Learn how to calculate exact 9-foot and 10-foot post lengths for racked and stepped slopes without violating frost-line burial codes.",
+  "quickAnswer": "To find the fence post length on a hill, add your finished fence height (typically 72 inches), your frost-line burial depth (24 to 42 inches), and the vertical drop across one bay for stepped panels. On a 6-foot fence with a 30-inch burial and a 12-inch bay drop, standard 8-foot (96-inch) posts are 18 inches too short—requiring 10-foot (120-inch) posts on the downhill side of every step, which raises total sloped build labor and material costs by +14% (racked) to +28% (stepped).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide-angle view of a newly installed 6-foot cedar privacy fence stepping cleanly down a grassy sloped American suburban backyard, showing taller 10-foot 4x4 posts cut flush on the downhill side with concrete crowns at ground level, warm late afternoon sunlight, zero text or logos",
+    "alt": "Stepped 6-foot cedar fence descending a sloped residential yard with extra-long posts"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 8-Foot Posts Fail on Sloped Yards"
+    },
+    {
+      "type": "p",
+      "text": "On a dead-flat lawn, an 8-foot (96-inch) 4x4 post gives you 72 inches above grade for a 6-foot privacy fence and 24 inches in the ground—or 66 inches above grade and 30 inches buried if you trim pickets or leave a 2-inch ground gap. The moment your yard slopes, that 96-inch budget disappears. Even a modest 10% grade drops 9.6 inches across a single 8-foot bay and 7.2 inches across a 6-foot bay."
+    },
+    {
+      "type": "p",
+      "text": "If you try to stretch an 8-foot post on a stepped fence, you end up burying the downhill post only 14 to 16 inches deep—well above the 1/3 burial rule and northern frost lines. Within two winters of freeze-thaw heave and spring windstorms, those shallow downhill posts lean and pull the entire bay out of plumb."
+    },
+    {
+      "type": "h2",
+      "text": "Racked vs. Stepped Slope Math: +14% vs. +28% Project Impact"
+    },
+    {
+      "type": "p",
+      "text": "Fence estimators price slopes in two tiers. A moderate slope (5% to 12% grade) uses racked panels, where rails angle parallel to the ground and pickets follow the grade like a parallelogram; this adds roughly +14% to project cost due to extra grading, shorter 6-foot bays, and angled cuts. A steep slope (over 12% grade, or rigid vinyl/aluminum panels that cannot rack) requires stepped panels, adding +28% for 9-foot or 10-foot posts, deeper holes, and stair-stepped triangle gaps under each bay."
+    },
+    {
+      "type": "table",
+      "caption": "Post Length & Cost Multiplier by Yard Slope (6-Ft Fence, 30\" Burial Depth)",
+      "headers": [
+        "Yard Grade & Method",
+        "Drop Per 8-Ft Bay",
+        "Required Post Length",
+        "Above-Grade + Burial Math",
+        "Slope Cost Factor"
+      ],
+      "rows": [
+        [
+          "Flat (0%–4% Grade)",
+          "0\"–4\"",
+          "8 ft (96\")",
+          "66\"–72\" above + 24\"–30\" buried",
+          "1.00x (Baseline)"
+        ],
+        [
+          "Moderate / Racked (5%–12%)",
+          "5\"–11.5\"",
+          "9 ft (108\") or 10 ft",
+          "72\" above + 30\" buried + 6\" trim",
+          "1.14x (+14%)"
+        ],
+        [
+          "Steep / Stepped (13%–20%)",
+          "12.5\"–19\"",
+          "10 ft (120\")",
+          "72\" + 16\" step + 30\" buried = 118\"",
+          "1.28x (+28%)"
+        ],
+        [
+          "Extreme / Northern Frost",
+          "20\"–24\" (use 6-ft bays)",
+          "12 ft (144\")",
+          "72\" + 15\" step + 42\" frost = 129\"",
+          "1.28x+ (+28% & up)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Exact Formula to Order 9-Ft, 10-Ft, or 12-Ft Posts"
+    },
+    {
+      "type": "p",
+      "text": "Before ordering lumber, walk your fence line with a 50-foot string line, line level, and tape measure. Drive a stake at the high corner, tie the string level to the low corner, and measure the vertical drop every 8 feet (or 6 feet for tight steps). Then run this formula for every downhill post:"
+    },
+    {
+      "type": "p",
+      "text": "Minimum Post Length (inches) = Fence Height (72\") + Bay Step Drop (inches) + Burial Depth (30\"–42\"). For example, on a 6-foot stepped privacy fence with a 14-inch drop per bay and a 30-inch burial depth, you need 72 + 14 + 30 = 116 inches, which rounds up to a 10-foot (120-inch) post. Never cut posts to final height until after the concrete cures and the top rail is fastened."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "IRC Pool & HOA Height Rules on Sloped Lots",
+      "text": "If your sloped fence encloses a swimming pool, IRC barrier codes require at least 48 inches of continuous height measured on the exterior (climbing) side with a maximum 4-inch gap under the bottom rail. On stepped panels, you will need ground-contact rot boards or buried triangular infill pickets to close the wedge gap."
+    },
+    {
+      "type": "h2",
+      "text": "Digging and Mixing Concrete on Hardpan and Hillside Clay"
+    },
+    {
+      "type": "p",
+      "text": "Hillsides often expose dense clay (+12% soil factor) or limestone/caliche (+25% soil factor) once you dig past the top 10 inches of topsoil. In addition, pouring dry concrete and dumping water into a sloped hole leads to weak, honeycombed footings. Mixing 80-lb concrete bags ($7.25/bag) in a portable tub or bucket mixer and troweling a 1-inch sloped crown above grade sheds hillside runoff away from the wood post."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "SDS-Max Clay Spade Chisel Bit: Forged 4.5\" x 17\" alloy steel spade that breaks through compacted hillside clay, roots, and caliche when paired with an SDS-Max rotary hammer.",
+        "Heavy-Duty Polyethylene Concrete Mixing Tub + Perforated Mixing Hoe: Mixes up to two 80-lb bags per batch cleanly on sloped turf without killing grass.",
+        "Cordless Variable-Speed Concrete & Mortar Paddle Mixer: Helical steel paddle blends lump-free 5-gallon batches for deep 10-foot gate and corner post footings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Lay Out a Sloped Fence Without Wasting Long Posts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure total grade drop with a line level",
+          "text": "Stretch mason's twine level between stakes in 25-foot segments to record exact inches of drop per 6-foot or 8-foot bay."
+        },
+        {
+          "name": "Shorten bays to 6 feet on slopes over 15%",
+          "text": "Reducing bay width from 8 feet to 6 feet cuts the vertical drop per step by 25%, often letting you use 10-foot posts instead of expensive 12-footers."
+        },
+        {
+          "name": "Dig downhill holes to full frost depth",
+          "text": "Measure hole depth from the lowest point of the sloped rim, not the uphill lip, so the concrete collar fully encases 30 to 42 inches of post."
+        },
+        {
+          "name": "Snap a top trim line and cut posts last",
+          "text": "Leave extra-long posts proud during setting, fasten rails and pickets, then saw off excess post tops at a 15-degree bevel to shed water."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your yard's linear footage and select Moderate (+14%) or Steep (+28%) slope in our Fence Cost Calculator to get an instant post-length and budget breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I rack or step my wood fence on a slope?",
+      "a": "Rack your fence when the slope is gradual (under 10–12% grade, or less than 10 inches of drop per 8-foot bay) so pickets follow the ground smoothly with no wedge gaps. Step the fence on steeper hills over 12% or when installing rigid vinyl or ornamental aluminum panels."
+    },
+    {
+      "q": "Can I use 8-foot posts on a hill if I dig shallower holes?",
+      "a": "No. Shallow holes under 24 inches (or above your local frost line) cause posts to heave, lean, and fail in high winds. Always maintain full 1/3 burial depth (30–42 inches) and upgrade to 9-foot or 10-foot posts."
+    },
+    {
+      "q": "Why do 9-foot fence posts cost nearly as much as 10-footers?",
+      "a": "Most big-box stores only stock 8-foot, 10-foot, and 12-foot 4x4 posts. Nine-foot posts are typically special-order or cut from 10-foot stock, so ordering 10-foot posts and trimming the tops in place is usually cheaper and faster."
+    },
+    {
+      "q": "How do I close the triangular gap under a stepped fence for dogs?",
+      "a": "Install a pressure-treated 2x6 or 2x8 ground-contact rot board along the bottom, or bury a wedge of treated lattice or extra picket offcuts along the uphill side of each stepped bay."
+    }
+  ],
+  "amazonProductIds": [
+    "cordless-sds-max-rotary-hammer-clay-spade",
+    "heavy-duty-concrete-mixing-tub-hoe",
+    "cordless-mud-concrete-paddle-mixer"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/wood-moisture-content-meter-check-before-stain/",
+    "/fence-post-concrete-and-takeoff-math/how-many-fence-posts-do-i-need-calculator-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-rubber-gate-stops-and-anti-rattle-bumpers/"
+  ]
+}

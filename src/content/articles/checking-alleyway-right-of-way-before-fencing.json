@@ -1,0 +1,177 @@
+{
+  "slug": "checking-alleyway-right-of-way-before-fencing",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/checking-alleyway-right-of-way-before-fencing/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "alley fence setback rules",
+  "title": "Alleyway Right-of-Way Setbacks: Trash Truck Clearance & Gate Widths",
+  "seoTitle": "Alleyway Fence Setback Rules: Trash Truck & Gate Clearances",
+  "metaDescription": "Check alley fence setback rules before digging. Avoid tear-out fines with 3–5 ft setbacks, trash truck clearances, and 811 checks. Use our Calculator.",
+  "excerpt": "Verify your rear property line against municipal alleyway right-of-way widths before setting corner posts. Covers standard 16- to 20-ft alley widths, garbage truck swing clearances, inward-swinging gate rules, and overhead utility easements.",
+  "quickAnswer": "Most US cities require rear alley fences to sit 0 to 5 feet inside your deeded property line—never inside the 16- to 20-foot public alleyway right-of-way (ROW)—and prohibit gates from swinging outward into the alley. Setting a fence on the apparent edge of gravel or asphalt frequently encroaches 2 to 6 feet onto city ROW, risking forced removal at $4.50/LF tear-out plus $650+ re-survey fees.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime view of a residential US gravel and paved rear alleyway lined with 6-foot cedar privacy fences set cleanly back from utility poles and trash collection cans, one double drive gate recessed 5 feet from the alley edge, natural overcast lighting, no text, no logos, no watermarks.",
+    "alt": "Residential rear alleyway with recessed cedar privacy fences and double drive gate"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the Gravel Edge Is Rarely Your Property Line"
+    },
+    {
+      "type": "p",
+      "text": "In older US urban grids and post-war suburbs, platted rear alleyways are typically 16 to 20 feet wide on paper, yet the city only paved or graveled the center 10 to 12 feet. That leaves a 2- to 5-foot grassy strip on each side that homeowners routinely mow and assume belongs to their backyard. Building a 6-foot privacy fence along that mown edge places your posts directly inside the public right-of-way."
+    },
+    {
+      "type": "p",
+      "text": "Municipal public works departments and utility crews retain full legal authority over the entire platted ROW width. If a garbage truck's automated side-arm clips your corner post, or a water main crew needs to trench that 3-foot strip, the city can tear down encroaching fencing without compensation and bill you for removal."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Zero Outward Gate Swing Into Public Alleys",
+      "text": "Even when your fence sits legally on your property line, virtually every US municipal code forbids gates from swinging outward over an alley, sidewalk, or public ROW. Alley walk gates (36–48 inches) and double driveway gates (10–14 feet) must swing inward into your yard or use a parallel sliding track."
+    },
+    {
+      "type": "h2",
+      "text": "Alleyway Setback, Gate Width & Clearance Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Alley setbacks depend on whether you are installing a solid perimeter run, a recessed trash-cart pad, or a rear garage driveway gate. Pulling a double gate back 3 to 5 feet from the alley edge gives vehicles and trash trucks a safe apron and prevents clipped hinges."
+    },
+    {
+      "type": "table",
+      "caption": "Typical US Municipal Alleyway Fence & Gate Clearance Standards",
+      "headers": [
+        "Alley Feature",
+        "Common Municipal Requirement",
+        "Recommended Design Spec",
+        "Cost / Material Impact"
+      ],
+      "rows": [
+        [
+          "Standard Rear Perimeter Fence",
+          "0–3 ft setback from platted ROW line",
+          "Set posts 4–6\" inside your survey pins",
+          "Zero ROW encroachment risk; $650 survey allowance"
+        ],
+        [
+          "Trash Can / Recycling Alcove",
+          "Must not block 12-ft drivable lane",
+          "Recess 3–4 ft deep x 6–8 ft wide pocket",
+          "Adds ~6–8 LF of fencing (+2 posts, 4 concrete bags)"
+        ],
+        [
+          "Alley Driveway Swing Gate",
+          "Inward swing only; 15–20 ft sight triangle",
+          "12-ft double gate recessed 5 ft from ROW",
+          "$165 drive gate hardware kit + 6x6 hinge posts"
+        ],
+        [
+          "Garbage Truck Clearance",
+          "14 ft vertical / 12–14 ft horizontal",
+          "Trim overhanging trees; no bollards in ROW",
+          "Protects corner posts from automated arm strikes"
+        ],
+        [
+          "Corner Sight Triangle (Alley + Street)",
+          "Max 30–36\" height within 10–15 ft of corner",
+          "Step down to 3-ft picket or open wrought iron",
+          "Prevents $125+ permit rejection & citation fines"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Overhead Power Lines, Sewer Mains & 811 Locates"
+    },
+    {
+      "type": "p",
+      "text": "Alleyways are primary utility corridors. Overhead electric distribution lines, fiber-optic drops, buried sanitary sewers, and gas mains commonly run right down the alley centerline or along the 5-foot utility easement inside your rear lot line. Before augering 30- to 36-inch post holes, submit an 811 locate request at least three business days ahead. Remember that 811 marks public mains—not private garage subpanels or yard irrigation lines."
+    },
+    {
+      "type": "p",
+      "text": "If a utility easement overlaps the back 5 feet of your deeded lot, most cities still allow you to fence to the property line, provided you install a 4- to 10-foot access gate or accept that the utility company can remove a panel if they must excavate a buried transformer or sewer lateral."
+    },
+    {
+      "type": "h2",
+      "text": "Layout Tools for Accurate Alley Property-Line Staking"
+    },
+    {
+      "type": "p",
+      "text": "Never eyeball an alley fence line from a neighbor's existing garage or fence—their structure may already be 3 feet out of bounds. Use reliable layout gear to pull exact offsets from your iron survey pins:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "330-Foot Open-Reel Fiberglass Surveyor Tape + 500-ft Mason String Line: Non-stretch dual-coated fiberglass reel marked in feet/inches and tenths to pull exact lot-depth measurements from your front iron pins to the rear alley corners.",
+        "Self-Leveling Outdoor Green Cross-Line Laser Level with Pulse Mode & Receiver: Projects crisp horizontal benchmarks up to 197 ft across uneven alley grades so stepped or racked panels stay dead-level.",
+        "Hands-Free Wrap-Around Magnetic Fence Post & Pipe Level (2-Axis): Straps onto 4x4 wood, 6x6 gate posts, or 2-3/8\" round steel posts to verify X and Y plumb simultaneously while concrete sets."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Verify Alleyway Right-of-Way Before Ordering Materials"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull Your Closing Plat & City GIS Map",
+          "text": "Check the platted alley width (usually 16, 18, or 20 ft) on your closing survey and compare it against your county GIS parcel overlay."
+        },
+        {
+          "name": "Locate Rear Iron Corner Pins",
+          "text": "Use a metal detector or hire a surveyor ($650 benchmark) to expose the buried rebar pins at both rear corners before stretching mason string."
+        },
+        {
+          "name": "Confirm Municipal Alley Setback & Sight Triangle",
+          "text": "Call city zoning to verify whether solid 6-ft fencing is allowed on the rear lot line or if a 3- to 5-ft setback applies near garage aprons."
+        },
+        {
+          "name": "Size Gate Posts & Concrete Depth",
+          "text": "For an alley driveway gate, upgrade hinge posts to 6x6x10 pressure-treated timber or heavy-wall steel set 36 to 42 inches deep with three 80-lb concrete bags per post."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to price your rear alley fence, recessed trash pocket, and inward-swinging drive gate? Enter your exact linear footage in our Fence Cost Calculator or Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put my fence right on the alley property line?",
+      "a": "In many cities, yes—provided your posts stay 100% on your deeded side of the platted right-of-way and your gates swing inward. However, some municipalities require a 2- to 5-foot setback from the alley edge for snow storage, trash carts, or garage sightlines."
+    },
+    {
+      "q": "What happens if my neighbor's alley fence is built into the right-of-way?",
+      "a": "A neighbor's existing encroachment does not grant you permission to match their line. Cities enforce ROW violations on a complaint or utility-project basis; matching an illegal line puts your new investment at risk of forced tear-out ($4.50/LF benchmark)."
+    },
+    {
+      "q": "How wide should an alley driveway gate be for a pickup truck or SUV?",
+      "a": "A minimum 10-foot opening works for compact cars, but a 12- to 14-foot double gate (or sliding cantilever gate) is strongly recommended for full-size pickups, trailers, and tight 90-degree turns off a narrow 16-foot alley."
+    },
+    {
+      "q": "Do I need a permit to replace an alley fence in the exact same spot?",
+      "a": "Often yes if the original fence sat inside the city right-of-way or if the replacement exceeds 50% of the run. Even when a permit ($125 typical allowance) is waived for like-for-like repairs, you must still call 811 before digging any post holes."
+    }
+  ],
+  "amazonProductIds": [
+    "outdoor-green-rotary-cross-line-laser-level",
+    "fiberglass-330ft-tape-measure-layout-kit",
+    "magnetic-fence-post-level-hands-free-4pk"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/backyard-privacy-fence-height-limits-6ft-vs-8ft/",
+    "/fence-permits-property-lines-and-hoa-rules/hoa-fence-approval-checklist-and-fees/",
+    "/gate-hardware-latches-hinges-and-openers/best-v-track-driveway-sliding-gate-wheels/"
+  ]
+}

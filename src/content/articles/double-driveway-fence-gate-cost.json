@@ -1,0 +1,178 @@
+{
+  "slug": "double-driveway-fence-gate-cost",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/double-driveway-fence-gate-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "double driveway fence gate cost",
+  "title": "Double Driveway Gate Cost (10–16 Ft): Framing, Drop Rods & 6x6 Posts",
+  "seoTitle": "Double Driveway Gate Cost (10–16 Ft): 6x6 Posts & Drop Rod Math",
+  "metaDescription": "Double driveway gate cost averages $950–$3,200 installed for 10–16 ft spans. See 6x6 post concrete math, steel frame kits, and run the Fence Cost Calculator.",
+  "excerpt": "A 10-foot to 16-foot double driveway fence gate costs $950 to $3,200 installed depending on material, 6x6 or steel post upgrades, and drop-rod anchoring. Proper footing depth and diagonal steel framing prevent the center gap from drooping.",
+  "quickAnswer": "A manual 10-foot to 16-foot double driveway fence gate costs $950 to $3,200 professionally installed, or $420 to $1,450 for DIY materials. Expect $950–$1,450 for chain-link, $1,250–$2,100 for cedar or pressure-treated wood with steel frames, $1,600–$2,700 for vinyl with internal aluminum rails, and $1,800–$3,200 for welded ornamental aluminum. Each leaf requires a 6x6 timber or heavy steel post set in 4 to 6 bags of 80-lb concrete plus an 18\"–24\" center drop rod.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide-angle photograph of a 12-foot double driveway cedar privacy gate standing open across a clean concrete residential driveway, supported by sturdy 6x6 posts, black steel diagonal frame braces, and a center cane bolt drop rod, late afternoon golden light, no text or logos",
+    "alt": "12-foot double driveway cedar privacy gate with 6x6 posts and center drop rod"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Double Driveway Gate Cost by Material and Opening Width"
+    },
+    {
+      "type": "p",
+      "text": "Double driveway gates split a wide 10-foot to 16-foot opening into two 5-foot to 8-foot swinging leaves. That split reduces individual hinge load compared to a single massive leaf, but each 6-foot-tall privacy leaf still weighs 110 to 175 lbs. Contractors price double driveway gates as a major structural add-on—reflecting heavier 6x6 or 3-inch steel posts, deeper concrete piers, steel frame reinforcements, and a center drop-rod (cane bolt) assembly."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Double Driveway Gate Cost Comparison (Manual Swing, 10–16 ft Total Width)",
+      "headers": [
+        "Material & Height",
+        "DIY Material Cost",
+        "Installed Cost (10–12 ft)",
+        "Installed Cost (14–16 ft)",
+        "Required Post Spec"
+      ],
+      "rows": [
+        [
+          "Chain-Link (4–6 ft)",
+          "$420 – $680",
+          "$950 – $1,300",
+          "$1,200 – $1,650",
+          "2-7/8\" Sch-40 Steel Pipe"
+        ],
+        [
+          "Pressure-Treated Pine (6 ft)",
+          "$550 – $850",
+          "$1,250 – $1,750",
+          "$1,600 – $2,150",
+          "6x6 PT or Concealed Steel"
+        ],
+        [
+          "Western Red Cedar (6 ft)",
+          "$680 – $1,050",
+          "$1,450 – $2,100",
+          "$1,850 – $2,550",
+          "6x6 Cedar / Steel PostMaster"
+        ],
+        [
+          "Vinyl Privacy (6 ft PVC)",
+          "$820 – $1,280",
+          "$1,600 – $2,350",
+          "$2,100 – $2,750",
+          "5x5 PVC w/ Aluminum Core"
+        ],
+        [
+          "Ornamental Aluminum (5–6 ft)",
+          "$950 – $1,450",
+          "$1,800 – $2,600",
+          "$2,400 – $3,200",
+          "3\" Heavy-Wall Aluminum"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "6x6 Posts, Steel Cores, and Concrete Footing Math"
+    },
+    {
+      "type": "p",
+      "text": "The number-one failure on double driveway gates is post lean—not hinge failure. A 6-foot-wide wood leaf hanging off a standard 4x4 post creates enough rotational torque in wet soil to pull the post out of plumb within 12 to 18 months, causing the two center leaves to collide or drop below the drop-rod receiver."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use 6x6 timbers or concealed galvanized steel posts: A 6x6 post has nearly triple the bending stiffness of a 4x4. Alternatively, galvanized steel structural brackets like the PostMaster concealed steel post system turn a wood privacy gate post into a 75–90 mph wind-rated anchor that never rots at the ground line.",
+        "Concrete math per gate post: Dig 12-inch to 14-inch diameter holes 36 to 42 inches deep (always below your local frost line). Each post takes 4 to 6 bags of 80-lb concrete ($29.00–$43.50 per post at $7.25/bag).",
+        "Foam vs. Concrete on heavy gates: While two-part expanding polyurethane post foam (such as Sika PostFix pouches) sets in 15–30 minutes and works great for standard line posts, most pros still pour wet-mixed 80-lb concrete on 12-ft+ driveway gate hinge posts for maximum mass and lateral shear resistance.",
+        "Avoid driven ground spikes on driveway gates: A 30-inch driven 4x4 ground spike post anchor is built for 4-ft picket or split-rail line posts—never use driven stakes to support a swinging 6-ft double driveway gate."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Slope Check Before Ordering a 12-Foot Swing Gate",
+      "text": "If your driveway slopes uphill away from the street by more than 4% to 6%, a standard inward-swinging double gate will scrape the pavement mid-arc. Either order rising-butt hinges, swing the gate downhill (if clear of the sidewalk), or switch to a sliding/cantilever gate."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Framing Checklist: Why Double Gates Need Drop Rods"
+    },
+    {
+      "type": "p",
+      "text": "A double gate cannot rely on a center latch alone to hold two 6-foot leaves rigid against wind gusts. Budget $165 to $280 for a complete driveway gate hardware kit that locks the passive leaf into the ground:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Internal Steel Gate Frames (2 Kits)",
+          "text": "Each 5-ft to 8-ft leaf needs its own welded steel frame or telescoping steel truss kit so the outer corners cannot sag toward the driveway center."
+        },
+        {
+          "name": "18-Inch to 24-Inch Drop Rod (Cane Bolt)",
+          "text": "Mount a heavy 5/8-inch forged steel drop rod on the passive leaf and drill a 3/4-inch receiver sleeve into the concrete or asphalt driveway—or set a buried PVC pipe sleeve in gravel/turf."
+        },
+        {
+          "name": "Spring-Loaded Gate Caster Wheels (Optional on Rough Grades)",
+          "text": "If your driveway is uneven gravel or cracked asphalt, spring-loaded casters take dead weight off the hinge post, though they should never replace a rigid steel frame."
+        },
+        {
+          "name": "Heavy-Duty Lockable Center Latch",
+          "text": "Connects the active leaf to the anchored passive leaf with a padlockable hasp or dual-keyed cylinder."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DIY vs. Pro Installation & Future Automation Readiness"
+    },
+    {
+      "type": "p",
+      "text": "If you plan to add a solar or 120V automatic swing gate opener within the next few years, build the gate for automation on day one. That means setting 6x6 or heavy steel posts 6 inches deeper, leaving a 1-1/2-inch rigid horizontal mount rail at actuator height, and running a 1-inch Schedule-40 PVC conduit sleeve under the driveway apron before pouring concrete or laying pavers. Retrofitting conduit under an existing concrete driveway later can add $450 to $900 in boring costs."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Call 811 and Check Setback Rules First",
+      "text": "Many US municipalities require driveway gates to sit 18 to 20 feet back from the street curb or sidewalk so a parked vehicle does not block traffic while waiting for the gate to open. Always verify city setback rules and call 811 before digging 42-inch gate piers."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to budget your driveway gate alongside your perimeter fence? Run your exact linear feet, soil type, and double-gate hardware add-ons in the Fence Cost Calculator or Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How wide should a double driveway fence gate be?",
+      "a": "A 12-foot clear opening is the standard residential minimum for cars, pickups, and SUVs. If you pull a boat trailer, RV, or wide utility trailer—or if the driveway turns at an angle—step up to 14 or 16 feet wide."
+    },
+    {
+      "q": "How many bags of concrete do double driveway gate posts need?",
+      "a": "Plan on 4 to 6 bags of 80-lb concrete ($7.25/bag) per gate post in a 12-to-14-inch hole dug 36 to 42 inches deep. That equals $58 to $87 in concrete for the two gate piers."
+    },
+    {
+      "q": "Can I use 4x4 posts for a 12-foot double wood gate?",
+      "a": "No. Standard 4x4 wood posts will twist and lean under the weight of two 6-foot-wide privacy leaves. Always upgrade to 6x6 posts or concealed galvanized steel structural posts for any double driveway gate."
+    },
+    {
+      "q": "Do double driveway gates require a permit in the US?",
+      "a": "Most cities include driveway gates under your standard fence permit ($75–$175), but many enforce a 18-to-20-foot setback from the street edge so vehicles clear the sidewalk while the gate opens."
+    }
+  ],
+  "amazonProductIds": [
+    "no-dig-4x4-ground-spike-post-anchors",
+    "sika-postfix-expanding-fence-post-foam",
+    "postmaster-steel-fence-post-concealed-system"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/temporary-construction-or-pet-gate-barrier-cost/",
+    "/gate-grading-removal-and-add-on-costs/grading-soil-and-swale-drainage-under-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-solar-automatic-swing-gate-openers/"
+  ]
+}

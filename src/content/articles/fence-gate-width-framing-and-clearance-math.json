@@ -1,0 +1,186 @@
+{
+  "slug": "fence-gate-width-framing-and-clearance-math",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/fence-gate-width-framing-and-clearance-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence gate framing rough opening math",
+  "title": "Gate Rough Opening Math: Subtracting Hinge Gaps & Latch Clearances",
+  "seoTitle": "Fence Gate Framing Rough Opening Math: Hinge Gaps & Latch Clearances",
+  "metaDescription": "Master fence gate framing rough opening math: subtract hinge, latch, and double-gate center gaps so your wood, vinyl, or steel gate swings cleanly.",
+  "excerpt": "Building or ordering a residential fence gate fails most often when the clear opening between posts does not match the actual gate leaf width plus hardware clearances. This guide gives exact subtraction formulas for single walk gates and double driveway gates.",
+  "quickAnswer": "For a standard single wood walk gate, subtract 1.0 to 1.25 inches total from your post-to-post rough opening (1/2 inch on the hinge side plus 1/2 to 3/4 inch on the latch side). For a double gate, subtract 1.75 to 2.0 inches total across both leaves (two 1/2-inch hinge gaps plus a 3/4-to-1-inch center meet gap) so the leaves never bind during summer humidity.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Detailed eye-level photograph of a freshly built cedar wood privacy fence walk gate showing crisp 1/2-inch vertical gap on the black steel latch side and clean ground clearance above concrete pavers, natural daylight, US residential backyard, zero text or logos",
+    "alt": "Cedar wood fence walk gate showing proper latch gap clearance and black steel hardware"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Rough Opening vs. Actual Gate Leaf Width"
+    },
+    {
+      "type": "p",
+      "text": "When a homeowner asks for a '4-foot walk gate' or a '10-foot double driveway gate,' they are usually thinking about the clear opening between the two gate posts—48 inches or 120 inches. If you frame a wood gate leaf to a full 48 inches wide and set your posts 48 inches apart, the gate will not fit into the opening."
+    },
+    {
+      "type": "p",
+      "text": "Every swinging gate needs breathing room on both vertical edges for hinge barrel swing, latch striker clearance, and seasonal wood swelling. Pre-fab vinyl, aluminum, and chain-link gates already come undersized by the manufacturer (for example, a '48-inch' chain-link gate leaf typically measures 44.5 to 45 inches wide to leave room for male/female hinges and a fork latch). Site-built wood gates, however, depend entirely on your framing math."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Gate Clearance Subtraction Table by Material"
+    },
+    {
+      "type": "p",
+      "text": "Use the reference table below to size your gate frame before cutting rails or ordering pre-assembled leaves. Always measure the actual inside-to-inside distance between cured gate posts at both the top and bottom before cutting your gate frame."
+    },
+    {
+      "type": "table",
+      "caption": "Gate Rough Opening to Gate Leaf Width Formulas (Single & Double Gates)",
+      "headers": [
+        "Gate Type & Material",
+        "Hinge Side Gap",
+        "Latch / Center Gap",
+        "Total Subtraction",
+        "Example for 48\" / 120\" Opening"
+      ],
+      "rows": [
+        [
+          "Single Wood Gate (Standard T-Hinge)",
+          "1/2\" (0.50\")",
+          "1/2\" – 3/4\" (0.50\"–0.75\")",
+          "1.00\" – 1.25\"",
+          "48\" RO -> 46-3/4\" to 47\" Leaf"
+        ],
+        [
+          "Single Wood Gate (Heavy Strap / Wrap)",
+          "3/4\" (0.75\")",
+          "3/4\" (0.75\")",
+          "1.50\"",
+          "48\" RO -> 46-1/2\" Leaf"
+        ],
+        [
+          "Double Wood Gate (2 Leaves)",
+          "1/2\" each side (1.00\")",
+          "3/4\" – 1\" center gap",
+          "1.75\" – 2.00\"",
+          "120\" RO -> Two 59\" Leaves"
+        ],
+        [
+          "Pre-Fab Vinyl Gate (48\" Nominal)",
+          "3/4\" – 1\" (adjustable)",
+          "3/4\" – 1\" (striker)",
+          "1.50\" – 2.00\"",
+          "48\" RO -> 46\"–46.5\" Leaf"
+        ],
+        [
+          "Aluminum Pool Gate (Self-Closing)",
+          "1\" (spring hinge)",
+          "1\" (magnetic latch)",
+          "2.00\"",
+          "48\" RO -> 46\" Leaf"
+        ],
+        [
+          "Chain-Link Walk Gate (48\" Nominal)",
+          "1.5\" – 1.75\" (frame hinge)",
+          "1.5\" – 1.75\" (fork latch)",
+          "3.00\" – 3.50\"",
+          "48\" RO -> 44.5\"–45\" Frame"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Vertical Ground Clearance and Frost-Heave Allowance"
+    },
+    {
+      "type": "p",
+      "text": "Horizontal gaps are only half the equation. If your gate scrapes turf or concrete pavers as it swings open, you will rip hinges off the post within one season. Set the bottom of a wood or vinyl gate 2.0 to 3.0 inches above finished grade on flat ground."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sloped driveways or uphill swing: Always measure the elevation rise along the full 90-degree arc of the gate swing. If the yard rises 2.5 inches over the 4-foot swing radius, either swing the gate downhill (if code allows) or raise the bottom clearance to 3.5 inches.",
+        "Snow and frost-heave zones: In northern US states where concrete aprons or soil lift 1 to 2 inches in January, leave a full 3 inches under the gate bottom—or add a removable 2-inch gap block for pets.",
+        "Pool code bottom limit: For IRC pool barriers, keep the bottom gap at 2 inches minimum for swing clearance and 4 inches maximum so a 4-inch sphere cannot pass underneath."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Hinge-Side Picket Binding on Outward-Swinging Gates",
+      "text": "When pickets are nailed to the exterior face of a flush-framed gate, the hinge-side picket edge rotates inward toward the post as the gate opens 90 degrees. Leave a 1/2-inch gap or bevel the hinge-side picket edge at 45 degrees so it does not pinch against the post."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Framing Takeoff for a 48-Inch Wood Walk Gate"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Actual Cured Post-to-Post Opening",
+          "text": "Wait until gate post concrete has set, then measure inside-to-inside width at the top, middle, and bottom. Use the smallest of the three measurements as your true rough opening (RO)."
+        },
+        {
+          "name": "Calculate Frame Width and Cut Rails",
+          "text": "Subtract 1.25 inches from your true RO (for a 48\" RO, target 46-3/4\"). If using vertical 2x4 stiles on the outside, subtract another 3 inches (two 1.5\" stiles) to get your horizontal rail cut length of 43-3/4 inches."
+        },
+        {
+          "name": "Install Diagonal Compression Brace",
+          "text": "Cut a 2x4 diagonal brace running from the bottom hinge corner up to the top latch corner so gravity transfers straight into the lower hinge post."
+        },
+        {
+          "name": "Mount Hinges, Shims, and Latch",
+          "text": "Rest the gate leaf on 2.5-inch spacer blocks, wedge 1/2-inch shims on the hinge side, screw in your heavy-duty hinges, and pull the shims before mounting the latch striker."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Gate Posts From Rot and Sag"
+    },
+    {
+      "type": "p",
+      "text": "Even perfect gate framing fails if the hinge post twists or rots at ground level. Upgrading gate posts to concealed galvanized steel structural post systems eliminates wood warp in 75–90 mph wind zones while letting you cover the steel core with matching cedar pickets. Topping exposed wood posts with cast aluminum pyramid caps or solar LED post caps also seals vulnerable end-grain against rain penetration."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to build your full yard material list? Enter your gate widths and linear feet into our Material & Post Takeoff Calculator or price total hardware and concrete in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the standard rough opening for a 4-foot walk gate?",
+      "a": "Set your gate posts at 48 inches inside-to-inside for a standard 4-foot walk gate, then build your wood gate leaf to 46-3/4 or 47 inches wide. If buying a pre-fab vinyl or chain-link gate, check the manufacturer's exact 'fits opening' spec first—many 4-ft chain-link gates actually require a 48-inch post-to-post opening because the leaf is built to 44.5 inches."
+    },
+    {
+      "q": "How much gap should be between double fence gates?",
+      "a": "Leave a 3/4-inch to 1-inch center gap between the two meeting leaves of a double driveway gate. This prevents the center stiles from rubbing during humid summer months and leaves room for a drop-rod latch or cane bolt receiver."
+    },
+    {
+      "q": "What size hardware kit should I budget for a residential gate?",
+      "a": "Benchmark residential hardware runs roughly $75 for a standard walk gate kit (two heavy hinges, gravity latch, and fasteners) and $165 for a double driveway gate hardware kit (four heavy strap hinges, two cane bolts/drop rods, and a lockable center latch)."
+    },
+    {
+      "q": "Should a residential yard gate swing inward or outward?",
+      "a": "Standard yard walk gates usually swing inward toward the yard so they do not block sidewalks or hit parked cars. However, IRC pool barrier codes strictly require pool gates to swing outward away from the pool area."
+    }
+  ],
+  "amazonProductIds": [
+    "postmaster-steel-fence-post-concealed-system",
+    "solar-led-4x4-fence-post-cap-lights-8pk",
+    "pyramid-black-aluminum-4x4-post-caps-12pk"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/80lb-vs-60lb-vs-50lb-fast-setting-concrete-cost/",
+    "/fence-post-concrete-and-takeoff-math/gravel-drainage-base-in-fence-post-holes/",
+    "/gate-hardware-latches-hinges-and-openers/best-composite-fence-gate-hardware-kits/"
+  ]
+}

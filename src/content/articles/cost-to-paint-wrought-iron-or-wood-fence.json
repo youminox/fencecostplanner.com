@@ -1,0 +1,175 @@
+{
+  "slug": "cost-to-paint-wrought-iron-or-wood-fence",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/cost-to-paint-wrought-iron-or-wood-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to paint a fence per foot",
+  "title": "Cost to Spray Paint a Wood or Wrought Iron Fence: Primer & Coat Math",
+  "seoTitle": "Cost to Paint a Fence Per Foot: Wood vs. Wrought Iron (2026 Guide)",
+  "metaDescription": "Painting a fence costs $4–$10/LF for wood and $7–$16/LF for wrought iron installed. Compare rust-inhibitive primer, airless spray vs. electrostatic math, and DIY.",
+  "excerpt": "Solid exterior acrylic paint transforms a weathered wood picket fence or rusted wrought-iron perimeter—but prep labor and primer coats determine whether it lasts 7 years or peels in 12 months. Compare wood vs. iron painting costs per linear foot.",
+  "quickAnswer": "Painting a fence costs $4.00 to $10.00 per linear foot professionally for wood ($800 to $2,000 for 200 LF) and $7.00 to $16.00 per linear foot for wrought iron ($1,400 to $3,200 for 200 LF) due to wire-brushing rust and overspray masking. DIY paint and primer materials run $1.50 to $3.50 per linear foot, with 15%–25% spray-loss waste on open iron pickets.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US front-yard photograph showing a classic black wrought iron fence being freshly spray-painted with satin black direct-to-metal paint over red-oxide rust primer, neat canvas drop cloths protecting sidewalk and shrubs, morning natural light, zero text or watermarks",
+    "alt": "Black wrought iron residential fence freshly painted over rust-inhibitive primer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cost to Paint a Wood vs. Wrought Iron Fence Per Linear Foot"
+    },
+    {
+      "type": "p",
+      "text": "Painting a fence is fundamentally different from staining one. Stain penetrates wood pores and fades gradually; paint forms a film-forming topcoat over primer. On wood picket fences, paint delivers crisp white or charcoal curb appeal, though it requires scraping and priming every 5 to 8 years. On wrought iron and steel ornamental fences, paint is essential corrosion armor—skipping rust removal and zinc-rich or direct-to-metal (DTM) primer causes flaking rust bubbles within one wet winter."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Fence Painting Costs Per Linear Foot (200-LF Benchmark, Both Sides)",
+      "headers": [
+        "Fence Material & Paint Method",
+        "Materials / LF",
+        "Prep + Spray Labor / LF",
+        "Total Installed / LF",
+        "200-LF Yard Total"
+      ],
+      "rows": [
+        [
+          "Wood Picket / Privacy (Primer + 2 Coats Acrylic, Pro)",
+          "$1.60–$2.50",
+          "$2.40–$7.50",
+          "$4.00–$10.00",
+          "$800–$2,000"
+        ],
+        [
+          "Wood Fence (DIY Airless Sprayer + Acrylic)",
+          "$1.50–$2.40",
+          "$0 (DIY)",
+          "$1.50–$2.40",
+          "$300–$480"
+        ],
+        [
+          "Wrought Iron (Wire Brush + Rust Primer + DTM, Pro)",
+          "$2.20–$3.50",
+          "$4.80–$12.50",
+          "$7.00–$16.00",
+          "$1,400–$3,200"
+        ],
+        [
+          "Wrought Iron (Electrostatic Specialty Coating, Pro)",
+          "$3.00–$4.50",
+          "$9.00–$14.50",
+          "$12.00–$19.00",
+          "$2,400–$3,800"
+        ],
+        [
+          "Wrought Iron (DIY Brush/Mitt + Rust-Oleum Enamel)",
+          "$1.75–$3.00",
+          "$0 (DIY)",
+          "$1.75–$3.00",
+          "$350–$600"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Primer, Paint, and Overspray Math for Wood vs. Iron"
+    },
+    {
+      "type": "p",
+      "text": "On a 200-LF, 6-foot solid wood fence (2,400 sq ft total), expect 1 gallon of exterior bonding/stain-blocking primer per 250–300 sq ft (8–10 gallons) plus 12–14 gallons of 100% acrylic exterior satin paint for two coats. Always use an oil-based or shellac-based tannin-blocking primer on bare cedar or redwood knots; water-based primers alone let cedar tannins bleed brown rings through white paint."
+    },
+    {
+      "type": "p",
+      "text": "Wrought iron uses far less square-footage coverage per linear foot, yet airless spraying open pickets wastes 20% to 35% of paint into the air unless you hold a cardboard or plywood backer shield behind each picket. For DIYers painting wrought iron on a breezy day, lambskin painting mitts or 4-inch mini-rollers eliminate overspray on parked cars while coating all four sides of 1/2-inch pickets faster than a brush."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why Electrostatic Painting Costs More—and When It Pays Off",
+      "text": "Electrostatic painters charge $12 to $19/LF for wrought iron because they ground the metal fence and positively charge the atomized epoxy-urethane mist. Paint wraps 360 degrees around ornamental scrolls with almost zero overspray—ideal for ornate historic ironwork near parked cars or pools."
+    },
+    {
+      "type": "h2",
+      "text": "Don't Paint Over Seized Gate Hinges or Flaking Latches"
+    },
+    {
+      "type": "p",
+      "text": "Spraying heavy acrylic or oil enamel directly over hinge barrels, gravity latch bars, and spring tensioners glues moving parts shut and chips off the first week the gate swings. Remove or mask gate hardware before priming, inspect for worn lag screws or sagging hinges, and swap corroded parts for black powder-coated or 304 stainless hardware once the finish coat cures."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Prep & Painting Sequence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Scrape, Sand, or Wire-Brush All Loose Scale",
+          "text": "On wood, scrape peeling paint and feather-sand edges with 80-grit paper. On wrought iron, run a knotted wire cup brush on an angle grinder over weld joints, finials, and bottom rails where sprinkler rust starts."
+        },
+        {
+          "name": "Degrease and Apply Rust-Converter or Wood Primer",
+          "text": "Wipe iron with mineral spirits or TSP substitute and coat bare metal with rust-inhibitive zinc or red-oxide DTM primer. Spot-prime bare wood knots with tannin-blocking primer."
+        },
+        {
+          "name": "Shield Landscaping and Neighboring Surfaces",
+          "text": "Lay canvas drop cloths along both sides of the fence and tape cardboard shields behind open iron pickets if spraying with an airless rig."
+        },
+        {
+          "name": "Apply Two Thin Finish Coats and Reinstall Hardware",
+          "text": "Spray or roll two thin coats of 100% acrylic exterior paint (wood) or oil-modified urethane DTM enamel (iron), allowing full recoat cure time before remounting gate latches and hinges."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fresh Gate Hardware to Pair With a Newly Painted Fence"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "12-Inch Heavy-Duty Black Powder-Coated Strap Hinges (Lag Bolt Pair): 3/16-inch powder-coated steel straps rated up to 150 lb per pair with 3/8-inch black lag screws match freshly painted black iron or wood accents.",
+        "Heavy-Duty Self-Latching Gravity Gate Latch with Pull Cord Kit: Zinc-plated black steel spring-free latch with stainless pull cable resists chipping better than painted-over old latches.",
+        "White or Black Stainless-Steel Vinyl Fence Gate Hinge & Latch Kit: 304 stainless powder-coated hinges with 1/2\"–1-1/2\" gap adjustment upgrade neighboring or mixed-material walk gates cleanly."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Deciding between painting a wood fence, stripping wrought iron, or replacing with low-maintenance aluminum? Compare 20-year upkeep in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should you paint or stain a wood privacy fence?",
+      "a": "Most US fencing pros recommend penetrating stain over paint for wood privacy fences. Paint seals moisture inside the wood and eventually peels, requiring scraping before recoating, whereas oil stain breathes and only needs a wash before recoating."
+    },
+    {
+      "q": "What is the best paint for a rusted wrought iron fence?",
+      "a": "Use a wire brush and rust-converting or zinc-rich metal primer on bare steel, followed by two coats of oil-modified urethane or direct-to-metal (DTM) exterior enamel in satin black."
+    },
+    {
+      "q": "How long does painted wrought iron last before needing repainting?",
+      "a": "A properly wire-brushed, primed, and two-coat DTM-painted wrought iron fence typically lasts 7 to 10 years in dry climates and 4 to 6 years in humid coastal or heavy-snow road-salt regions."
+    },
+    {
+      "q": "Is it cheaper to spray or brush a fence?",
+      "a": "Airless spraying cuts labor hours by 60% to 75% on wood privacy fences, making pro quotes much lower. On open wrought iron pickets, brush-and-mitt application avoids 25%–35% paint overspray waste and masking labor."
+    }
+  ],
+  "amazonProductIds": [
+    "heavy-duty-strap-hinges-12in-black-pair",
+    "gravity-self-latching-fence-gate-latch",
+    "vinyl-fence-gate-hardware-kit-stainless"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/custom-steel-frame-wood-gate-cost/",
+    "/gate-grading-removal-and-add-on-costs/old-fence-removal-and-disposal-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-wrought-iron-weld-on-barrel-hinges/"
+  ]
+}

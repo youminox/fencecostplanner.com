@@ -1,0 +1,590 @@
+[
+  {
+    "slug": "western-red-cedar-privacy",
+    "name": "Western Red Cedar Privacy",
+    "shortName": "Cedar Privacy",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 15.0,
+      "6ft": 20.5,
+      "8ft": 28.0
+    },
+    "laborCostPerLf": {
+      "4ft": 14.0,
+      "6ft": 18.0,
+      "8ft": 23.0
+    },
+    "installedRangePerLf": "$32\u2013$48/LF",
+    "walkGateAddedCost": 380,
+    "doubleDriveGateAddedCost": 950,
+    "lifespanYears": 20,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 2.75,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 75,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "fence-stains-sealers-and-paint-sprayers"
+  },
+  {
+    "slug": "pressure-treated-pine-privacy",
+    "name": "Pressure-Treated Pine Privacy",
+    "shortName": "Treated Pine",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 10.5,
+      "6ft": 14.0,
+      "8ft": 19.5
+    },
+    "laborCostPerLf": {
+      "4ft": 13.0,
+      "6ft": 17.0,
+      "8ft": 21.5
+    },
+    "installedRangePerLf": "$24\u2013$38/LF",
+    "walkGateAddedCost": 320,
+    "doubleDriveGateAddedCost": 820,
+    "lifespanYears": 15,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 2.6,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 70,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "fence-stains-sealers-and-paint-sprayers"
+  },
+  {
+    "slug": "redwood-privacy",
+    "name": "California Redwood Privacy",
+    "shortName": "Redwood",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 20.0,
+      "6ft": 27.5,
+      "8ft": 36.0
+    },
+    "laborCostPerLf": {
+      "4ft": 16.0,
+      "6ft": 20.5,
+      "8ft": 26.0
+    },
+    "installedRangePerLf": "$40\u2013$58/LF",
+    "walkGateAddedCost": 440,
+    "doubleDriveGateAddedCost": 1100,
+    "lifespanYears": 22,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 2.9,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 75,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "fence-stains-sealers-and-paint-sprayers"
+  },
+  {
+    "slug": "board-on-board-wood",
+    "name": "Board-on-Board Cedar Privacy",
+    "shortName": "Board-on-Board",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 18.5,
+      "6ft": 25.0,
+      "8ft": 33.5
+    },
+    "laborCostPerLf": {
+      "4ft": 16.5,
+      "6ft": 21.0,
+      "8ft": 26.5
+    },
+    "installedRangePerLf": "$38\u2013$56/LF",
+    "walkGateAddedCost": 420,
+    "doubleDriveGateAddedCost": 1050,
+    "lifespanYears": 22,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 3.2,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.5,
+    "windRatingMph": 85,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "gate-hardware-latches-hinges-and-openers"
+  },
+  {
+    "slug": "shadowbox-wood",
+    "name": "Shadowbox Good-Neighbor Wood",
+    "shortName": "Shadowbox",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 16.0,
+      "6ft": 22.0,
+      "8ft": 29.0
+    },
+    "laborCostPerLf": {
+      "4ft": 15.0,
+      "6ft": 19.0,
+      "8ft": 24.0
+    },
+    "installedRangePerLf": "$34\u2013$50/LF",
+    "walkGateAddedCost": 390,
+    "doubleDriveGateAddedCost": 980,
+    "lifespanYears": 19,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 3.1,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 90,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "fence-stains-sealers-and-paint-sprayers"
+  },
+  {
+    "slug": "horizontal-modern-slat",
+    "name": "Horizontal Modern Cedar Slat",
+    "shortName": "Horizontal Cedar",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 22.0,
+      "6ft": 30.0,
+      "8ft": 40.0
+    },
+    "laborCostPerLf": {
+      "4ft": 19.0,
+      "6ft": 24.0,
+      "8ft": 30.0
+    },
+    "installedRangePerLf": "$44\u2013$66/LF",
+    "walkGateAddedCost": 480,
+    "doubleDriveGateAddedCost": 1220,
+    "lifespanYears": 22,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 3.0,
+    "postSpacingFt": 6,
+    "concreteBags80lbPerPost": 2.5,
+    "windRatingMph": 85,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "post-bases-anchors-caps-and-brackets"
+  },
+  {
+    "slug": "white-vinyl-privacy",
+    "name": "White Vinyl Privacy (PVC)",
+    "shortName": "White Vinyl",
+    "categoryGroup": "Vinyl",
+    "materialCostPerLf": {
+      "4ft": 18.0,
+      "6ft": 23.0,
+      "8ft": 31.0
+    },
+    "laborCostPerLf": {
+      "4ft": 13.5,
+      "6ft": 17.5,
+      "8ft": 23.0
+    },
+    "installedRangePerLf": "$32\u2013$50/LF",
+    "walkGateAddedCost": 450,
+    "doubleDriveGateAddedCost": 1150,
+    "lifespanYears": 30,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.4,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 105,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "gate-hardware-latches-hinges-and-openers"
+  },
+  {
+    "slug": "tan-woodgrain-vinyl",
+    "name": "Tan / Woodgrain Textured Vinyl",
+    "shortName": "Woodgrain Vinyl",
+    "categoryGroup": "Vinyl",
+    "materialCostPerLf": {
+      "4ft": 21.0,
+      "6ft": 27.5,
+      "8ft": 36.0
+    },
+    "laborCostPerLf": {
+      "4ft": 14.0,
+      "6ft": 18.0,
+      "8ft": 24.0
+    },
+    "installedRangePerLf": "$38\u2013$56/LF",
+    "walkGateAddedCost": 490,
+    "doubleDriveGateAddedCost": 1240,
+    "lifespanYears": 30,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.4,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 110,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "post-bases-anchors-caps-and-brackets"
+  },
+  {
+    "slug": "vinyl-picket",
+    "name": "Vinyl Spaced Picket",
+    "shortName": "Vinyl Picket",
+    "categoryGroup": "Vinyl",
+    "materialCostPerLf": {
+      "4ft": 15.5,
+      "6ft": 20.5,
+      "8ft": 26.0
+    },
+    "laborCostPerLf": {
+      "4ft": 12.0,
+      "6ft": 15.5,
+      "8ft": 20.0
+    },
+    "installedRangePerLf": "$24\u2013$38/LF",
+    "walkGateAddedCost": 390,
+    "doubleDriveGateAddedCost": 980,
+    "lifespanYears": 30,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.35,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 1.5,
+    "windRatingMph": 115,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "post-bases-anchors-caps-and-brackets"
+  },
+  {
+    "slug": "vinyl-three-rail-ranch",
+    "name": "Vinyl 3-Rail Split/Ranch",
+    "shortName": "Vinyl Ranch",
+    "categoryGroup": "Vinyl",
+    "materialCostPerLf": {
+      "4ft": 11.5,
+      "6ft": 15.0,
+      "8ft": 19.0
+    },
+    "laborCostPerLf": {
+      "4ft": 9.5,
+      "6ft": 12.0,
+      "8ft": 15.0
+    },
+    "installedRangePerLf": "$18\u2013$28/LF",
+    "walkGateAddedCost": 340,
+    "doubleDriveGateAddedCost": 880,
+    "lifespanYears": 32,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.25,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 1.5,
+    "windRatingMph": 130,
+    "hoaFriendly": true,
+    "poolCodeEligible": false,
+    "bestAmazonCategory": "post-hole-diggers-augers-and-drivers"
+  },
+  {
+    "slug": "black-aluminum-ornamental",
+    "name": "Black Aluminum Ornamental",
+    "shortName": "Black Aluminum",
+    "categoryGroup": "Metal",
+    "materialCostPerLf": {
+      "4ft": 20.0,
+      "6ft": 28.0,
+      "8ft": 38.0
+    },
+    "laborCostPerLf": {
+      "4ft": 14.0,
+      "6ft": 17.5,
+      "8ft": 22.0
+    },
+    "installedRangePerLf": "$30\u2013$52/LF",
+    "walkGateAddedCost": 460,
+    "doubleDriveGateAddedCost": 1320,
+    "lifespanYears": 35,
+    "maintenanceIntervalYears": 12,
+    "maintenanceCostPerLf": 0.3,
+    "postSpacingFt": 6,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 130,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "gate-hardware-latches-hinges-and-openers"
+  },
+  {
+    "slug": "wrought-iron-ornamental",
+    "name": "Wrought Iron & Welded Steel",
+    "shortName": "Wrought Iron",
+    "categoryGroup": "Metal",
+    "materialCostPerLf": {
+      "4ft": 28.0,
+      "6ft": 39.0,
+      "8ft": 52.0
+    },
+    "laborCostPerLf": {
+      "4ft": 18.0,
+      "6ft": 24.0,
+      "8ft": 30.0
+    },
+    "installedRangePerLf": "$42\u2013$76/LF",
+    "walkGateAddedCost": 580,
+    "doubleDriveGateAddedCost": 1650,
+    "lifespanYears": 40,
+    "maintenanceIntervalYears": 5,
+    "maintenanceCostPerLf": 1.75,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.5,
+    "windRatingMph": 140,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "gate-hardware-latches-hinges-and-openers"
+  },
+  {
+    "slug": "galvanized-chain-link",
+    "name": "Galvanized Chain-Link",
+    "shortName": "Galvanized Chain-Link",
+    "categoryGroup": "Chain-Link",
+    "materialCostPerLf": {
+      "4ft": 7.5,
+      "6ft": 11.0,
+      "8ft": 16.0
+    },
+    "laborCostPerLf": {
+      "4ft": 8.5,
+      "6ft": 11.0,
+      "8ft": 14.5
+    },
+    "installedRangePerLf": "$14\u2013$26/LF",
+    "walkGateAddedCost": 240,
+    "doubleDriveGateAddedCost": 620,
+    "lifespanYears": 25,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.25,
+    "postSpacingFt": 10,
+    "concreteBags80lbPerPost": 1.5,
+    "windRatingMph": 120,
+    "hoaFriendly": false,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "no-dig-fencing-privacy-screens-and-layout-tools"
+  },
+  {
+    "slug": "black-vinyl-coated-chain-link",
+    "name": "Black Vinyl-Coated Chain-Link",
+    "shortName": "Black Chain-Link",
+    "categoryGroup": "Chain-Link",
+    "materialCostPerLf": {
+      "4ft": 10.0,
+      "6ft": 14.5,
+      "8ft": 20.5
+    },
+    "laborCostPerLf": {
+      "4ft": 9.5,
+      "6ft": 12.0,
+      "8ft": 15.5
+    },
+    "installedRangePerLf": "$18\u2013$31/LF",
+    "walkGateAddedCost": 290,
+    "doubleDriveGateAddedCost": 740,
+    "lifespanYears": 28,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.25,
+    "postSpacingFt": 10,
+    "concreteBags80lbPerPost": 1.5,
+    "windRatingMph": 120,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "no-dig-fencing-privacy-screens-and-layout-tools"
+  },
+  {
+    "slug": "chain-link-with-privacy-slats",
+    "name": "Chain-Link with Privacy Slats/Screen",
+    "shortName": "Privacy Chain-Link",
+    "categoryGroup": "Chain-Link",
+    "materialCostPerLf": {
+      "4ft": 12.0,
+      "6ft": 17.5,
+      "8ft": 24.5
+    },
+    "laborCostPerLf": {
+      "4ft": 10.5,
+      "6ft": 13.5,
+      "8ft": 17.5
+    },
+    "installedRangePerLf": "$22\u2013$36/LF",
+    "walkGateAddedCost": 310,
+    "doubleDriveGateAddedCost": 780,
+    "lifespanYears": 25,
+    "maintenanceIntervalYears": 8,
+    "maintenanceCostPerLf": 0.65,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 80,
+    "hoaFriendly": false,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "no-dig-fencing-privacy-screens-and-layout-tools"
+  },
+  {
+    "slug": "composite-privacy-trex-style",
+    "name": "Composite Privacy (Trex Style)",
+    "shortName": "Composite",
+    "categoryGroup": "Composite",
+    "materialCostPerLf": {
+      "4ft": 28.0,
+      "6ft": 38.0,
+      "8ft": 52.0
+    },
+    "laborCostPerLf": {
+      "4ft": 17.0,
+      "6ft": 21.0,
+      "8ft": 27.0
+    },
+    "installedRangePerLf": "$48\u2013$74/LF",
+    "walkGateAddedCost": 560,
+    "doubleDriveGateAddedCost": 1450,
+    "lifespanYears": 35,
+    "maintenanceIntervalYears": 15,
+    "maintenanceCostPerLf": 0.35,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 3.0,
+    "windRatingMph": 130,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "post-hole-diggers-augers-and-drivers"
+  },
+  {
+    "slug": "molded-polyethylene-stone-simtek",
+    "name": "Molded Acoustic Stone (SimTek Style)",
+    "shortName": "Acoustic / SimTek",
+    "categoryGroup": "Composite",
+    "materialCostPerLf": {
+      "4ft": 30.0,
+      "6ft": 42.0,
+      "8ft": 56.0
+    },
+    "laborCostPerLf": {
+      "4ft": 18.0,
+      "6ft": 22.0,
+      "8ft": 28.0
+    },
+    "installedRangePerLf": "$52\u2013$82/LF",
+    "walkGateAddedCost": 620,
+    "doubleDriveGateAddedCost": 1580,
+    "lifespanYears": 35,
+    "maintenanceIntervalYears": 15,
+    "maintenanceCostPerLf": 0.3,
+    "postSpacingFt": 6,
+    "concreteBags80lbPerPost": 3.0,
+    "windRatingMph": 130,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "post-hole-diggers-augers-and-drivers"
+  },
+  {
+    "slug": "hog-wire-wood-frame",
+    "name": "Hog-Wire Framed Cedar Fence",
+    "shortName": "Hog-Wire Wood",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 15.0,
+      "6ft": 20.5,
+      "8ft": 27.0
+    },
+    "laborCostPerLf": {
+      "4ft": 15.0,
+      "6ft": 19.0,
+      "8ft": 24.0
+    },
+    "installedRangePerLf": "$30\u2013$46/LF",
+    "walkGateAddedCost": 390,
+    "doubleDriveGateAddedCost": 990,
+    "lifespanYears": 20,
+    "maintenanceIntervalYears": 3,
+    "maintenanceCostPerLf": 1.6,
+    "postSpacingFt": 8,
+    "concreteBags80lbPerPost": 2.0,
+    "windRatingMph": 125,
+    "hoaFriendly": true,
+    "poolCodeEligible": false,
+    "bestAmazonCategory": "no-dig-fencing-privacy-screens-and-layout-tools"
+  },
+  {
+    "slug": "split-rail-cedar-pine",
+    "name": "Wood Split-Rail (2-Rail / 3-Rail)",
+    "shortName": "Split-Rail",
+    "categoryGroup": "Wood",
+    "materialCostPerLf": {
+      "4ft": 8.5,
+      "6ft": 11.5,
+      "8ft": 15.0
+    },
+    "laborCostPerLf": {
+      "4ft": 8.5,
+      "6ft": 11.0,
+      "8ft": 14.0
+    },
+    "installedRangePerLf": "$15\u2013$26/LF",
+    "walkGateAddedCost": 280,
+    "doubleDriveGateAddedCost": 720,
+    "lifespanYears": 18,
+    "maintenanceIntervalYears": 5,
+    "maintenanceCostPerLf": 0.9,
+    "postSpacingFt": 10,
+    "concreteBags80lbPerPost": 1.5,
+    "windRatingMph": 130,
+    "hoaFriendly": true,
+    "poolCodeEligible": false,
+    "bestAmazonCategory": "post-hole-diggers-augers-and-drivers"
+  },
+  {
+    "slug": "removable-mesh-pool-safety",
+    "name": "Removable Mesh Pool Safety Fence",
+    "shortName": "Mesh Pool Fence",
+    "categoryGroup": "Specialty",
+    "materialCostPerLf": {
+      "4ft": 16.0,
+      "6ft": 22.0,
+      "8ft": 28.0
+    },
+    "laborCostPerLf": {
+      "4ft": 12.0,
+      "6ft": 15.0,
+      "8ft": 19.0
+    },
+    "installedRangePerLf": "$24\u2013$40/LF",
+    "walkGateAddedCost": 360,
+    "doubleDriveGateAddedCost": 850,
+    "lifespanYears": 18,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.25,
+    "postSpacingFt": 3,
+    "concreteBags80lbPerPost": 0.5,
+    "windRatingMph": 110,
+    "hoaFriendly": true,
+    "poolCodeEligible": true,
+    "bestAmazonCategory": "gate-hardware-latches-hinges-and-openers"
+  },
+  {
+    "slug": "woven-wire-farm-deer-fence",
+    "name": "Woven-Wire Farm & Deer Fence",
+    "shortName": "Farm / Deer Wire",
+    "categoryGroup": "Specialty",
+    "materialCostPerLf": {
+      "4ft": 4.5,
+      "6ft": 6.5,
+      "8ft": 9.0
+    },
+    "laborCostPerLf": {
+      "4ft": 5.5,
+      "6ft": 7.5,
+      "8ft": 10.5
+    },
+    "installedRangePerLf": "$8\u2013$18/LF",
+    "walkGateAddedCost": 220,
+    "doubleDriveGateAddedCost": 580,
+    "lifespanYears": 25,
+    "maintenanceIntervalYears": 10,
+    "maintenanceCostPerLf": 0.2,
+    "postSpacingFt": 12,
+    "concreteBags80lbPerPost": 1.0,
+    "windRatingMph": 135,
+    "hoaFriendly": false,
+    "poolCodeEligible": false,
+    "bestAmazonCategory": "post-hole-diggers-augers-and-drivers"
+  }
+]

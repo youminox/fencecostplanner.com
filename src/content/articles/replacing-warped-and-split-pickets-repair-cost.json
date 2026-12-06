@@ -1,0 +1,164 @@
+{
+  "slug": "replacing-warped-and-split-pickets-repair-cost",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/replacing-warped-and-split-pickets-repair-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to replace fence pickets",
+  "title": "Replacing Warped or Blown-Off Fence Pickets: Labor Minimum vs. DIY Cost",
+  "seoTitle": "Cost to Replace Fence Pickets: Pro Minimums vs. DIY Lumber",
+  "metaDescription": "Replacing warped fence pickets costs $3.45/board DIY or $225–$450 for a contractor service minimum. See nail vs. screw math and run our fence calculator.",
+  "excerpt": "Replacing 10 to 25 warped, split, or storm-damaged wood fence pickets costs $45 to $110 in DIY cedar boards and screws, whereas hiring a fence crew triggers a $225 to $450 service minimum. This guide breaks down per-board lumber math, rail rot checks, and when picket failure signals a gate or post problem.",
+  "quickAnswer": "The cost to replace fence pickets runs $3.25 to $5.50 per 6-foot board for DIY materials ($3.45 average for Western Red Cedar 1x6x6 pickets plus $38 for a box of exterior deck screws), making a 15-picket repair roughly $90 DIY. Hiring a handyman or fence contractor triggers a $225 to $450 minimum service call for the first 10 to 20 pickets, plus $12 to $22 per additional board—and if more than 30% of a panel is failing, replacing the entire 8-foot section ($160–$240) is cheaper per board.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up view of a weathered 6-foot Western Red Cedar backyard fence where three freshly cut golden-tan replacement pickets have been screwed onto horizontal 2x4 rails beside aged silver-gray boards, cordless impact driver resting on a sawhorse nearby, natural late-afternoon sunlight, sharp wood texture, no text or watermarks.",
+    "alt": "New Western Red Cedar replacement fence pickets installed alongside weathered boards"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cost to Replace Fence Pickets: DIY Lumber vs. Contractor Minimums"
+    },
+    {
+      "type": "p",
+      "text": "A single 5.5-inch-wide by 6-foot-tall cedar fence picket costs about $3.45 at a US lumberyard (and pressure-treated pine dog-ear pickets run $2.25 to $3.10). Yet homeowners are often surprised when a fence contractor quotes $300 to replace eight blown-off boards. Small repairs are governed by mobilization minimums—two crew members, truck fuel, setup, and scrap disposal—not the raw cost of cedar."
+    },
+    {
+      "type": "table",
+      "caption": "Fence Picket Replacement Cost Comparison (6-ft Cedar Dog-Ear Pickets, 5.5\" Wide)",
+      "headers": [
+        "Repair Scope",
+        "Pickets Needed",
+        "DIY Material Cost",
+        "Pro Service Call Total",
+        "Effective Cost / Picket (Pro)"
+      ],
+      "rows": [
+        [
+          "Spot Repair (5–10 Blown-Off Boards)",
+          "5 – 10 pickets",
+          "$45 – $75 (incl. screws)",
+          "$225 – $350 (Minimum)",
+          "$28 – $45 / board"
+        ],
+        [
+          "1 Full 8-ft Privacy Section (18 Boards)",
+          "18 pickets",
+          "$62 – $85 (+ rail $6.80)",
+          "$325 – $475",
+          "$18 – $26 / board"
+        ],
+        [
+          "3 Sections / Storm Damage (54 Boards)",
+          "54 pickets",
+          "$210 – $260",
+          "$650 – $950",
+          "$12 – $18 / board"
+        ],
+        [
+          "Board-on-Board Re-Skin (50 LF)",
+          "145 pickets (1.5\" overlap)",
+          "$540 – $620",
+          "$1,350 – $1,850",
+          "$9.30 – $12.75 / board"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Pickets Cup, Split, or Blow Off in the First Place"
+    },
+    {
+      "type": "p",
+      "text": "Before screwing new boards onto old rails, diagnose why the originals failed. Ninety percent of blown-off pickets were shot with smooth-shank electro-galvanized coil nails that lose grip once sun-baked 2x4 pine rails shrink. In other cases, pickets cup and split because they were nailed too close to the edge (within 1/2 inch), installed soaking wet from the lumberyard stack, or left resting directly in wet turf without a pressure-treated rot board."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Switch From Smooth Nails to Ring-Shank or Exterior Screws",
+      "text": "Never re-nail replacement pickets with smooth nails into seasoned 2x4 rails—they will back out within two summers. Use 1-5/8\" or 2\" ring-shank stainless nails or #8 x 1-5/8\" coated exterior deck screws ($38/box) driven 1 inch in from each board edge."
+    },
+    {
+      "type": "h2",
+      "text": "Checking Rails, Gate Leaves, and Heavy Hardware During Picket Repairs"
+    },
+    {
+      "type": "p",
+      "text": "When you pull off a split picket, probe the horizontal 2x4 rails ($6.80 per 8-ft rail) with a screwdriver. If the top rail is spongy or delaminating where nail holes held rainwater, new pickets won't hold—swap the 2x4 rail at the same time. Pickets on walk gates and driveway gates take extra shock every time a gate slams or swings in wind."
+    },
+    {
+      "type": "p",
+      "text": "If you are rebuilding pickets on a heavy cedar or board-on-board gate leaf, upgrading weak hinges to 12-inch heavy-duty black powder-coated strap hinges rated up to 150 lbs per pair with 3/8-inch lag screws prevents the newly skinned gate from sagging. On wide rural or suburban driveway gates that are being re-clad with fresh cedar pickets, homeowners often pair the refresh with galvanized V-groove rolling track carrier wheels for tight lots or a solar-ready 12V/24V automatic swing gate opener kit capable of handling up to 16-foot, 850-lb leaves."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step DIY Picket Replacement & Color Matching"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cut out old nails cleanly without splitting the 2x4 rail",
+          "text": "Use a reciprocating saw with a bi-metal blade slipped behind the damaged picket to flush-cut rusted nails rather than prying aggressively against an old rail."
+        },
+        {
+          "name": "Verify picket width and board-on-board overlap",
+          "text": "Standard 1x6 pickets measure 5.5 inches wide (17.5 pickets per 8-ft section side-by-side, or 24 pickets per 8-ft section for board-on-board with a 1.5-inch overlap). Measure your existing boards—older fences sometimes used true 6-inch rough-sawn lumber."
+        },
+        {
+          "name": "Leave a 1-inch to 2-inch ground clearance gap",
+          "text": "Rest the bottom of each new picket on a 1x2 scrap spacer above dirt or grass so capillary moisture and string trimmers don't chew up the fresh cedar."
+        },
+        {
+          "name": "Spot-stain or brighten surrounding boards",
+          "text": "Fresh cedar glows bright orange-tan next to silvered 5-year-old wood. Wash adjacent panels with sodium percarbonate deck cleaner and apply a semi-transparent oil stain (150 sq ft per gallon coverage) so the patch blends in."
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "100% Heartwood Western Red Cedar resists cupping far better than whitewood/spruce pickets, which twist sharply in full southern sun.",
+        "If more than 35% of pickets along a 100-LF run are split AND posts wobble at ground level, skip picket patching and price a full replacement.",
+        "Always check HOA rules before switching from dog-ear to flat-top or gothic pickets during a partial repair."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Replacing multiple sections or planning a full re-skin? Enter your exact fence length and picket style in our Material & Post Takeoff Calculator or Fence Cost Calculator to tally boards, rails, and stain gallons."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many 1x6 pickets do I need to repair one 8-foot fence section?",
+      "a": "A standard 8-foot (96-inch) dog-ear privacy section uses 18 pickets at 5.5 inches wide installed edge-to-edge. If your fence is board-on-board with a 1.5-inch overlap, one 8-foot section requires 24 pickets."
+    },
+    {
+      "q": "Can I replace individual fence pickets myself without special tools?",
+      "a": "Yes. All you need is a pry bar or reciprocating saw to remove the damaged board, a cordless drill/impact driver, and a box of #8 x 1-5/8\" exterior deck screws. Most homeowners can swap 10 pickets in under 90 minutes."
+    },
+    {
+      "q": "How do I make new replacement pickets match my old gray cedar fence?",
+      "a": "You can either wait 4 to 6 months for UV light to silver the new cedar naturally, or clean the whole fence with a wood brightener and apply a tinted semi-transparent penetrating oil stain (budgeting roughly 1 gallon per 150 sq ft) for an even finish."
+    },
+    {
+      "q": "Is it cheaper to buy pre-built 8-foot fence panels or individual pickets for repairs?",
+      "a": "Individual pickets ($3.45 each) and 2x4 rails ($6.80 each) are usually higher quality and easier to fit between existing posts. Big-box pre-built 8-foot panels often use thinner 3/8\" whitewood pickets and don't fit if your existing posts are spaced 7'10\" or 8'2\" apart."
+    }
+  ],
+  "amazonProductIds": [
+    "solar-automatic-swing-gate-opener-kit",
+    "heavy-duty-chain-link-sliding-gate-kit",
+    "heavy-duty-strap-hinges-12in-black-pair"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/rocky-soil-and-limestone-drilling-surcharge/",
+    "/gate-grading-removal-and-add-on-costs/building-fence-over-tree-roots-without-killing-tree/",
+    "/gate-hardware-latches-hinges-and-openers/best-magnetic-gate-locks-1200lb-security/"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "solar-post-cap-spacing-for-backyard-lighting",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/solar-post-cap-spacing-for-backyard-lighting/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many solar fence post lights needed",
+  "title": "Spacing Solar LED Post Caps: Every Post vs. Corners & Gate Entries",
+  "seoTitle": "How Many Solar Fence Post Lights Needed: 8-Ft vs 16-Ft Math",
+  "metaDescription": "Calculate how many solar fence post lights needed for 150–300 LF yards. Compare every-post vs 16-ft alternating spacing, lumens, and no-dig post anchors.",
+  "excerpt": "Putting a solar LED cap on every single 8-ft fence post often creates an overly bright 'airport runway' effect while doubling your hardware budget. Learn the exact spacing math for corners, gate entries, and alternating 16-ft perimeter runs.",
+  "quickAnswer": "For a standard 200-LF backyard fence (26 posts at 8-ft OC), you rarely need 26 solar caps. Lighting every other post (16-ft spacing) plus both gate posts requires just 14 to 15 caps—cutting lighting costs by 42% while eliminating glare and leaving 11 standard pyramid caps to seal the remaining posts.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm twilight photograph of a US residential cedar backyard fence with warm-white solar LED post caps glowing softly on every second fence post and framing a backyard walk gate, green lawn and patio in the background, photorealistic, no text, no logos, no watermarks.",
+    "alt": "Solar LED fence post caps illuminating alternating posts and a backyard walk gate at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Every-Post Lighting Often Over-Illuminates a Backyard"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners planning a 200-LF perimeter fence naturally assume they need one solar cap per post—26 lights total. Once installed at dusk, however, 26 glowing caps spaced 8 feet apart along a dark property line can look like a commercial parking lot or airport runway, especially if your neighbors have bedroom windows facing the fence."
+    },
+    {
+      "type": "p",
+      "text": "Residential landscape lighting designers target subtle perimeter definition (5 to 15 lumens per cap in 2700K–3000K warm white) rather than floodlight brightness. Because each downward-casting LED cap throws a soft 6- to 8-foot pool of light around the post, spacing caps every 16 feet (every second post) creates a balanced rhythm while saving $150 to $350 on hardware and future AA/18650 rechargeable battery replacements."
+    },
+    {
+      "type": "h2",
+      "text": "Solar Post Cap Takeoff Math by Yard Perimeter & Spacing Pattern"
+    },
+    {
+      "type": "p",
+      "text": "The table below compares total solar cap counts, non-lit matching pyramid cap counts, and estimated 5-year battery maintenance load across three common spacing strategies on 8-ft post centers."
+    },
+    {
+      "type": "table",
+      "caption": "Solar LED Cap vs. Standard Cap Counts by Fence Perimeter (8-ft OC Posts)",
+      "headers": [
+        "Backyard Fence LF",
+        "Total Fence Posts (inc. 1 Gate)",
+        "Every Post (8-ft Spacing)",
+        "Alternating (16-ft + Gate/Corners)",
+        "Accent Only (Corners + Gate)"
+      ],
+      "rows": [
+        [
+          "120 LF (Small Lot)",
+          "17 posts",
+          "17 solar / 0 plain",
+          "10 solar / 7 plain",
+          "6 solar / 11 plain"
+        ],
+        [
+          "160 LF (Patio Yard)",
+          "22 posts",
+          "22 solar / 0 plain",
+          "12 solar / 10 plain",
+          "6 solar / 16 plain"
+        ],
+        [
+          "200 LF (Standard)",
+          "27 posts",
+          "27 solar / 0 plain",
+          "15 solar / 12 plain",
+          "6 solar / 21 plain"
+        ],
+        [
+          "250 LF (Large Suburb)",
+          "33 posts",
+          "33 solar / 0 plain",
+          "18 solar / 15 plain",
+          "8 solar / 25 plain"
+        ],
+        [
+          "320 LF (1/3 Acre)",
+          "42 posts",
+          "42 solar / 0 plain",
+          "22 solar / 20 plain",
+          "8 solar / 34 plain"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Tree Canopy Shade Before Ordering Solar Caps",
+      "text": "A solar post cap needs at least 5 to 6 hours of direct midday sun to recharge its NiMH or LiFePO4 battery for an 8-hour night run. Under heavy oak or pine shade along a north-facing fence line, solar caps dim out by 10:00 PM—use plain matching metal caps in deep shade and save solar caps for sunny patio and gate posts."
+    },
+    {
+      "type": "h2",
+      "text": "Three Spacing Rules That Keep Your Fence Looking Intentional"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always pair gate posts: Regardless of whether you use 16-ft or 24-ft spacing along the side runs, put matching solar caps on BOTH hinge and latch posts of every walk gate and driveway gate so entries are easy to spot at night.",
+        "Match cap profiles on unlit posts: Buy plain pyramid caps from the same manufacturer and finish (e.g., matte black cast aluminum or white PVC) for the unlit posts so the roofline looks uniform during daytime.",
+        "Watch HOA dark-sky rules: Many US HOAs cap exterior perimeter lighting at 3000K warm white and prohibit upward-facing globe lights. Choose downward-shielded LED caps to stay compliant and avoid neighbor complaints."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Solar Cap Layout & Post-Setting Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mark Gate & Corner Posts First",
+          "text": "Place a 'S' (solar) marker on your takeoff sketch at both posts of every gate and at all 90-degree rear corners."
+        },
+        {
+          "name": "Fill Alternating Line Posts",
+          "text": "Count out every second post (16 ft OC) between corners. If an odd-numbered run leaves two solar caps 8 ft apart next to a corner, shift to every third post (24 ft) or keep the corner lit."
+        },
+        {
+          "name": "Audit Sun Exposure at Noon",
+          "text": "Walk the fence line at midday and note any posts sitting under dense tree canopy; swap those to plain non-solar caps."
+        },
+        {
+          "name": "Leave Tops Removable for Battery Swaps",
+          "text": "Rechargeable NiMH/LiFePO4 cells last 2 to 3 years. Never permanently glue a solar cap onto a post—use a light side-screw or two tiny dots of removable silicone."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fast Post-Setting & Structural Anchors for Lit Perimeter Fences"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are setting new 4x4 wood posts for a lighted backyard picket fence or upgrading to wind-rated concealed steel posts that never warp out of plumb, solid post foundations keep your solar cap line dead level."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Heavy-Duty 30-Inch Steel 4x4 Ground Spike Post Anchor: Hot-dipped galvanized or powder-coated fin-bladed steel spike driven into soil to hold 3.5\"x3.5\" 4x4 posts for 4-ft picket or split-rail fences without mixing concrete.",
+        "Two-Part Expanding Polyurethane Fence Post Mix Pouches: Waterproof closed-cell 2-part foam pouches where each 2-lb pouch replaces two 50–80 lb bags of concrete and sets wood, vinyl, or metal posts in 3 minutes (full load in 2 hours).",
+        "Galvanized Steel Structural Fence Post Brackets & Wood-Cover System: Heavy galvanized steel posts concealed behind cedar pickets, engineered for 75–90 mph wind ratings on 6-ft and 8-ft fences without ground-line wood rot."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need exact post counts, cap totals, and concrete or foam pouch quantities for your backyard? Run your perimeter in our Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should solar fence post lights go on every post or every other post?",
+      "a": "For most US suburban backyards with 8-ft post spacing, every other post (16-ft spacing) plus both gate posts gives the cleanest architectural look and cuts lighting costs by roughly 40% compared to lighting every single post."
+    },
+    {
+      "q": "How many lumens should a solar fence post cap have?",
+      "a": "Look for 10 to 25 lumens per cap in a 2700K–3000K warm-white LED for subtle ambient perimeter glow. Caps over 40 lumens tend to create harsh glare on neighboring yards unless mounted along a wide driveway."
+    },
+    {
+      "q": "Do solar post caps fit both 3.5-inch wood 4x4s and 4-inch vinyl posts?",
+      "a": "Many solar cap kits ship with a removable reducer adapter ring inside the base so one housing fits both 3-5/8\" nominal wood 4x4s and 4-1/16\" vinyl 4x4 sleeves. Always verify the adapter spec before ordering."
+    },
+    {
+      "q": "How long do solar fence post cap batteries last?",
+      "a": "Standard AA NiMH or LiFePO4 rechargeable batteries inside solar caps typically last 2 to 3 years (about 700–1,000 charge cycles) before needing replacement."
+    }
+  ],
+  "amazonProductIds": [
+    "no-dig-4x4-ground-spike-post-anchors",
+    "sika-postfix-expanding-fence-post-foam",
+    "postmaster-steel-fence-post-concealed-system"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/aluminum-ornamental-fence-panel-and-bracket-math/",
+    "/fence-post-concrete-and-takeoff-math/double-driveway-gate-post-footing-depth/",
+    "/gate-hardware-latches-hinges-and-openers/best-commercial-chain-link-panic-bar-gates/"
+  ]
+}

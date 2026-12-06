@@ -1,0 +1,54 @@
+{
+  "slug": "20-year-cost-of-wood-vs-vinyl-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/20-year-cost-of-wood-vs-vinyl-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "wood vs vinyl fence 20 year cost",
+  "title": "Wood vs. Vinyl Fence 20-Year Cost: Exact Break-Even Analysis",
+  "seoTitle": "Wood vs Vinyl Fence 20-Year Cost: $4,130 vs $7,950 per 100 LF",
+  "metaDescription": "Wood vs vinyl fence 20 year cost: $4,130 for vinyl vs $7,950 for treated pine per 100 LF. See the year-by-year math, then run the calculator.",
+  "excerpt": "Treated pine looks cheap on the estimate and expensive on the calendar. This guide walks the year-by-year ledger for 100 LF of 6-ft privacy fence so you can see exactly when white vinyl pulls ahead.",
+  "quickAnswer": "Over 20 years, 100 LF of 6-ft white vinyl costs about $4,130 ($4,050 installed plus two $40 cleaning cycles), while treated pine costs about $7,950 once you add restaining and a year-15 tear-out and rebuild. Vinyl runs $40.50/LF installed against $31/LF for pine, a $950 premium that pine's upkeep repays by roughly year 12. A flat yard and loam soil keep those numbers at baseline.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-by-side view of a weathered gray treated pine privacy fence beside a clean white vinyl privacy fence in a US suburban backyard, shot at eye level from a lawn, overcast soft natural light, no people, no text, no logos, no watermarks",
+    "alt": "Weathered treated pine privacy fence next to a clean white vinyl privacy fence in an American suburban backyard"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Baseline: What 100 LF Costs on Day One" },
+    { "type": "p", "text": "Start with the same fence on the same lot: 100 LF, 6 ft tall, flat yard, standard loam, professional installation. For white vinyl privacy, the model uses $23.00/LF for material and $17.50/LF for labor, a total of $40.50/LF or $4,050 for the run. Treated pine uses $14.00 and $17.00, a total of $31.00/LF or $3,100. The planning ranges are $32 to $50/LF for vinyl and $24 to $38/LF for pine, so your quote may sit above or below these midpoints." },
+    { "type": "p", "text": "Both fences use posts on 8-ft centers. A 100 LF run needs 13 posts, and both use 2 bags of 80-lb concrete per post, which is 26 bags and about $188.50 at $7.25 per bag. Concrete is a wash between the two, so the real difference is in the panels and in what happens after year three." },
+    { "type": "h2", "text": "The Maintenance Ledger: Where Pine Loses Ground" },
+    { "type": "p", "text": "Treated pine in the model needs a maintenance cycle every 3 years at $2.60/LF, which is $260 per 100 LF for cleaning, a penetrating stain or sealer, and hardware touch-ups. Vinyl needs washing and a hardware check every 10 years at $0.40/LF, or $40 per 100 LF. If the fence is stained every three years, that pine budget stays in place from year three onward until the boards or posts reach the end of life at about year 15." },
+    { "type": "p", "text": "At year 15 the pine fence is retired. The model charges the tear-out allowance of $4.50/LF ($450) and a new fence at $3,100. Vinyl, rated at 30 years, is still in service. The vinyl fence collects two cleaning cycles in 20 years, at years 10 and 20." },
+    { "type": "table", "caption": "Year-by-year cumulative cost, 100 LF, 6-ft privacy, flat yard", "headers": ["Year", "Treated pine cumulative", "White vinyl cumulative", "Event"], "rows": [["0", "$3,100", "$4,050", "Install"], ["3", "$3,360", "$4,050", "Pine restain"], ["6", "$3,620", "$4,050", "Pine restain"], ["9", "$3,880", "$4,050", "Pine restain"], ["10", "$3,880", "$4,090", "Vinyl wash and hardware check"], ["12", "$4,140", "$4,090", "Pine restain; pine passes vinyl"], ["15", "$7,690", "$4,090", "Pine tear-out $450 plus rebuild $3,100"], ["18", "$7,950", "$4,090", "Pine restain on new fence"], ["20", "$7,950", "$4,130", "Vinyl wash and hardware check"]] },
+    { "type": "callout", "variant": "benchmark", "title": "The crossover is year 12", "text": "On a flat yard with professional labor, pine's maintenance bills catch the $950 vinyl premium in year 12, three years before pine reaches end of life. By year 20 the gap is $3,820 per 100 LF, or $38.20/LF." },
+    { "type": "h2", "text": "How Slope, Soil, and Tear-Out Change the Math" },
+    { "type": "p", "text": "The baseline assumes easy ground. A moderate slope adds 14 percent through racked panels and extra labor, and a steep slope adds 28 percent with stepped panels. Dense clay and tree roots add 12 percent and rocky caliche or limestone adds 25 percent. Because both fences pay these multipliers, vinyl's higher base cost means its dollar premium grows too. On a steep yard, pine runs $3,968 and vinyl runs $5,184 per 100 LF, a $1,216 premium." },
+    { "type": "p", "text": "Even so, pine's recurring cost does not scale with slope in this model, so the break-even moves out. With the steeper premium, pine's maintenance alone does not catch vinyl before year 15, and the rebuild is what flips the ledger. That is still comfortably inside the 20-year window. If you are replacing an old fence, add $4.50/LF for tear-out to the new fence on either side. A 100 LF removal is $450, and it is repeated for pine at year 15." },
+    { "type": "h2", "text": "What the 20-Year Number Leaves Out" },
+    { "type": "ul", "items": ["Gates: a walk gate adds $450 on vinyl and $320 on pine, and a double drive gate adds $1,150 versus $820. Gate hardware is where pine sags and vinyl's hollow posts need a steel insert.", "Wind: pine is rated near 70 mph for the system and vinyl near 105 mph, which matters in hurricane and plains states.", "Appearance: vinyl does not need paint or stain, but it can chalk, yellow in strong UV, and become brittle in deep cold.", "Resale: a clean fence helps curb appeal, but most appraisers give little or no dollar credit for fence material type.", "Inflation: none is included here, and rebuilding pine in year 15 in future dollars would widen the gap further."] },
+    { "type": "p", "text": "If you want a hybrid approach to tame pine's cost, galvanized steel posts with pipe-to-rail ties or saddle brackets keep wood rails from sitting in the ground and let you swap boards later without touching the footings. That hardware is also useful on vinyl projects that need a rail or gate reinforcement. A chain-link terminal band kit is only relevant if you are comparing against a third, lower-cost option such as galvanized chain link." },
+    { "type": "h2", "text": "Building the Estimate for Your Own Lot" },
+    { "type": "steps", "items": [
+      { "name": "Measure and subtract gates", "text": "Pace the property line or use a measuring wheel, then subtract gate openings so you do not charge fence price for a gate span." },
+      { "name": "Count posts and bags", "text": "Divide total LF by 8 and add one post. Multiply by 2 bags of 80-lb concrete for either fence and price the bags at about $7.25 each." },
+      { "name": "Apply the slope and soil multipliers", "text": "Multiply the per-LF installed price by 1.14 for moderate slopes or 1.28 for steep, and by 1.12 for clay or 1.25 for rock." },
+      { "name": "Add allowances", "text": "Include the $125 permit allowance, a $650 survey if boundaries are unclear, and $4.50/LF for tear-out." },
+      { "name": "Model the maintenance cycle", "text": "Charge $260 per 100 LF every 3 years for pine and $40 per 100 LF every 10 years for vinyl, then rebuild pine at year 15." }
+    ] },
+    { "type": "p", "text": "Run those five steps twice, once per material, and compare the totals at years 10, 15, and 20. The crossover year will tell you more than the headline price, and it tells you whether to pay the premium based on how long you plan to own the house." },
+    { "type": "cta", "text": "Plug your footage, slope, and soil into the 20-Year Lifespan Calculator to see your own break-even year for wood versus vinyl." }
+  ],
+  "faqs": [
+    { "q": "Is vinyl always cheaper than wood over 20 years?", "a": "Not always. If you sell before year 12, you will not have recovered the $950 per 100 LF premium on a flat yard. If you keep the house past year 15, vinyl wins on every slope and soil scenario in the model." },
+    { "q": "How deep should vinyl and pine fence posts go?", "a": "Bury at least one-third of the post, so 24 inches for a 6-ft fence, and go to the local frost line if it is deeper, which is 42 inches in much of the Midwest. A 10-inch hole 30 inches deep needs about 2 bags of 80-lb concrete for either material." },
+    { "q": "What does an 811 call have to do with budgeting?", "a": "Utility locates are free and required before digging, but a buried line in your fence path can force a reroute or hand-dug post holes. Schedule the locate at least a few business days before work, and keep a $125 permit allowance and a survey allowance of $650 in your budget." },
+    { "q": "Can I save money by DIYing the install?", "a": "Yes, on labor only. DIY removes the $17.00/LF pine labor and $17.50/LF vinyl labor, leaving materials of $14.00 and $23.00 per LF. A 100 LF DIY pine fence is about $1,400 plus tools, and vinyl is about $2,300, though vinyl demands more precise post spacing and steel reinforcement at gates." }
+  ],
+  "amazonProductIds": ["simpson-pgt-steel-post-to-2x4-rail-ties-20pk", "fence-rail-saddle-brackets-2x4-24pk", "chain-link-tension-brace-bands-hardware-kit"],
+  "related": ["/fence-material-comparisons-and-lifespan/", "/wood-vs-vinyl-fence-lifespan-calculator/", "/fence-material-comparisons-and-lifespan/cedar-vs-pressure-treated-pine-fence/", "/fence-material-comparisons-and-lifespan/cedar-vs-white-vinyl-fence/", "/gate-hardware-latches-hinges-and-openers/best-budget-gate-hardware-packs-under-40/"]
+}

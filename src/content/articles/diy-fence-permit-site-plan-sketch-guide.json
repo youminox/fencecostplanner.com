@@ -1,0 +1,195 @@
+{
+  "slug": "diy-fence-permit-site-plan-sketch-guide",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/diy-fence-permit-site-plan-sketch-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how to draw fence site plan for permit",
+  "title": "How to Draw a Clean Fence Permit Site Plan From Your Closing Survey",
+  "seoTitle": "How to Draw a Fence Site Plan for Permit & HOA Approval",
+  "metaDescription": "Draw an approved fence site plan from your closing survey in 20 minutes with setbacks, gate swings, and easements. Use our Fence Cost Calculator.",
+  "excerpt": "Turn your home closing plat or mortgage survey into a municipal-ready fence permit site plan without paying $500+ for an architect. Covers required callouts, scale rules, gate swing arcs, and utility easement labels.",
+  "quickAnswer": "You do not need an architect or CAD software to submit a fence permit site plan: most US building departments and HOAs accept a clean hand-drawn or PDF markup directly on a copy of your closing survey plat. Marking exact property setbacks, fence height (4 ft front vs. 6 ft rear), total linear footage, gate swing arrows, and utility easements avoids $125+ re-review fees and 2-week permit delays.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Overhead flat-lay photograph of a residential property survey plat on a wooden workbench with a red pencil, architectural scale ruler, calculator, and small cedar fence corner sample block, bright natural window light, crisp detail, no readable personal names or logos, no watermarks.",
+    "alt": "Property survey plat with red pencil and scale ruler for drawing a DIY fence permit site plan"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cities & HOAs Reject 40% of First-Time DIY Fence Permits"
+    },
+    {
+      "type": "p",
+      "text": "Building clerks and HOA Architectural Review Committees (ARCs) rarely reject a fence because of the wood or vinyl style—they reject incomplete site plans. Submitting a blurry smartphone screenshot from Google Maps without property lines, street names, or gate swing directions forces the reviewer to kick your application back, costing you 10 to 21 days of spring build time."
+    },
+    {
+      "type": "p",
+      "text": "The fastest, cheapest shortcut is starting with the stamped Boundary Survey or Mortgage Location Plat you received at closing. Because that document already shows your exact lot dimensions, house footprint, driveway, and recorded easements to scale, you only need to overlay your proposed fence run in a contrasting pen or PDF markup."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Never Draw Directly on Your Original Stamped Survey",
+      "text": "Always scan or photocopy your original closing survey first, then mark up the copy. Keep the clean original stamped plat untouched in your home records for future refinancing or resale."
+    },
+    {
+      "type": "h2",
+      "text": "8 Mandatory Elements Every Fence Site Plan Needs"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are applying for a $50–$125 municipal fence permit or submitting a free HOA ARC packet, reviewers check the exact same eight items on your drawing."
+    },
+    {
+      "type": "table",
+      "caption": "DIY Fence Permit Site Plan Checklist & Common Rejection Traps",
+      "headers": [
+        "Required Site Plan Element",
+        "How to Draw / Label It",
+        "Why Reviewers Require It",
+        "Common DIY Mistake"
+      ],
+      "rows": [
+        [
+          "1. North Arrow & Street Names",
+          "Label all bordering streets & alleys clearly",
+          "Identifies front vs. corner side yard",
+          "Omitting street name on corner lots"
+        ],
+        [
+          "2. Property Lines & Setbacks",
+          "Show distance (e.g., '6\" inside line' or '10 ft from ROW')",
+          "Verifies zero encroachment onto neighbor or city ROW",
+          "Drawing fence line outside lot boundary"
+        ],
+        [
+          "3. Proposed Fence Path (Dashed/Red)",
+          "Bold colored line with X-marks or dashed symbols",
+          "Separates new fence from existing house/shed",
+          "Leaving tie-in corners ambiguous"
+        ],
+        [
+          "4. Total Linear Footage & Height",
+          "Call out each run (e.g., '145 LF @ 6 ft; 20 LF @ 4 ft')",
+          "Checks front-yard 4-ft cap vs. rear 6-ft limit",
+          "Forgetting to note height transitions"
+        ],
+        [
+          "5. Gate Locations & Swing Arcs",
+          "Draw 90° arc showing inward vs. outward swing",
+          "Proves gates don't swing over sidewalks or alleys",
+          "Omitting 4-ft walk or 10-ft drive gate width"
+        ],
+        [
+          "6. Sight Triangle (Corner Lots)",
+          "Shaded 20–30 ft triangle at street/driveway corners",
+          "Enforces 30–36\" max height for driver visibility",
+          "Extending 6-ft privacy fence to curb corner"
+        ],
+        [
+          "7. Utility & Drainage Easements",
+          "Trace dotted easement lines from closing plat",
+          "Confirms fence doesn't block swales or storm drains",
+          "Building solid base over drainage swale"
+        ],
+        [
+          "8. Material & Pool Code Note",
+          "Box note: '6-ft Cedar Board-on-Board, Good Side Out'",
+          "Verifies HOA material rules & IRC pool latch height",
+          "Omitting 'finished side facing street/neighbor'"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Handling Missing Surveys Without Spending $650+"
+    },
+    {
+      "type": "p",
+      "text": "If you cannot find your closing survey, check your county GIS assessor website or municipal building department archive—many cities keep prior site plans on file from when the home or a neighbor's deck was permitted. You can print the parcel map with dimensions and trace your house footprint to scale (for example, 1 inch = 20 feet on graph paper)."
+    },
+    {
+      "type": "p",
+      "text": "Note that a GIS aerial photo is never a substitute for true boundary pins when digging near a neighbor's yard—GIS overlays can drift 3 to 6 feet off true property lines. If your lot corners are unmarked and your neighbor disputes the line, budget the $650 survey allowance for a licensed boundary stakeout."
+    },
+    {
+      "type": "h2",
+      "text": "No-Dig & Temporary Enclosures While Waiting for Permit Approval"
+    },
+    {
+      "type": "p",
+      "text": "While your permit or HOA packet sits in a 2- to 4-week review queue, or if you want to screen AC units and trash cans without pouring permanent concrete footings inside an easement, modular no-dig options bridge the gap:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "No-Dig Rustproof Steel Garden & Dog Fence Panel Kit with Stakes & Gate: Powder-coated 32\"–48\" metal panels (20–50 ft runs) installed in under 60 minutes with only a rubber mallet—keeps dogs contained safely while waiting on permanent permit sign-off.",
+        "No-Dig White Vinyl Privacy Screen Panels (AC Unit & Trash Can Enclosure): UV-stabilized recycled virgin PVC panels (36\"–60\" tall) anchored with driven pipe stakes in 45–90 minutes—rarely requires a municipal building permit.",
+        "6ft x 50ft Heavy-Duty 170-GSM HDPE Fence Privacy Screen with Brass Grommets: 90% blockage privacy mesh with zip ties that attaches to an existing chain-link fence in 30 minutes without altering post footprints."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Drawing Your Site Plan in 20 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Make Two Clean Copies of Your Closing Plat",
+          "text": "Scan or photocopy your survey at 100% scale so the printed scale bar (e.g., 1\" = 20') stays accurate."
+        },
+        {
+          "name": "Highlight Easements and Sight Triangles First",
+          "text": "Use a yellow highlighter to trace any 5-ft or 10-ft utility/drainage easements and shade your driveway or corner sight triangle before sketching the fence."
+        },
+        {
+          "name": "Draw the Proposed Fence & Gate Arcs in Red",
+          "text": "Connect from the rear corners of your house out to the side property lines, then down to the rear line. Add inward-swinging gate arcs with widths labeled."
+        },
+        {
+          "name": "Attach a Spec Sheet & Submit",
+          "text": "Staple a photo or manufacturer spec sheet of your fence style (plus HOA stain color swatch if applicable) and submit online or at the city permit counter."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need exact linear footage, post counts, and concrete bag totals to write on your permit application? Run your layout through our Material & Post Takeoff Calculator or Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a hand-drawn sketch on graph paper for a fence permit?",
+      "a": "Yes, in most US cities—provided it is drawn to a consistent scale (such as 1 square = 5 feet), shows all property line dimensions, labels the house and driveway, and marks every gate and setback clearly."
+    },
+    {
+      "q": "Do I need to show existing neighbor fences on my site plan?",
+      "a": "Yes, it helps. Labeling 'Existing 6-ft Neighbor Wood Fence' along a shared boundary tells the permit reviewer whether you are tying into an existing structure or setting parallel posts 4 to 6 inches inside your own line."
+    },
+    {
+      "q": "What does 'good side out' mean on a fence permit application?",
+      "a": "Most US municipal codes and HOAs require the finished picket side (without exposed 2x4 horizontal rails or 4x4 posts) to face outward toward the street and adjacent neighbors."
+    },
+    {
+      "q": "How much does a residential fence permit usually cost?",
+      "a": "Most city fence permits cost between $45 and $150 (with $125 as a typical planning allowance), while HOA Architectural Review applications are usually $0 to $50 unless a refundable construction deposit is required."
+    }
+  ],
+  "amazonProductIds": [
+    "no-dig-decorative-metal-dog-fence-panels",
+    "no-dig-vinyl-ac-trash-privacy-screen",
+    "hdpe-6ft-50ft-fence-privacy-screen"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/hoa-fence-approval-checklist-and-fees/",
+    "/fence-permits-property-lines-and-hoa-rules/building-a-spite-fence-laws-and-height-penalties/",
+    "/gate-hardware-latches-hinges-and-openers/best-flush-bolt-latches-for-double-gates/"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "concrete-bags-for-6x6-gate-and-corner-posts",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/concrete-bags-for-6x6-gate-and-corner-posts/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "concrete bags for 6x6 gate post",
+  "title": "How Much Concrete for a 6x6 Driveway Gate Post? Cylinder Volume Math",
+  "seoTitle": "Concrete Bags for 6x6 Gate & Corner Posts: Volume Math",
+  "metaDescription": "Calculate exact 80-lb concrete bags for 6x6 gate and corner posts (4–7 bags/post in 14\"–16\" holes at 36\"–48\" deep) so heavy gates never sag.",
+  "excerpt": "Heavy walk gates and double driveway gates pull constantly on their hinge posts—turning under-sized 4x4 footings into sagging, unlatchable gates within a year. Use our 6x6 cylinder volume math to size 14-to-16-inch footings correctly.",
+  "quickAnswer": "A 6x6 (5.5\" × 5.5\" actual) gate or corner post set in a 14-inch wide hole requires 4 to 5 bags of 80-lb concrete at 36\" deep ($29.00–$36.25/post) and 5.5 to 6.5 bags at 42\"–48\" deep ($39.88–$47.13/post). For double driveway gates (10–12 ft wide), step up to a 16-inch hole at 42–48 inches deep and budget 7 to 8 bags per hinge post.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic residential driveway entrance with two heavy 6x6 pressure-treated gate posts set deep in wide 16-inch crowned concrete footings, heavy black steel strap hinges mounted on the 6x6 timber, bright afternoon sun, zero text or logos.",
+    "alt": "Heavy 6x6 driveway gate posts set in wide 16-inch crowned concrete footings"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 6x6 Gate Posts Need 3x the Concrete of a Line Post"
+    },
+    {
+      "type": "p",
+      "text": "A line post shares wind load with its neighbors on both sides through continuous 2x4 rails. A gate post stands completely unsupported on one side—and every time a 100-lb to 150-lb driveway gate leaf swings open, its center of gravity cantilevers 3 to 6 feet out from the hinge barrel. That cantilevered torque tries to pull the top of the 6x6 post inward toward the driveway opening."
+    },
+    {
+      "type": "p",
+      "text": "Even a 1/4-inch tilt at the top of a 6-ft hinge post drops the latch edge of a 6-ft-wide gate leaf by over 3/4 inch, causing the gate to drag on the driveway or miss the latch fork. Sizing the footing to 14–16 inches wide and 36–48 inches deep creates a 350-to-600-lb concrete anchor block that keeps the hinge post dead plumb."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Driveway Gate Hardware & Footing Budget",
+      "text": "Pair your $165 double drive gate hardware kit with 10-ft or 12-ft 6x6 Ground-Contact (UC4B) posts set in 16-inch × 42-inch concrete footings (6–7 bags of 80-lb concrete = $43.50–$50.75 per post)."
+    },
+    {
+      "type": "h2",
+      "text": "6x6 Concrete Bag Chart by Hole Diameter & Depth"
+    },
+    {
+      "type": "p",
+      "text": "Every row below subtracts the true 5.5\" × 5.5\" (30.25 sq. in.) volume of a nominal 6x6 post and assumes 4 inches of compacted 3/4-inch crushed gravel at the bottom of the hole."
+    },
+    {
+      "type": "table",
+      "caption": "Concrete Bags Required Per 6x6 Post (True 5.5\"×5.5\" Post, 4\" Gravel Base)",
+      "headers": [
+        "Hole Width × Depth",
+        "Net Concrete Volume",
+        "80-lb Bags (0.60 cu ft)",
+        "60-lb Bags (0.45 cu ft)",
+        "80-lb Bag Cost (@ $7.25)"
+      ],
+      "rows": [
+        ["12\" × 36\" (Corner Min)", "1.82 cu. ft.", "3.25 bags", "4.25 bags", "$23.56"],
+        ["14\" × 36\" (Walk Gate)", "2.68 cu. ft.", "4.5 bags", "6.0 bags", "$32.63"],
+        ["14\" × 42\" (Heavy Walk / Corner)", "3.19 cu. ft.", "5.5 bags", "7.25 bags", "$39.88"],
+        ["16\" × 42\" (Driveway Gate)", "4.36 cu. ft.", "7.25 bags", "9.75 bags", "$52.56"],
+        ["16\" × 48\" (Frost / Wide Drive Gate)", "4.98 cu. ft.", "8.5 bags", "11.25 bags", "$61.63"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "6x6 Wood vs. Steel Core vs. Expanding Foam for Gate Posts"
+    },
+    {
+      "type": "p",
+      "text": "While Two-Part Expanding Polyurethane Fence Post Mix Pouches ($19.50/pouch) are a massive back-saver for 4x4 line posts—each 2-lb pouch replaces roughly two 50–80 lb bags and cures in 15–30 minutes—pro fence builders still prefer high-density wet-mixed concrete for heavy 6x6 driveway gate posts because concrete's 400+ lb dead mass dampens gate-slam vibration."
+    },
+    {
+      "type": "p",
+      "text": "Similarly, Heavy-Duty 30-Inch Steel 4x4 Ground Spike Post Anchors work well for 4-ft picket line posts, but should never be used for 6x6 or 4x4 privacy gate hinge posts. If you want zero ground-line rot on a heavy gate or privacy run, Galvanized Steel Structural Fence Post Brackets & Wood-Cover Systems (or 3-inch to 4-inch Schedule 40 steel pipe set in 16-inch concrete piers) outlast timber by decades."
+    },
+    {
+      "type": "h2",
+      "text": "Pro Framing Trick: Tie Both Gate Posts Underground or Overhead"
+    },
+    {
+      "type": "p",
+      "text": "If your walk gate is 42 to 48 inches wide and sits in soft sandy soil, dig a shallow 6-inch-deep trench connecting the hinge post hole and latch post hole and lay two #4 rebar bars across the concrete collars, or install a 6-ft-6-in. overhead arbor beam tying the two 6x6 posts together. Linking the two posts prevents soil movement from spreading the latch gap apart during freeze-thaw seasons."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Setting 6x6 Gate Posts Dead Plumb"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure clear opening at both bottom and top",
+          "text": "Check the exact distance between the inside faces of your hinge and latch 6x6 posts at ground level and 6 feet up so the gap is identical before pouring."
+        },
+        {
+          "name": "Brace both 6x6 posts in two directions",
+          "text": "Screw temporary 2x4 diagonal braces to stakes in the yard—a 10-ft 6x6 post weighs 90+ lbs and will drift out of plumb while wet concrete settles."
+        },
+        {
+          "name": "Cure 72 hours before hanging gate leaves",
+          "text": "Let 5-to-8-bag concrete piers cure a full 3 days before bolting on heavy strap hinges and hanging the gate leaf."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Add your walk gates ($75 hardware) and double driveway gates ($165 hardware) into our Fence Cost Calculator to get exact 6x6 post lengths and concrete bag totals."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a 4x4 post for a 4-foot walk gate instead of a 6x6?",
+      "a": "You can use a 4x4 for a lightweight 36-to-42-inch walk gate if you bury it 36 inches deep in a 12-inch concrete footing, but stepping up to a 6x6 eliminates twisting and keeps self-closing pool latches aligned for years."
+    },
+    {
+      "q": "How deep should a 6x6 driveway gate post be buried?",
+      "a": "Bury 6x6 driveway gate hinge posts at least 42 to 48 inches deep in 16-inch wide holes—even in mild Southern climates—so a 10-to-12-ft double gate does not pull the posts inward."
+    },
+    {
+      "q": "How many bags of 80-lb concrete for two 6x6 gate posts?",
+      "a": "For two 6x6 walk-gate posts in 14\" × 36\" holes, buy 9 to 10 bags of 80-lb concrete ($65.25–$72.50). For two 6x6 driveway gate posts in 16\" × 42\" holes, buy 15 to 16 bags ($108.75–$116.00)."
+    },
+    {
+      "q": "Should I put gravel at the bottom of a 6x6 gate post hole?",
+      "a": "Yes—tamp 4 to 6 inches of 3/4-inch crushed gravel at the bottom of the hole before setting the 6x6 post so standing water drains away from the wood end grain."
+    }
+  ],
+  "amazonProductIds": [
+    "no-dig-4x4-ground-spike-post-anchors",
+    "sika-postfix-expanding-fence-post-foam",
+    "postmaster-steel-fence-post-concealed-system"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/frost-depth-map-for-us-fence-footings/",
+    "/fence-post-concrete-and-takeoff-math/post-cap-sizing-true-3-5-vs-4x4-nominal/",
+    "/gate-hardware-latches-hinges-and-openers/best-aluminum-pool-gate-hardware-kits/"
+  ]
+}

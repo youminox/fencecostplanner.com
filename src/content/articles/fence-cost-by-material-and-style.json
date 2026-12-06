@@ -1,0 +1,398 @@
+{
+  "slug": "fence-cost-by-material-and-style",
+  "pillar": "fence-cost-by-material-and-style",
+  "path": "/fence-cost-by-material-and-style/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "fence cost by material & style guide",
+  "title": "Fence Cost by Material & Style: Complete US Pricing, Math & Planning Hub",
+  "seoTitle": "Fence Cost by Material & Style: 2026 US $/LF Pricing Hub",
+  "metaDescription": "Compare 2026 US fence cost per linear foot ($10–$84/LF) across wood, vinyl, aluminum, steel, chain-link, and composite. Run exact totals in our calculator.",
+  "excerpt": "Compare installed and DIY material costs per linear foot across every major US residential fence type at 4-foot, 6-foot, and 8-foot heights. Learn how post spacing, 80-lb concrete bags, gate hardware, slope, and soil conditions change your real-world estimate.",
+  "quickAnswer": "Most 6-foot US residential fences cost $22.00 to $64.00 per linear foot installed at baseline 1.0x labor rates, ranging from $14.00/LF for woven-wire deer fencing and $22.00/LF for galvanized chain-link up to $38.50/LF for Western Red Cedar, $40.50/LF for white PVC vinyl, $45.50/LF for black aluminum, and $59.00/LF for composite privacy. Add $220 to $620 per walk gate, $580 to $1,650 per double driveway gate, and 1.0 to 3.0 80-lb concrete bags ($7.25 each) per post depending on bay width and frost depth.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "35mm architectural editorial photograph at chest height showing four clean US residential fence material mockups side by side along a sunlit suburban property line: natural Western Red Cedar vertical privacy, crisp white PVC vinyl privacy, matte black powder-coated ornamental aluminum, and modern horizontal cedar slats, fresh green lawn, warm late-afternoon daylight, shallow depth of field, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Side-by-side US residential fence styles including cedar privacy, white vinyl, black aluminum, and horizontal wood slats along a suburban lawn"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2026 US Fence Cost per Linear Foot by Material and Height"
+    },
+    {
+      "type": "p",
+      "text": "Comparing fence quotes starts by separating raw materials from installation labor across **4-foot**, **6-foot**, and **8-foot** heights. An open 4-foot front-yard or pool barrier uses roughly half the structural lumber or aluminum mass of an 8-foot privacy wall, while tall 8-foot spans require heavier posts, deeper footings, and extra crew time to hold plumb against wind loads."
+    },
+    {
+      "type": "p",
+      "text": "The benchmark table below breaks down baseline 1.0x US national material cost per linear foot, installation labor per linear foot, typical installed range, and gate add-ons across 18 residential styles. Notice how **post spacing** (6 ft, 8 ft, 10 ft, or 12 ft on center) directly drives how many holes your crew or weekend auger has to bore."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Residential Fence Material & Installed Cost Benchmarks (1.0x Baseline Labor)",
+      "headers": [
+        "Material & Style",
+        "4-ft Base (Mat+Lab)",
+        "6-ft Base (Mat+Lab)",
+        "8-ft Base (Mat+Lab)",
+        "Typical Installed Range",
+        "Walk / Double Gate",
+        "Post Spacing & 80-lb Bags"
+      ],
+      "rows": [
+        [
+          "Pressure-Treated Pine Privacy",
+          "$23.50/LF ($10.50+$13.00)",
+          "$31.00/LF ($14.00+$17.00)",
+          "$41.00/LF ($19.50+$21.50)",
+          "$24–$38/LF",
+          "$320 / $820",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Western Red Cedar Privacy",
+          "$29.00/LF ($15.00+$14.00)",
+          "$38.50/LF ($20.50+$18.00)",
+          "$51.00/LF ($28.00+$23.00)",
+          "$32–$48/LF",
+          "$380 / $950",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Board-on-Board Cedar Privacy",
+          "$35.00/LF ($18.50+$16.50)",
+          "$46.00/LF ($25.00+$21.00)",
+          "$60.00/LF ($33.50+$26.50)",
+          "$38–$56/LF",
+          "$420 / $1,050",
+          "8 ft · 2.5 bags/post"
+        ],
+        [
+          "Shadowbox Good-Neighbor Wood",
+          "$31.00/LF ($16.00+$15.00)",
+          "$41.00/LF ($22.00+$19.00)",
+          "$53.00/LF ($29.00+$24.00)",
+          "$34–$50/LF",
+          "$390 / $980",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Horizontal Modern Cedar Slat",
+          "$41.00/LF ($22.00+$19.00)",
+          "$54.00/LF ($30.00+$24.00)",
+          "$70.00/LF ($40.00+$30.00)",
+          "$44–$66/LF",
+          "$480 / $1,220",
+          "6 ft · 2.5 bags/post"
+        ],
+        [
+          "California Redwood Privacy",
+          "$36.00/LF ($20.00+$16.00)",
+          "$48.00/LF ($27.50+$20.50)",
+          "$62.00/LF ($36.00+$26.00)",
+          "$40–$58/LF",
+          "$440 / $1,100",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "White Vinyl Privacy (PVC)",
+          "$31.50/LF ($18.00+$13.50)",
+          "$40.50/LF ($23.00+$17.50)",
+          "$54.00/LF ($31.00+$23.00)",
+          "$32–$50/LF",
+          "$450 / $1,150",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Tan / Woodgrain Textured Vinyl",
+          "$35.00/LF ($21.00+$14.00)",
+          "$45.50/LF ($27.50+$18.00)",
+          "$60.00/LF ($36.00+$24.00)",
+          "$38–$56/LF",
+          "$490 / $1,240",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Vinyl Spaced Picket",
+          "$27.50/LF ($15.50+$12.00)",
+          "$36.00/LF ($20.50+$15.50)",
+          "$46.00/LF ($26.00+$20.00)",
+          "$24–$38/LF",
+          "$390 / $980",
+          "8 ft · 1.5 bags/post"
+        ],
+        [
+          "Black Aluminum Ornamental",
+          "$34.00/LF ($20.00+$14.00)",
+          "$45.50/LF ($28.00+$17.50)",
+          "$60.00/LF ($38.00+$22.00)",
+          "$30–$52/LF",
+          "$460 / $1,320",
+          "6 ft · 2.0 bags/post"
+        ],
+        [
+          "Wrought Iron & Welded Steel",
+          "$46.00/LF ($28.00+$18.00)",
+          "$63.00/LF ($39.00+$24.00)",
+          "$82.00/LF ($52.00+$30.00)",
+          "$42–$76/LF",
+          "$580 / $1,650",
+          "8 ft · 2.5 bags/post"
+        ],
+        [
+          "Galvanized Chain-Link",
+          "$16.00/LF ($7.50+$8.50)",
+          "$22.00/LF ($11.00+$11.00)",
+          "$30.50/LF ($16.00+$14.50)",
+          "$14–$26/LF",
+          "$240 / $620",
+          "10 ft · 1.5 bags/post"
+        ],
+        [
+          "Black Vinyl-Coated Chain-Link",
+          "$19.50/LF ($10.00+$9.50)",
+          "$26.50/LF ($14.50+$12.00)",
+          "$36.00/LF ($20.50+$15.50)",
+          "$18–$31/LF",
+          "$290 / $740",
+          "10 ft · 1.5 bags/post"
+        ],
+        [
+          "Composite Privacy (Trex Style)",
+          "$45.00/LF ($28.00+$17.00)",
+          "$59.00/LF ($38.00+$21.00)",
+          "$79.00/LF ($52.00+$27.00)",
+          "$48–$74/LF",
+          "$560 / $1,450",
+          "8 ft · 3.0 bags/post"
+        ],
+        [
+          "Molded Acoustic Stone (SimTek)",
+          "$48.00/LF ($30.00+$18.00)",
+          "$64.00/LF ($42.00+$22.00)",
+          "$84.00/LF ($56.00+$28.00)",
+          "$52–$82/LF",
+          "$620 / $1,580",
+          "6 ft · 3.0 bags/post"
+        ],
+        [
+          "Hog-Wire Framed Cedar",
+          "$30.00/LF ($15.00+$15.00)",
+          "$39.50/LF ($20.50+$19.00)",
+          "$51.00/LF ($27.00+$24.00)",
+          "$30–$46/LF",
+          "$390 / $990",
+          "8 ft · 2.0 bags/post"
+        ],
+        [
+          "Wood Split-Rail (2/3-Rail)",
+          "$17.00/LF ($8.50+$8.50)",
+          "$22.50/LF ($11.50+$11.00)",
+          "$29.00/LF ($15.00+$14.00)",
+          "$15–$26/LF",
+          "$280 / $720",
+          "10 ft · 1.5 bags/post"
+        ],
+        [
+          "Woven-Wire Farm & Deer Fence",
+          "$10.00/LF ($4.50+$5.50)",
+          "$14.00/LF ($6.50+$7.50)",
+          "$19.50/LF ($9.00+$10.50)",
+          "$8–$18/LF",
+          "$220 / $580",
+          "12 ft · 1.0 bag/post"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 6-Foot Privacy Styles Cluster Between $31 and $46 per Linear Foot",
+      "text": "Across standard suburban backyards, [pressure-treated pine privacy](/fence-cost-by-material-and-style/pressure-treated-pine-privacy-fence-cost-per-linear-foot/) establishes the entry floor at $31.00/LF installed, while Western Red Cedar ($38.50/LF), white PVC vinyl ($40.50/LF), and shadowbox wood ($41.00/LF) sit within $2.50/LF of one another at Year 0. Upgrading to [board-on-board cedar](/fence-cost-by-material-and-style/board-on-board-wood-fence-cost-per-linear-foot/) adds roughly 39% more pickets to eliminate shrinkage gaps, lifting the baseline to $46.00/LF."
+    },
+    {
+      "type": "h2",
+      "text": "Wood Fence Styles: Pine, Cedar, Redwood, Shadowbox, and Horizontal"
+    },
+    {
+      "type": "p",
+      "text": "Wood remains the most flexible residential fence category because builders can rack rails smoothly over undulating yards and cut custom bays around trees or utilities. However, wood prices vary dramatically by species, picket overlap, and framing detail:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Pressure-Treated Pine ($24–$38/LF):** Lowest upfront privacy wood cost ($14.00/LF material at 6 ft), typically using ground-contact UC4A 4x4 posts ($17.50 each) and 2x4 rails ($6.80 each). Expect higher warping and checking unless stained every 3 years.",
+        "**Western Red Cedar ($32–$48/LF):** Naturally resists rot and insects with tighter dimensional stability than pine. A standard 1x6x6 dog-ear cedar picket averages $3.45, putting 6-ft material at $20.50/LF.",
+        "**Board-on-Board & Shadowbox ($34–$56/LF):** Overlapping board-on-board eliminates sightlines as pickets shrink in summer heat and requires 2.5 bags of 80-lb concrete per post to handle added dead weight and 85 mph wind loads. Shadowbox alternates boards on both faces of the rail, raising wind tolerance to 90 mph while satisfying Good-Neighbor HOA rules.",
+        "**Horizontal Modern Cedar & Hog-Wire ($30–$66/LF):** Horizontal cedar tightens post spacing from 8 ft to **6 ft on center** so 1x6 slats do not sag mid-span, adding 33% more post holes and pushing 6-ft installed cost to $54.00/LF. Hog-wire pairs a cedar frame with welded 4-inch galvanized mesh for 125 mph wind transparency at $39.50/LF.",
+        "**California Redwood & Split-Rail ($15–$58/LF):** Redwood commands West Coast pricing ($48.00/LF at 6 ft) with a 22-year service life, while rustic 2-rail or 3-rail split-rail stretches posts to 10 ft on center for $22.50/LF."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Vinyl, Aluminum, Wrought Iron, Composite, and Chain-Link Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Engineered non-wood systems shift budget away from future staining and toward higher upfront panel and post rigidity. When selecting between PVC, metal, and composite, pay close attention to wind ratings and HOA covenants."
+    },
+    {
+      "type": "p",
+      "text": "**White Vinyl PVC ($32–$50/LF)** dominates flat suburban subdivisions with 30-year expected service life and 105 mph wind rating when routed rails lock into concrete-filled steel stiffener channels at gates. Upgrading to [tan or woodgrain textured vinyl](/fence-cost-by-material-and-style/tan-woodgrain-vinyl-fence-cost-per-linear-foot/) adds thicker UV-inhibited embossed extrusion, lifting 6-ft installed cost to $45.50/LF."
+    },
+    {
+      "type": "p",
+      "text": "**Black Ornamental Aluminum ($30–$52/LF)** and **Wrought Iron / Welded Steel ($42–$76/LF)** preserve views and pass International Residential Code (IRC) swimming pool barrier rules when pickets keep under 4 inches of spacing and horizontal rails sit at least 45 inches apart. Because aluminum sections come in 6-foot panels, you dig 33% more holes than 8-foot wood runs, though open pickets shrug off **130–140 mph winds**."
+    },
+    {
+      "type": "p",
+      "text": "**Composite Privacy ($48–$74/LF)** and **Molded Acoustic Stone ($52–$82/LF)** sit at the top of residential privacy pricing. Dense Trex-style interlocking boards and SimTek rock-textured panels weigh dramatically more than hollow PVC, requiring **3.0 bags of 80-lb concrete per post** and deeper footings to achieve 130 mph wind resistance and a 35-year lifespan. On the opposite end of the budget spectrum, **Galvanized Chain-Link ($14–$26/LF)** and **Black Vinyl-Coated Chain-Link ($18–$31/LF)** space terminal-braced line posts at 10 feet on center for fast pet containment, though many HOAs restrict bare galvanized mesh in front or visible side yards."
+    },
+    {
+      "type": "h2",
+      "text": "Line-Item Cost Multipliers: Gates, Slope, Soil, Tear-Out, and Permits"
+    },
+    {
+      "type": "p",
+      "text": "Raw $/LF tables only tell half the story. Contractors price every residential quote from five predictable add-on multipliers that can swing a 180-linear-foot estimate by $1,500 to $3,500:"
+    },
+    {
+      "type": "table",
+      "caption": "Standard Residential Fence Estimating Multipliers & Fixed Add-Ons",
+      "headers": [
+        "Site or Hardware Factor",
+        "Cost Impact Formula",
+        "Example on 180 LF 6-ft Cedar ($7,310 Base)",
+        "Estimator Field Note"
+      ],
+      "rows": [
+        [
+          "Moderate Slope (Racked Panels)",
+          "+14% labor multiplier",
+          "+$454 labor ($7,764 total)",
+          "Rails follow grade smoothly; minimal bottom gaps"
+        ],
+        [
+          "Steep Slope (Stepped Panels)",
+          "+28% labor + 6% material waste",
+          "+$907 labor + $221 material ($8,438 total)",
+          "Requires taller 7-ft/8-ft posts at step-downs"
+        ],
+        [
+          "Dense Clay & Tree Roots",
+          "+12% labor multiplier",
+          "+$389 labor ($7,699 total)",
+          "Slows augers; add 6 in gravel base for drainage"
+        ],
+        [
+          "Rock, Limestone, or Caliche",
+          "+25% labor multiplier",
+          "+$810 labor ($8,120 total)",
+          "Often billed as $35–$85/hole jackhammer surcharge"
+        ],
+        [
+          "Old Fence Tear-Out & Haul-Away",
+          "$4.50/LF flat add-on",
+          "+$810 total",
+          "Pulling existing concrete balls adds dump fees"
+        ],
+        [
+          "Walk Gate vs. Double Drive Gate",
+          "$220–$620 walk / $580–$1,650 drive",
+          "$380 walk / $950 double drive",
+          "Use [no-sag steel gate frame kits](/gate-hardware-latches-hinges-and-openers/best-no-sag-steel-gate-frame-kits/) on wood"
+        ],
+        [
+          "Municipal Permit + Boundary Survey",
+          "$125 permit + $650 survey allowance",
+          "+$775 total ($400–$1,500 survey range)",
+          "Survey prevents costly neighbor encroachment tear-downs"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Under-Budget Gate Posts and Concrete",
+      "text": "A 4-foot walk gate or 10-foot double driveway gate concentrates dynamic slamming torque onto two hinge posts. Upgrade gate posts from 4x4 lumber to 6x6 timbers or 2-3/8-inch Schedule 40 steel pipe, bore 10-inch to 12-inch holes, and pair wood frames with an adjustable anti-sag corner brace so latches stay aligned through seasonal soil movement."
+    },
+    {
+      "type": "h2",
+      "text": "Post-Hole Digging Equipment: Choosing the Right Auger for DIY Builds"
+    },
+    {
+      "type": "p",
+      "text": "Labor accounts for **45% to 55%** of a typical fence contract. Homeowners who tackle installation themselves save roughly $2,000 to $3,400 on a 180-LF backyard fence—provided they match digging equipment to hole count, soil density, and frost-line depth."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 and Pin Your Corners",
+          "text": "Submit a free 811 utility locate request at least 3 business days before digging and run tight mason string lines between confirmed property survey pins."
+        },
+        {
+          "name": "Match Auger Power to Hole Count and Soil",
+          "text": "For 15 to 40 backyard holes in loam or light clay, a **56V–80V brushless cordless earth auger** with an **8-inch heavy steel bit**, reverse gear, and **electronic anti-kickback clutch** drills cleanly without exhaust or 2-cycle fuel mixing up to 36 inches deep with an extension."
+        },
+        {
+          "name": "Step Up to Gas Torque for Compacted Clay or Acreage",
+          "text": "For 30 to 60+ holes across compacted clay or pasture lines, a **52cc–63cc 2-stroke gas earth auger** equipped with **6-inch and 8-inch alloy bits**, centrifugal clutch, and 36–48 inch depth reach maintains continuous RPM without waiting on battery charges."
+        },
+        {
+          "name": "Use a Two-Person Gearbox for Deep Frost Footings and Gate Posts",
+          "text": "When setting heavy 6x6 driveway gate posts or digging **42-inch to 48-inch+ northern frost-line footings** in glacial till, a **71cc–99cc two-person gas post hole auger** with **10-inch and 12-inch bit compatibility** and a dual-operator frame safely absorbs torque."
+        },
+        {
+          "name": "Crown Concrete 2 Inches Above Grade",
+          "text": "Calculate **80-lb concrete bags at $7.25 each** (or **$19.50 expanding foam pouches**) and slope concrete collars away from every wood post so rainwater sheds off the timber collar."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Lock In an Accurate Fence Material & Labor Estimate"
+    },
+    {
+      "type": "p",
+      "text": "Before calling three local fence contractors—or placing a lumberyard delivery order—lock down four project variables: exact linear footage measured along the ground, fence height (4 ft vs. 6 ft vs. 8 ft), gate count and clear opening width, and your local frost-line post hole depth. Getting three apples-to-apples bids written around identical post spacing (6 ft vs. 8 ft), fastener grade (stainless or ceramic-coated exterior screws vs. electro-galvanized staples), and concrete volume prevents lowball quotes from cutting corners underground."
+    },
+    {
+      "type": "cta",
+      "text": "Select your fence style, yard footage, gates, slope, soil type, and state in our [Fence Cost Calculator](/fence-cost-calculator/) for an instant installed vs. DIY breakdown, or verify post, picket, stain, and concrete bag counts in the [Material & Post Takeoff Calculator](/fence-material-and-post-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cheapest residential fence per linear foot installed in the US?",
+      "a": "Woven-wire farm and deer fencing is the lowest-cost option at $8 to $18 per linear foot installed ($14.00/LF baseline at 6 feet with 12-foot post spacing), followed by 4-foot galvanized chain-link at $16.00/LF ($14 to $26/LF typical range) and wood split-rail at $17.00/LF. For full backyard privacy, pressure-treated pine is the most affordable choice at $24 to $38 per linear foot installed."
+    },
+    {
+      "q": "How deep should fence posts be buried and how many 80-lb concrete bags do I need?",
+      "a": "Follow the 1/3 post burial rule or your local frost-line depth, whichever is deeper. A 6-foot fence needs at least 24 inches of burial (8-foot post) in warm southern climates, 30 to 36 inches in moderate zones, and 42 to 52 inches (10-foot post) in northern frost states like Michigan, New York, or Minnesota. Plan on 2.0 bags of 80-lb concrete ($7.25 each) per 4x4 line post in 30-inch holes, increasing to 2.5 or 3.0 bags per post for 40-inch+ frost holes, composite panels, and 6x6 gate posts."
+    },
+    {
+      "q": "Does a 6-foot vinyl privacy fence cost more than cedar upfront?",
+      "a": "At Year 0 baseline rates, a 6-foot white PVC vinyl fence averages $40.50/LF installed ($23.00 material plus $17.50 labor) compared with $38.50/LF for standard Western Red Cedar ($20.50 material plus $18.00 labor), putting vinyl only about $2.00/LF higher upfront—roughly $360 more on a 180-linear-foot yard. Woodgrain textured tan vinyl steps up to $45.50/LF, matching board-on-board cedar ($46.00/LF)."
+    },
+    {
+      "q": "How much do walk gates and double driveway gates add to a fence estimate?",
+      "a": "Expect a single 3-to-4-foot walk gate to add $220 to $620 installed ($320 for treated pine, $380 for cedar, $450 for white vinyl, $460 for black aluminum), while an 8-to-12-foot double driveway gate adds $580 to $1,650 ($820 for pine, $950 for cedar, $1,150 for vinyl, $1,320 for aluminum). Gate pricing covers heavier terminal hinge posts, extra concrete footings, rigid frame bracing, and weatherproof latches or drop rods."
+    }
+  ],
+  "amazonProductIds": [
+    "ego-40v-60v-cordless-earth-auger-8in",
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc"
+  ],
+  "related": [
+    "/fence-cost-calculator/",
+    "/fence-cost-by-material-and-style/pressure-treated-pine-privacy-fence-cost-per-linear-foot/",
+    "/fence-cost-by-material-and-style/board-on-board-wood-fence-cost-per-linear-foot/",
+    "/fence-cost-by-material-and-style/tan-woodgrain-vinyl-fence-cost-per-linear-foot/",
+    "/gate-hardware-latches-hinges-and-openers/best-no-sag-steel-gate-frame-kits/"
+  ]
+}

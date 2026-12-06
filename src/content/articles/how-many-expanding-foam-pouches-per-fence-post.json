@@ -1,0 +1,184 @@
+{
+  "slug": "how-many-expanding-foam-pouches-per-fence-post",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/how-many-expanding-foam-pouches-per-fence-post/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many bags of sika postfix per post",
+  "title": "Expanding Fence Post Foam Math: Pouches Needed Per 4x4, 5x5 & Pipe Post",
+  "seoTitle": "Expanding Fence Post Foam: Pouches Per 4x4, 5x5 & Pipe Post",
+  "metaDescription": "Expanding post foam ($19.50/pouch) vs. 80-lb concrete ($7.25/bag): see exact pouch counts by hole diameter, depth, and post size in our Takeoff Calculator.",
+  "excerpt": "Two-part polyurethane fence post foam cuts hauling weight by over 95% compared to concrete, but oversized holes burn through $19.50 pouches fast. Use this volume table to calculate exact pouch counts for 4x4, 5x5, and 2-3/8-inch steel pipe posts.",
+  "quickAnswer": "One standard 33-oz expanding fence post foam pouch ($19.50 benchmark) fills a 6-inch diameter by 30-inch deep hole around a 4x4 wood post (0.41 cu ft net void), replacing roughly one to one-and-a-half 80-lb concrete bags. If you auger an 8-inch hole 36 inches deep, you need 2 pouches ($39.00/post), and a 10-inch hole requires 3 pouches ($58.50/post), making tight 6-to-7-inch holes essential for budget control.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a US residential backyard fence installation showing cured golden polyurethane expanding foam filling a clean 7-inch augered hole around a 4x4 cedar fence post, held plumb with a level and temporary brace, morning sunlight on grass, sharp focus, zero text or logos",
+    "alt": "Cured expanding polyurethane fence post foam filling a 7-inch hole around a 4x4 cedar post"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Volume Trap: Why Hole Diameter Drives Foam Pouch Cost"
+    },
+    {
+      "type": "p",
+      "text": "Unlike concrete, where a 10-inch hole costs only a few extra dollars per post, two-part expanding polyurethane foam scales steeply with hole diameter. Because cylinder area grows with the square of the radius, jumping from a 6-inch auger bit to a 10-inch auger bit nearly triples the void volume around a 3.5-by-3.5-inch nominal 4x4 post. At $19.50 per pouch, drilling a 10-inch hole turns a $19.50 foam footing into a $58.50 footing."
+    },
+    {
+      "type": "p",
+      "text": "Each standard 33-oz two-part pouch expands to roughly 0.45 to 0.55 cubic feet at 70°F. In cold weather (below 50°F), chemical expansion drops by 15% to 25%, meaning you either need to store pouches indoors at room temperature before mixing or budget an extra pouch every four posts. For a 160 LF fence (21 posts at 8-foot spacing) drilled with a 6-inch bit to 30 inches deep, 21 pouches cost $409.50 ($2.56/LF) versus $304.50 for 42 bags of 80-lb concrete ($1.90/LF)—a modest $105 convenience premium that saves hauling 3,360 pounds of dry mix."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Use Expanding Foam on Heavy Gate Hinge Posts",
+      "text": "Polyurethane foam has high compressive strength for static line posts, but repeated dynamic torque from a 48-inch walk gate or 12-foot driveway gate can wallow out the soil-to-foam interface over time. Always set 6x6 gate hinge and latch posts in wet-mixed 80-lb concrete."
+    },
+    {
+      "type": "h2",
+      "text": "Pouch Takeoff Table: 4x4, 5x5, and 2-3/8\" Steel Pipe Posts"
+    },
+    {
+      "type": "p",
+      "text": "Post cross-section changes how much void space remains in the hole. A 5x5 vinyl or cedar post (actually 5.0\" x 5.0\" or 4.5\" x 4.5\") displaces more volume than a 2-3/8-inch OD galvanized steel pipe post, which leaves nearly the entire cylinder open for foam. Check the exact net void and pouch count below before ordering."
+    },
+    {
+      "type": "table",
+      "caption": "Expanding Foam Pouches Needed Per Post (0.50 cu ft Yield Per $19.50 Pouch)",
+      "headers": [
+        "Post Type",
+        "Hole Size (Dia x Depth)",
+        "Net Void Volume",
+        "Pouches Needed",
+        "Foam Cost Per Post"
+      ],
+      "rows": [
+        [
+          "4x4 Wood (3.5\"x3.5\")",
+          "6\" x 30\" (Standard)",
+          "0.41 cu ft",
+          "1 pouch",
+          "$19.50"
+        ],
+        [
+          "4x4 Wood (3.5\"x3.5\")",
+          "8\" x 36\" (Frost line)",
+          "0.80 cu ft",
+          "2 pouches",
+          "$39.00"
+        ],
+        [
+          "5x5 Vinyl / Wood (5\"x5\")",
+          "8\" x 36\" (Frost line)",
+          "0.53 cu ft",
+          "1.1 -> 2 pouches",
+          "$39.00"
+        ],
+        [
+          "2-3/8\" Steel Pipe",
+          "6\" x 30\" (Standard)",
+          "0.41 cu ft",
+          "1 pouch",
+          "$19.50"
+        ],
+        [
+          "2-3/8\" Steel Pipe",
+          "8\" x 36\" (Frost line)",
+          "0.96 cu ft",
+          "2 pouches",
+          "$39.00"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Soil Types and Wind-Load Engineering for Post Foam"
+    },
+    {
+      "type": "p",
+      "text": "Expanding foam bonds directly to both the wood post and the surrounding soil walls, which helps shed water away from the below-grade timber. In sandy or loose loam, however, a 6-inch cylinder has less lateral soil bearing area than a 10-inch concrete collar. If your yard sits in an open wind corridor or on a moderate slope (+14% grade factor), bump your hole diameter to 7 or 8 inches and step up to 2 pouches per post on corner and end posts."
+    },
+    {
+      "type": "p",
+      "text": "In rocky or caliche soil (+25% factor), augers frequently blow out the side of the hole, turning a neat 6-inch bore into an irregular 10-inch cavity. When that happens, drop 4 to 6 inches of crushed gravel in the bottom and backfill the outer edges tightly with excavated dirt around a 6-inch cardboard form sleeve—or switch that specific rocky hole to $7.25 concrete bags so you do not waste three foam pouches."
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Post Tops and Pipe-to-Rail Connections"
+    },
+    {
+      "type": "p",
+      "text": "Foam seals the bottom of the post, but 60% of premature wood post failure starts at the flat top end-grain where rain soaks vertically down the fibers. Once your posts are set and cut to height, install cast aluminum or solid copper pyramid post caps on 4x4 wood posts to shed water and block UV checking. If you are setting 2-3/8-inch steel pipe posts in foam for a zero-rot wood privacy fence, clamp your 2x4 cedar rails using 12-gauge galvanized pipe-to-rail tie brackets."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep foam pouches at 65°F–75°F indoors overnight; cold pouches expand slowly and yield up to 20% less volume.",
+        "Trim cured foam 2 inches below grade after 15 minutes and top with 2 inches of native topsoil or mulch to shield foam from UV degradation.",
+        "Brace every post plumb before pouring—expanding foam locks the post in 3 to 5 minutes and cannot be nudged once set.",
+        "Check local HOA and municipal building inspectors in high-wind coastal zones (110+ mph); some jurisdictions still mandate concrete footings on 6-foot solid privacy fences."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Pouring Sequence to Avoid Short Holes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Drill a Tight 6-Inch to 7-Inch Hole",
+          "text": "Verify 811 utility marks first, then auger straight to 30 inches (or local frost depth) without wobbling the bit."
+        },
+        {
+          "name": "Dry-Fit and Brace the Post",
+          "text": "Center the 4x4 or steel pipe post, check plumb on two adjacent faces with a magnetic post level, and clamp temporary stakes."
+        },
+        {
+          "name": "Knead and Pour Within 15 Seconds",
+          "text": "Burst the inner seal, knead the two-part pouch vigorously for 15–20 seconds, snip the corner, and pour evenly around all four sides of the post."
+        },
+        {
+          "name": "Cap the Post End-Grain",
+          "text": "After 2 hours of full cure, attach pyramid aluminum or copper post caps and begin hanging 2x4 rails."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your fence linear footage, post size, and local frost depth in our Material & Post Takeoff Calculator to compare expanding foam pouch costs against 80-lb concrete bags."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long do I wait before attaching rails and pickets to foam-set posts?",
+      "a": "Most two-part polyurethane fence foams harden in 3 to 5 minutes and reach sufficient structural cure to support 2x4 rails and pickets in 2 hours—cutting a two-day concrete project down to a single afternoon."
+    },
+    {
+      "q": "Does expanding foam prevent wood fence posts from rotting?",
+      "a": "Foam forms a closed-cell barrier against groundwater around the buried shaft, slowing rot compared to dirt backfill. However, you should still trim foam 2 inches below grade, use ground-contact rated (UC4A) pressure-treated lumber, and cap the top end-grain."
+    },
+    {
+      "q": "How many foam pouches do I need for a 150-foot fence?",
+      "a": "At 8-foot post spacing, 150 LF requires 20 posts. In 6-inch by 30-inch holes, you need 18 pouches for line posts (using concrete for 2 gate posts), totaling $351.00 in foam plus $43.50 for concrete on the gate posts."
+    },
+    {
+      "q": "Can I pour expanding foam into a hole with standing water?",
+      "a": "No. While damp soil is fine, standing water in the bottom of the hole reacts with polyurethane isocyanate and creates weak, spongy foam. Pump or bail standing water out—or add 4 inches of crushed gravel—before pouring."
+    }
+  ],
+  "amazonProductIds": [
+    "pyramid-black-aluminum-4x4-post-caps-12pk",
+    "solid-copper-4x4-pyramid-post-caps",
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/post-cap-sizing-true-3-5-vs-4x4-nominal/",
+    "/fence-post-concrete-and-takeoff-math/galvanized-vs-stainless-ring-nail-count-per-coil/",
+    "/gate-hardware-latches-hinges-and-openers/best-dual-swing-gate-openers-for-16ft-gates/"
+  ]
+}

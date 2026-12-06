@@ -1,0 +1,179 @@
+{
+  "slug": "stick-built-on-site-vs-factory-fence-panels",
+  "pillar": "diy-vs-professional-fence-installation-costs",
+  "path": "/diy-vs-professional-fence-installation-costs/stick-built-on-site-vs-factory-fence-panels/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "stick built vs panel wood fence cost",
+  "title": "On-Site Stick-Built Wood Fence vs. Factory Panels: Slope & Nail Quality",
+  "seoTitle": "Stick-Built vs Factory Fence Panels: Cost, Slope & Nail Quality",
+  "metaDescription": "Compare stick-built vs panel wood fence costs ($18–$28/LF DIY vs $30–$46/LF pro), slope racking (+14% to +28%), and 20-year durability. Run your takeoff.",
+  "excerpt": "Pre-assembled 8-foot factory fence panels look convenient in a big-box aisle, but thin rails, smooth-shank staples, and rigid square frames fail quickly on sloped US yards. Here is how stick-built framing compares on material cost, labor hours, and 20-year lifespan.",
+  "quickAnswer": "Stick-built wood fences cost $17 to $25/LF in DIY materials ($30 to $45/LF pro-installed) versus $15 to $21/LF for factory panels, but stick-built fences last 15 to 20 years compared to 7 to 12 years for big-box panels. On any sloped yard (+14% to +28% terrain factor), stick-built racking eliminates ugly stepped gaps under the bottom rail.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split comparison view of a US residential backyard wood fence on a gently sloping lawn, showing a custom stick-built cedar fence smoothly racking along the grass grade with continuous 2x4 rails and galvanized fasteners, morning sunlight, crisp architectural framing detail, zero text or watermarks",
+    "alt": "Custom stick-built wood fence smoothly following a sloped residential backyard grade"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Stick-Built vs. Factory Panels: Real Cost Per Linear Foot"
+    },
+    {
+      "type": "p",
+      "text": "At first glance, pre-made 6x8-foot wood fence panels look like a time-saving bargain. However, when you break down the stick built vs panel wood fence cost across a typical 160-LF backyard, the small upfront savings of factory panels disappears fast once you factor in waste, post spacing errors, and premature rail failure."
+    },
+    {
+      "type": "p",
+      "text": "Using standard takeoff constants—$17.50 per 4x4 post, $6.80 per 2x4 rail, $3.45 per cedar picket, and $7.25 per 80-lb concrete bag—stick-built cedar runs roughly $20.50/LF in DIY materials (including concrete and fasteners). Factory cedar panels save 4 to 6 hours of picket nailing on a dead-flat yard, but their hidden structural compromises show up within three winters."
+    },
+    {
+      "type": "table",
+      "caption": "160-LF Wood Privacy Fence: Stick-Built vs. Factory Panels",
+      "headers": [
+        "Metric",
+        "Stick-Built On-Site (Cedar / PT)",
+        "Factory 6x8 Pre-Built Panels",
+        "Impact on 20-Year Ownership"
+      ],
+      "rows": [
+        [
+          "DIY Material Cost (160 LF)",
+          "$2,900–$3,450 ($18.10–$21.55/LF)",
+          "$2,550–$3,100 ($15.95–$19.40/LF)",
+          "Stick-built saves 1 full replacement cycle"
+        ],
+        [
+          "Pro-Installed Cost (160 LF)",
+          "$4,800–$7,200 ($30–$45/LF)",
+          "$4,200–$5,900 ($26–$37/LF)",
+          "Most reputable pros refuse big-box panels"
+        ],
+        [
+          "Rail Thickness & Count",
+          "Three full 2x4s (1.5\" x 3.5\")",
+          "Two or three 1x3 / 2x3 backer rails",
+          "Thin rails sag under wet snow & wind"
+        ],
+        [
+          "Fastener Type",
+          "2\" ring-shank galv or stainless",
+          "18-ga narrow staples / smooth brads",
+          "Staples pull out after 2–4 freeze cycles"
+        ],
+        [
+          "Slope Adaptability",
+          "Racks smoothly (+14% slope factor)",
+          "Must be stepped (+28% steep factor)",
+          "Eliminates pet escape gaps at bottom"
+        ],
+        [
+          "Expected Lifespan",
+          "15–20 years (cedar) / 12–16 (PT)",
+          "7–12 years",
+          "Lower 20-year annualized cost"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Factory Panels Fail on Sloped Yards"
+    },
+    {
+      "type": "p",
+      "text": "Factory panels are stapled together on a flat jig at 90-degree corners. If your backyard has even a 4% to 8% grade (a 4-to-8-inch drop over an 8-foot bay), a rigid panel forces you to step the fence like a staircase. Stepping leaves a triangular wedge under the low corner big enough for small dogs, rabbits, and neighborhood cats to slip right through."
+    },
+    {
+      "type": "p",
+      "text": "Stick-built framing solves this by setting the 4x4 posts first, snapping a string line parallel to the ground slope, and toe-nailing or bracket-mounting the 2x4 rails to follow the grade. You then nail each individual 5.5-inch picket plumb with a level while keeping its bottom edge 1.5 to 2 inches off the turf. On moderate slopes, racking adds roughly +14% to labor and layout time, whereas steep stepped slopes add +28% and often require taller 9-foot or 10-foot posts."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Post Spacing Tolerance Is Unforgiving With Panels",
+      "text": "With factory 96-inch panels, every 4x4 post must hit exact 96-inch centers within 1/4 inch—one hidden boulder or tree root that forces a post 3 inches off-line forces you to disassemble and cut down the entire panel. Stick-built rails span anywhere from 6 to 8 feet effortlessly."
+    },
+    {
+      "type": "h2",
+      "text": "Fastener & Lumber Grade Differences You Cannot See From 10 Feet"
+    },
+    {
+      "type": "p",
+      "text": "Open-pallet factory panels are built for price competition, not wind load. Common shortcuts include:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1-inch thick nominal backer rails (often 1x3s or 2x3s) instead of structural 2x4s, which warp and twist in direct sun.",
+        "Thin 3/8-inch to 1/2-inch pickets that split around electro-galvanized staples, compared to full 5/8-inch or 3/4-inch stick-built pickets.",
+        "Zero-overlap flat butt joints and un-crowned fasteners that rust and bleed black tannin streaks down cedar within 12 months."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Digging Deeper for Frost Lines & Heavy Stick-Built Bays"
+    },
+    {
+      "type": "p",
+      "text": "Whether you choose stick-built or panels, your posts carry the entire wind load. In northern freeze-thaw states, frost heave pushes shallow footings upward every winter. Standard 30-inch auger bits fall short of 36-to-48-inch frost lines, so DIYers building stick-built fences in clay or northern loam need a two-person gas auger paired with an 8-inch fishtail clay bit and an 18-inch to 24-inch shaft extension rod to reach code depth without snapping wrists."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Verify Frost Depth & 811 Locates",
+          "text": "Call 811 and confirm local building code footing depth (24 inches in mild southern zones; 36–48 inches in northern frost states)."
+        },
+        {
+          "name": "Step 2: Bore 8-Inch to 10-Inch Holes",
+          "text": "Use a fishtail auger bit and extension rod to bore clean vertical holes 3x the post width (8–10 inches for 4x4s, 10–12 inches for 6x6 gate posts)."
+        },
+        {
+          "name": "Step 3: Frame Three 2x4 Rails Continuous",
+          "text": "Mount bottom, middle, and top 2x4 rails parallel to the yard grade, staggering butt joints across different posts for added lateral stiffness."
+        },
+        {
+          "name": "Step 4: Nail Pickets Plumb",
+          "text": "Use a 4-foot level every fifth picket to prevent cumulative lean, keeping the bottom of each picket 1.5 inches clear of wet soil."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your yard's exact linear footage, slope factor, and frost-line concrete math through the Fence Cost Calculator and 20-Year Lifespan Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When do factory wood fence panels actually make sense?",
+      "a": "Factory panels only make sense on small, dead-flat infill runs (under 40 LF) where you need a quick temporary screen or are replacing two damaged bays between existing 8-foot-on-center posts."
+    },
+    {
+      "q": "Can I rack a factory fence panel on a slope?",
+      "a": "Only if the manufacturer specifically builds rackable picket panels with single-pivot fasteners. Standard stapled big-box panels will split their rails or pop staples if you try to force them out of square."
+    },
+    {
+      "q": "How much more does stick-built cedar cost than pressure-treated pine?",
+      "a": "On a 160-LF fence (350 pickets), Western Red Cedar pickets at $3.45 each cost $1,207.50 versus roughly $750–$840 for wet treated pine pickets—an extra $400–$450 total ($2.50–$2.80/LF) for straighter grain and natural rot resistance."
+    },
+    {
+      "q": "Do I need a building permit for a 6-foot stick-built privacy fence?",
+      "a": "Most US municipalities do not require a permit for backyard fences 6 feet tall or under, but many require permits for 7-to-8-foot fences, corner-lot sight triangles, or pool enclosures governed by IRC barrier codes. Budget ~$125 if a permit is required."
+    }
+  ],
+  "amazonProductIds": [
+    "two-man-gas-post-hole-auger-98cc",
+    "fishtail-8in-clay-earth-auger-bit",
+    "auger-extension-rod-18in-24in"
+  ],
+  "related": [
+    "/diy-vs-professional-fence-installation-costs/",
+    "/fence-cost-calculator/",
+    "/diy-vs-professional-fence-installation-costs/contractor-payment-schedule-deposit-rules/",
+    "/diy-vs-professional-fence-installation-costs/should-contractor-include-811-and-permits/",
+    "/gate-hardware-latches-hinges-and-openers/best-lockable-pool-gate-drop-rods/"
+  ]
+}

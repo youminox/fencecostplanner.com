@@ -1,0 +1,70 @@
+{
+  "slug": "douglas-fir-rails-vs-treated-pine-rails-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/douglas-fir-rails-vs-treated-pine-rails-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "douglas fir rails vs treated pine rails fence",
+  "title": "Douglas Fir vs. Pressure-Treated Pine Fence Rails: Span, Sag, and Cost Math",
+  "seoTitle": "Douglas Fir vs Treated Pine Fence Rails: 8-Ft Span Sag & Cost",
+  "metaDescription": "Douglas fir vs treated pine fence rails: 8-ft 2x4 span sag, 57 rails per 150 LF, $24-$38/LF pine fence and bracket specs. Use the calculator.",
+  "excerpt": "Rails carry the picket weight, hold the fence square, and fail long before most pickets do. This guide compares Douglas fir and pressure-treated pine 2x4 rails on span, sag, rot, bracket needs, and 150 LF cost.",
+  "quickAnswer": "Pressure-treated southern pine 2x4 rails ($6.80 each) are rated for exterior exposure, resist rot, and run about $24 to $38/LF installed in a 6-ft privacy fence with a modeled 15-year life. Douglas fir 2x4 rails are straighter, lighter, and usually kiln-dried, but untreated fir needs sealing and priced about $1.40 more per rail, adding roughly $80 on a 150 LF fence with 57 rails. For 8-ft post spacing, both work, though fir needs a middle brace or heavier gauge brackets on gates and wet sites.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a wooden fence frame under construction in a backyard, three horizontal 2x4 rails between 4x4 posts with galvanized hidden saddle brackets and structural screws, a level and impact driver on a saw horse, morning light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Fence frame with three horizontal 2x4 rails attached to 4x4 posts using galvanized saddle brackets and structural screws"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why rail choice matters more than most people think" },
+    { "type": "p", "text": "On a six-foot privacy fence, the rails are the only element that carries picket weight across 8 ft. A bay of 17 to 18 cedar pickets weighs about 60 lb. The same bay of wet pressure-treated pine pickets can weigh 90 lb or more. Three 2x4 rails carry that load, resist wind pressure, and keep pickets from racking out of square. When a fence sags, it is almost always a rail problem: undersized, wet, split at a screw, or rotted at the connection." },
+    { "type": "p", "text": "Douglas fir and southern pine are both strong structural softwoods, but they behave differently. Southern pine, the species behind most pressure-treated lumber in the East and Midwest, is dense, takes preservative deeply, and is slightly stronger in bending per grade tables. Douglas fir, the common framing lumber of the West, is straighter, drier on arrival, and less prone to twist, but it is not naturally durable and does not take preservative easily unless it is incised." },
+    { "type": "h2", "text": "Span, sag, and load math for 8-ft bays" },
+    { "type": "p", "text": "Take a 6-ft by 8-ft bay with 5/8-inch pickets. Each picket is 5.5 x 0.625 x 72 inches, or about 0.143 cubic feet. At roughly 35 lb/ft3 for wet treated pine, each picket weighs about 5 lb, and 17.5 pickets weigh about 88 lb. Dry fir pickets would weigh about 3.5 lb each, near 61 lb per bay. Three rails share that load, about 29 lb per rail for wet pine, plus the rail's own 6 to 8 lb of weight." },
+    { "type": "p", "text": "A 2x4 laid flat is the weakest orientation, which is how most privacy rails are mounted. Allowable bending values vary by species and grade, and the grading stamp matters more than the species label. A No. 2 grade is the baseline, while select structural and No. 1 grades span farther with less deflection. As a practical field rule, keep deflection under about 1/4 inch over 8 ft, and use a 2x4 turned on edge or a 2x6 flat for spans longer than 8 ft or for gates." },
+    { "type": "table", "caption": "Rail comparison for 150 LF of 6-ft privacy fence (57 rails, 8-ft spacing)", "headers": ["Factor", "Pressure-treated pine 2x4", "Douglas fir 2x4"], "rows": [["Rail unit price (planning)", "$6.80", "About $8.20"], ["57 rails, 3 per bay x 19 bays", "$387.60", "$467.40"], ["Natural decay resistance", "Treated (UC3B above ground)", "Low, needs sealing or incising"], ["Dry weight, 8 ft", "About 8 lb dry, 12 lb wet", "About 7 lb"], ["Straightness at purchase", "Often twisted and wet", "Straighter, kiln-dried"], ["Sag risk in wet climate", "Moderate when wet", "Moderate when saturated"], ["Fastener compatibility", "Needs ACQ-rated galvanized or stainless", "Any exterior-rated screw"], ["Modeled fence life", "15 years", "12-15 years unsealed"], ["Rail replacement cost, 150 LF", "About $388 plus labor", "About $467 plus labor"]] },
+    { "type": "p", "text": "On material cost alone, fir adds about $80 over pine across the whole fence. The real cost shows up in lifespan. Pressure-treated pine is rated for outdoor exposure out of the box. Untreated fir needs a coat of sealer or paint on every face and end, and re-sealing every 3 years at roughly $2.60/LF. Skip that step and rail ends rot at the post within about 8 to 12 years." },
+    { "type": "callout", "variant": "warning", "title": "Treated lumber chemistry corrodes cheap fasteners", "text": "Modern copper-based preservatives such as ACQ and MCA attack bare steel and thin electroplated screws. Use hot-dip galvanized (G185 or higher), ZMAX-coated, or stainless hardware with pressure-treated rails. Plain deck screws can fail within a few seasons." },
+    { "type": "h2", "text": "Rail brackets and connections" },
+    { "type": "p", "text": "Fastening method affects sag as much as species. Toe-nailed rails are the first to drop. A hidden galvanized saddle bracket, made from about 16-gauge coated steel, carries the rail underneath, so the weight goes into the post through the steel rather than the screw threads. Use structural exterior screws sized for the bracket holes, and fill every hole. On sloped sections that are racked, a saddle bracket keeps the rail aligned with the post's face and solves the 'drooping end' problem on angled runs." },
+    { "type": "p", "text": "If you use steel line posts, a pipe-to-2x4 clamp bracket (about 12-gauge ZMAX-coated steel for 2-3/8 inch round pipe) attaches treated or fir rails to round posts without drilling. This hybrid approach, steel posts and wood rails and pickets, gives you wood looks with steel durability below grade. For corners and ends of metal-framed runs, carriage-bolt tension and brace bands let you terminate the line cleanly." },
+    { "type": "ul", "items": [
+      "Use three rails for 6-ft fences: 4 to 6 inches from the top, the center, and 4 to 6 inches above the ground.",
+      "Keep the bottom rail at least 2 inches off the soil, and slope the top face for drainage on flat-laid rails.",
+      "Seal cut ends with copper naphthenate on treated lumber and primer or sealer on every face of untreated fir.",
+      "Crown the rails up so the bow works against gravity as the wood loads up."
+    ] },
+    { "type": "h2", "text": "Posts and footings matter as much as rails" },
+    { "type": "p", "text": "Rails rest on posts, so post quality sets the ceiling for the whole fence. Use UC4A or UC4B ground-contact 4x4 posts, burying at least one-third of their length, which is 32 inches for an 8-ft post, and below the frost line where it is deeper, often 36 to 48 inches in the northern tier. At 8-ft spacing, a 150 LF fence needs 20 posts. With 2 bags of 80-lb concrete per post at $7.25 per bag, that is 40 bags and $290 for concrete alone. Our benchmark for pressure-treated pine privacy is $24 to $38/LF installed, with $14.00/LF material and $17.00/LF labor for 6-ft, or $31/LF. That puts 150 LF at $4,650. Add 14 percent for racked slopes or 28 percent for stepped panels." },
+    { "type": "steps", "items": [
+      { "name": "Pick the grade", "text": "Buy No. 2 or better, straight rails. Reject rails with large knots at the screw line." },
+      { "name": "Acclimate wet lumber", "text": "Stack treated rails flat with stickers for 1 to 2 weeks if they are soaking wet, so they do not shrink away from fasteners." },
+      { "name": "Seal and bracket", "text": "Brush end-cut preservative on cut ends, then fit saddle brackets and structural screws at every post connection." },
+      { "name": "Check level and crown", "text": "Set rails crown-up with a 4-ft level at each bay, and brace gates with a diagonal." },
+      { "name": "Stain or seal", "text": "Apply a penetrating sealer on all faces of the fence once the wood is dry." }
+    ] },
+    { "type": "h2", "text": "Bottom line on rail choice" },
+    { "type": "p", "text": "East of the Rockies, pressure-treated southern pine is the practical default: it is cheaper, it is rated for outdoors, and it is easy to find. In the Pacific Northwest, treated or incised Douglas fir is common and works similarly, and clear kiln-dried fir can be a good choice if you commit to sealing every face and every end. Pay for hidden saddle brackets or steel clamps, because the connection is where most sag begins." },
+    { "type": "cta", "text": "Use the Material & Post Takeoff Calculator to count rails, posts, brackets, and concrete bags for your fence length before you order lumber." }
+  ],
+  "faqs": [
+    { "q": "Can I use untreated Douglas fir rails on a fence?", "a": "Yes, if they are not in ground contact and you seal every face and end. Building codes accept untreated durable species above ground, but fir is only moderately durable. Expect 8 to 12 years if unsealed. Pressure-treated rails remain the safer choice." },
+    { "q": "How far can a 2x4 fence rail span?", "a": "For privacy fences, 8 ft is the common maximum, and 6 ft is better for heavy or board-on-board panels. At 8 ft, use a No. 2 or better rail with saddle brackets and structural screws. For gates, use a diagonal brace or a 2x6 frame." },
+    { "q": "How deep should the posts holding my rails be set?", "a": "At least one-third of the post length underground, or 32 inches for an 8-ft post, and below your frost line, often 36 to 48 inches in northern states. Use 2 bags of 80-lb concrete per 4x4 post and call 811 before digging." },
+    { "q": "Do rails need to be pool-gate compliant?", "a": "If the fence is a pool barrier, the IRC requires at least 48 inches in height, no openings over 4 inches, and a self-closing, self-latching gate. Rails must be placed so horizontal members are not climbable, which means the rail spacing or the outside face needs checking against local code." }
+  ],
+  "amazonProductIds": [
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk",
+    "fence-rail-saddle-brackets-2x4-24pk",
+    "chain-link-tension-brace-bands-hardware-kit"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/best-fence-materials-for-coastal-salt-air/",
+    "/fence-material-comparisons-and-lifespan/freeze-thaw-frost-heave-fence-damage/",
+    "/gate-hardware-latches-hinges-and-openers/best-v-track-driveway-sliding-gate-wheels/"
+  ]
+}

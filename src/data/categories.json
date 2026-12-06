@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "fence-cost-by-material-and-style",
+    "name": "Fence Cost by Material & Style",
+    "shortName": "Materials & Styles",
+    "group": "informational",
+    "count": 70,
+    "description": "Line-item linear foot cost breakdowns ($/LF) for cedar, pressure-treated pine, vinyl, aluminum, wrought iron, chain-link, composite, hog-wire, and specialty US residential fences."
+  },
+  {
+    "slug": "fence-cost-by-yard-and-lot-size",
+    "name": "Fence Cost by Yard & Lot Size",
+    "shortName": "Yard & Lot Budgets",
+    "group": "informational",
+    "count": 65,
+    "description": "Total installed and DIY budget guides for 50 to 1,000 linear feet and residential lot sizes from townhouse patios to 1/4-acre, 1/2-acre, 1-acre, and 5-acre properties."
+  },
+  {
+    "slug": "state-and-city-fence-cost-guides",
+    "name": "US State & City Fence Cost Guides",
+    "shortName": "States & Cities",
+    "group": "informational",
+    "count": 65,
+    "description": "Local installer labor multipliers, frost-line footing depths, wind-load codes, soil drilling risks, and permit rules across 65 US states and metro areas."
+  },
+  {
+    "slug": "fence-material-comparisons-and-lifespan",
+    "name": "Fence Material Comparisons & Lifespan",
+    "shortName": "Comparisons & TCO",
+    "group": "informational",
+    "count": 65,
+    "description": "Head-to-head 20-year total cost of ownership, break-even payback timelines, wind resistance, and maintenance math comparing wood, vinyl, aluminum, steel, and composite."
+  },
+  {
+    "slug": "diy-vs-professional-fence-installation-costs",
+    "name": "DIY vs. Pro Fence Installation Costs",
+    "shortName": "DIY vs. Pro",
+    "group": "informational",
+    "count": 60,
+    "description": "True labor savings vs. tool rental/purchase math, contractor quote red flags, seasonal pricing cycles, and backyard fence resale ROI."
+  },
+  {
+    "slug": "fence-post-concrete-and-takeoff-math",
+    "name": "Post Depth, Concrete & Takeoff Math",
+    "shortName": "Concrete & Takeoff",
+    "group": "informational",
+    "count": 60,
+    "description": "Engineering formulas for 1/3 post burial depth, 3x hole diameter, 50-lb vs. 80-lb concrete bags vs. expanding foam, 6-ft vs. 8-ft bay spacing, picket overlap, and stain gallon coverage."
+  },
+  {
+    "slug": "gate-grading-removal-and-add-on-costs",
+    "name": "Gates, Grading, Tear-Out & Add-On Costs",
+    "shortName": "Gates & Grading",
+    "group": "informational",
+    "count": 60,
+    "description": "Hidden budget multipliers including walk gates, double driveway gates, cantilever sliders, sloped yard racking vs. stepping, rock/root drilling, rot boards, and old fence haul-away."
+  },
+  {
+    "slug": "fence-permits-property-lines-and-hoa-rules",
+    "name": "Permits, Property Lines & HOA Rules",
+    "shortName": "Permits & HOA",
+    "group": "informational",
+    "count": 55,
+    "description": "Municipal permit thresholds, boundary land surveys vs. pin locates, 811 utility marking, neighbor 50/50 Good Neighbor laws, HOA setbacks, and IRC swimming pool barrier codes."
+  },
+  {
+    "slug": "post-hole-diggers-augers-and-drivers",
+    "name": "Post Hole Diggers, Augers & Drivers",
+    "shortName": "Augers & Diggers",
+    "group": "transactional",
+    "count": 65,
+    "description": "Amazon US buyer guides for cordless brushless earth augers, 52cc\u201372cc gas augers, 6\u201310 inch clay bits, clamshell diggers, San Angelo bars, T-post drivers, and post pullers."
+  },
+  {
+    "slug": "gate-hardware-latches-hinges-and-openers",
+    "name": "Gate Hardware, Latches, Hinges & Openers",
+    "shortName": "Gate Hardware",
+    "group": "transactional",
+    "count": 65,
+    "description": "Amazon US reviews and specs for steel no-sag gate frames, IRC pool-code magnetic latches, self-closing hinges, drop rods, gate wheels, and solar automatic driveway openers."
+  },
+  {
+    "slug": "post-bases-anchors-caps-and-brackets",
+    "name": "Post Bases, Anchors, Caps & Brackets",
+    "shortName": "Bases, Anchors & Caps",
+    "group": "transactional",
+    "count": 60,
+    "description": "Amazon US buying guides for 4x4/6x6 concrete post bases, rotted post steel repair menders, no-dig ground spikes, expanding post foam, solar LED post caps, and rail brackets."
+  },
+  {
+    "slug": "fence-stains-sealers-and-paint-sprayers",
+    "name": "Fence Stains, Sealers & Paint Sprayers",
+    "shortName": "Stains & Sprayers",
+    "group": "transactional",
+    "count": 55,
+    "description": "Amazon US guides to penetrating oil wood stains, UV sealers, HVLP and airless fence sprayers, Viton pump sprayers, wood brighteners, and pressure washers."
+  },
+  {
+    "slug": "no-dig-fencing-privacy-screens-and-layout-tools",
+    "name": "No-Dig Fencing, Privacy Screens & Layout Tools",
+    "shortName": "No-Dig & Layout",
+    "group": "transactional",
+    "count": 55,
+    "description": "Amazon US product guides for no-dig dog fence panels, HDPE privacy windscreens, welded wire, cordless fencing nailers, galvanized fasteners, laser levels, and 300-ft tapes."
+  }
+]

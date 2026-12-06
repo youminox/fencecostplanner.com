@@ -1,0 +1,162 @@
+{
+  "slug": "gravel-drainage-base-in-fence-post-holes",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/gravel-drainage-base-in-fence-post-holes/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "gravel at bottom of fence post hole",
+  "title": "6 Inches of Crushed Gravel Under Wood Fence Posts: Drainage & Cost Math",
+  "seoTitle": "Gravel Drainage Base in Fence Post Holes: Depth & Cost Math",
+  "metaDescription": "6 inches of crushed #57 gravel under wood fence posts prevents bottom-up rot and frost heave. Check bag counts and $/LF math in our Material Calculator.",
+  "excerpt": "Resting a wood 4x4 post on 6 inches of crushed #57 limestone keeps the vulnerable bottom end-grain out of pooled water. Learn how to size your hole depth, calculate gravel bag or cubic-yard totals, and avoid the clay-bathtub trap.",
+  "quickAnswer": "Adding a 6-inch crushed #57 gravel drainage base under a 4x4 fence post requires 0.27 cubic feet per 10-inch hole—meaning one 0.50 cu ft gravel bag ($5.50 to $6.50) covers two posts, or roughly $0.35 to $0.45 per linear foot on a 200 LF fence. Dig your hole 6 inches deeper than your target post burial depth (36 inches total for a 30-inch burial) so you never sacrifice lateral wind resistance.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic cutaway-style construction photo looking down into a freshly augered 10-inch residential fence post hole with a 6-inch layer of clean angular crushed gray limestone gravel tamped at the bottom and a 4x4 wood post resting centered on top, bright natural daylight, zero text or logos",
+    "alt": "Crushed gray limestone gravel base tamped at the bottom of a residential fence post hole"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Wood Post Bottoms Rot (And When Gravel Helps vs. Hurts)"
+    },
+    {
+      "type": "p",
+      "text": "When you encase the entire bottom of a 4x4 wood post in concrete, rainwater that seeps down the microscopic shrinkage gap between wood and concrete gets trapped against the bottom end-grain. End-grain absorbs moisture up to 10 times faster than side-grain, turning the bottom 6 inches of the post into a sponge. Leaving the bottom of the post open and resting it on 6 inches of clean, angular #57 crushed stone lets that water drain downward into the soil."
+    },
+    {
+      "type": "p",
+      "text": "There is one major soil caveat: in heavy, impermeable clay (+12% soil factor), a gravel sump with nowhere to drain acts like an underground bathtub if surface water floods the hole. In pure clay, gravel still separates the wood end-grain from sitting directly in mud, provided you pour a full concrete collar around the sides and crown the concrete 1 inch above grade to shed surface rain away from the wood."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Subtract Gravel Depth From Your Frost-Line Burial",
+      "text": "If your local building code requires a 36-inch frost-line depth, the bottom of your concrete collar and post must still reach 36 inches—or you must dig to 42 inches to accommodate 6 inches of gravel below the 36-inch post base. Shortening post burial to 24 inches to make room for gravel weakens wind resistance."
+    },
+    {
+      "type": "h2",
+      "text": "Crushed Gravel Volume & Cost Takeoff for 100 to 300 LF"
+    },
+    {
+      "type": "p",
+      "text": "Angular crushed stone (such as #57 limestone or 3/4-inch crushed granite) compacts tightly under a tamping bar without shifting. Avoid rounded pea gravel—its smooth stones roll like ball bearings under lateral wind loads, letting posts lean over time. Below is the exact gravel takeoff by hole diameter and fence run length."
+    },
+    {
+      "type": "table",
+      "caption": "6-Inch Crushed #57 Gravel Base Takeoff (0.50 cu ft Bag = ~$6.00)",
+      "headers": [
+        "Hole Diameter",
+        "Gravel Vol / Post (6\" Deep)",
+        "100 LF (14 Posts)",
+        "200 LF (26 Posts)",
+        "300 LF (39 Posts)"
+      ],
+      "rows": [
+        [
+          "8-inch auger",
+          "0.17 cu ft",
+          "5 bags ($30.00)",
+          "9 bags ($54.00)",
+          "14 bags ($84.00)"
+        ],
+        [
+          "10-inch auger",
+          "0.27 cu ft",
+          "8 bags ($48.00)",
+          "14 bags ($84.00)",
+          "21 bags ($126.00)"
+        ],
+        [
+          "12-inch auger (Gates)",
+          "0.39 cu ft",
+          "11 bags ($66.00)",
+          "21 bags ($126.00)",
+          "31 bags ($186.00)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bagged Stone vs. Bulk Cubic Yard Delivery"
+    },
+    {
+      "type": "p",
+      "text": "For 100 to 200 LF residential fences (14 to 26 posts), 0.50 cu ft bags from a home center cost $48 to $84 and save you from shoveling a pile off your driveway. Once a project crosses 300 LF or includes 12-inch gate holes, ordering 1 cubic yard (27 cu ft) of bulk #57 stone at $45 to $65 plus delivery beats bagged pricing—and gives you leftover stone for French drains or gate thresholds."
+    },
+    {
+      "type": "p",
+      "text": "Adding 6 inches of gravel also slightly reduces your concrete bill: because the post sits on gravel rather than suspended in concrete, you pour concrete only around the 30-inch shaft, saving roughly 0.27 cubic feet (almost half an 80-lb bag) per hole. On a 26-post fence, that saves 11 to 13 bags of concrete ($80 to $94 at $7.25/bag), which completely pays for the gravel base."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose 3/4-inch angular crushed limestone or granite (#57 stone); never use round pea gravel or sand.",
+        "Tamp the 6-inch gravel layer firmly with a heavy steel tamping bar before setting the 4x4 post so it does not settle after rails are nailed.",
+        "Keep concrete 2 to 3 inches below grade if burying collars under turf, or crown it 1 inch above grade for maximum rot protection.",
+        "Use UC4A ground-contact pressure-treated 4x4s ($17.50 benchmark) even with a gravel base—above-ground UC3B lumber will still rot."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Installation Steps in Clay, Loam, and Rocky Soil"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dig 6 Inches Deeper Than Burial Depth",
+          "text": "For a 30-inch post burial, auger to 36 inches. In hard clay or caliche, use an SDS-Max clay spade bit to square up the bottom cleanly."
+        },
+        {
+          "name": "Pour and Tamp 6 Inches of #57 Stone",
+          "text": "Dump roughly half a 0.50 cu ft bag into a 10-inch hole and pack it flat with a tamping bar until the depth measures 30 inches from grade."
+        },
+        {
+          "name": "Set Post Directly on the Gravel",
+          "text": "Stand the 4x4 post on the tamped stone, plumb it on two sides, and pour wet-mixed 80-lb concrete around the perimeter—never lifting the post off the gravel."
+        },
+        {
+          "name": "Extract Old Concrete Slugs First",
+          "text": "If replacing an existing fence ($4.50/LF tear-out), pull old concrete footings vertically with a lever-action post puller jack before adding fresh gravel."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact fence length, soil type, and frost-line depth through our Material & Post Takeoff Calculator to see combined gravel, concrete, and 4x4 post totals."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I put gravel at the bottom of a fence post hole if I use expanding foam?",
+      "a": "Only 2 to 3 inches if the hole bottom is muddy or has standing water. Expanding polyurethane foam needs a dry, clean void and actually seals the bottom of the post against groundwater, so a deep 6-inch gravel bed is unnecessary unless you are stabilizing soft soil."
+    },
+    {
+      "q": "Does pea gravel work as well as crushed stone under fence posts?",
+      "a": "No. Pea gravel has rounded stones that shift and roll under lateral wind pressure, causing heavy 6-foot privacy posts to settle unevenly or lean. Angular #57 crushed stone locks together when tamped."
+    },
+    {
+      "q": "Will a 6-inch gravel base pass city fence inspection?",
+      "a": "In almost all US municipalities, yes—provided the post itself still meets the minimum burial depth (typically 24–30 inches in warm climates and 36–48 inches below frost lines in northern states). Always verify with your local building department before digging."
+    },
+    {
+      "q": "How do I keep concrete from filling the gravel voids when I pour?",
+      "a": "Do not pour soupy, over-watered concrete. Mix 80-lb bags to a stiff, peanut-butter consistency; it will bridge cleanly over the tamped #57 stone and seal the perimeter without saturating the entire 6-inch drainage layer."
+    }
+  ],
+  "amazonProductIds": [
+    "gas-powered-t-post-pile-driver",
+    "lever-action-fence-post-puller-jack",
+    "cordless-sds-max-rotary-hammer-clay-spade"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/solar-post-cap-spacing-for-backyard-lighting/",
+    "/fence-post-concrete-and-takeoff-math/vinyl-privacy-panel-rackability-degree-limits/",
+    "/gate-hardware-latches-hinges-and-openers/best-gate-wheels-for-grass-and-uneven-yards/"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "slug": "fence-cost-by-yard-and-lot-size",
+  "pillar": "fence-cost-by-yard-and-lot-size",
+  "path": "/fence-cost-by-yard-and-lot-size/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "fence cost by yard & lot size guide",
+  "title": "Fence Cost by Yard & Lot Size: Complete US Pricing, Math & Planning Hub",
+  "seoTitle": "Fence Cost by Yard & Lot Size: 50–1,000 LF US Budget Hub",
+  "metaDescription": "Townhouse to 5-acre fence budgets (60–1,000 LF): installed vs. DIY totals, post counts, and 80-lb concrete bag math. Price your exact yard in our calculator.",
+  "excerpt": "See exact installed and DIY project budgets for residential runs from 60 to 1,000 linear feet across townhouse patios, 1/8-acre, 1/4-acre, 1/2-acre, 1-acre, and 5-acre lots. Includes full lumber, picket, fastener, stain, and 80-lb concrete bag takeoff math.",
+  "quickAnswer": "A standard 1/4-acre US backyard enclosure (180 linear feet of 6-foot fence with one walk gate) averages $5,900 installed ($2,696 DIY) for pressure-treated pine, $7,310 installed ($3,899 DIY) for Western Red Cedar, $7,740 installed ($4,388 DIY) for white vinyl, and $4,200 installed ($2,112 DIY) for galvanized chain-link. Full 1-acre perimeters (660 LF) jump to $25,790 installed in cedar or $9,460 installed in 6-foot woven-wire farm fencing.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "24mm wide backyard-perimeter architectural photograph from an elevated deck corner overlooking a newly fenced standard quarter-acre US suburban backyard with crisp 6-foot Western Red Cedar privacy fence, one neat side walk gate, fresh sod lawn, house corner tie-in, bright mid-morning daylight, natural color, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Elevated view of a quarter-acre US suburban backyard enclosed by a newly built 6-foot cedar privacy fence and walk gate"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Lot Acreage Translates Into Linear Footage"
+    },
+    {
+      "type": "p",
+      "text": "Most homeowners start with lot acreage from their property tax card, yet fence estimators price every job by **linear feet (LF) actually built**. Two 1/4-acre (10,890 sq ft) lots can vary by 80 to 100 LF depending on house width, driveway placement, and whether you tie into the side walls of the home rather than wrapping the entire perimeter."
+    },
+    {
+      "type": "p",
+      "text": "Subtracting the house footprint and front setback cuts material waste dramatically. A typical 60-foot-wide suburban house sitting 25 feet from the street leaves a three-sided backyard enclosure of **160 to 200 LF**—most commonly **180 LF**—whereas fencing the entire 1/4-acre boundary line requires roughly **260 LF** plus a driveway gate."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Townhouse or Zero-Lot-Line Patio (50–70 LF):** Small rear privacy runs connecting neighbor wing walls or party-wall corners; fixed walk gate and contractor minimum charges raise effective per-foot cost.",
+        "**Compact 1/8-Acre Suburban Lot (120–150 LF):** Tight side yards (5–8 ft setbacks) and modest back patios typical of newer metro subdivisions; see our [140 linear foot fence cost guide](/fence-cost-by-yard-and-lot-size/140-linear-foot-fence-cost/).",
+        "**Standard 1/4-Acre Backyard (170–220 LF):** The single most common US backyard enclosure footprint, usually taking 25–26 posts on 8-foot centers and one 4-foot walk gate; compare details in our [180 linear foot fence cost guide](/fence-cost-by-yard-and-lot-size/180-linear-foot-fence-cost/).",
+        "**Half-Acre Backyard or Corner Lot (300–400 LF):** Wider corner-lot street frontage triggers municipal 4-ft height or sight-triangle setback limits along the side street.",
+        "**1-Acre to 5-Acre Rural & Horse Properties (660–2,000+ LF):** A square 1-acre parcel measures 208.7 ft per side (835 LF full perimeter, or ~660 LF excluding house/driveway). At 5 acres (217,800 sq ft), a full boundary reaches 1,867 LF, making 660–1,000 LF partial pasture or paddock runs far more economical."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2026 Installed vs. DIY Fence Cost by Yard Size (60 to 1,000 LF)"
+    },
+    {
+      "type": "p",
+      "text": "The matrix below uses baseline 1.0x US national material and labor rates for a **6-foot-tall fence with one walk gate** on flat loam soil. DIY totals reflect material cost plus 55% of installed gate cost (hardware and gate framing materials without crew labor)."
+    },
+    {
+      "type": "table",
+      "caption": "Total Installed vs. DIY Fence Budget by US Lot Footprint (6-ft Height, 1 Walk Gate, Flat Loam)",
+      "headers": [
+        "Lot Footprint & Linear Feet",
+        "Treated Pine (Inst / DIY)",
+        "Western Red Cedar (Inst / DIY)",
+        "White Vinyl PVC (Inst / DIY)",
+        "Black Aluminum (Inst / DIY)",
+        "Galv. Chain-Link (Inst / DIY)",
+        "Posts / 80-lb Bags (8-ft Run)"
+      ],
+      "rows": [
+        [
+          "Townhouse Patio (60 LF)",
+          "$2,180 / $1,016",
+          "$2,690 / $1,439",
+          "$2,880 / $1,628",
+          "$3,190 / $1,933",
+          "$1,560 / $792",
+          "10 posts · 20 bags"
+        ],
+        [
+          "Compact 1/8-Acre (140 LF)",
+          "$4,660 / $2,136",
+          "$5,770 / $3,079",
+          "$6,120 / $3,468",
+          "$6,830 / $4,173",
+          "$3,320 / $1,672",
+          "20 posts · 40 bags"
+        ],
+        [
+          "Standard 1/4-Acre Backyard (180 LF)",
+          "$5,900 / $2,696",
+          "$7,310 / $3,899",
+          "$7,740 / $4,388",
+          "$8,650 / $5,293",
+          "$4,200 / $2,112",
+          "25 posts · 50 bags"
+        ],
+        [
+          "Full 1/4-Acre Perimeter (260 LF)",
+          "$8,380 / $3,816",
+          "$10,390 / $5,539",
+          "$10,980 / $6,228",
+          "$12,290 / $7,533",
+          "$5,960 / $2,992",
+          "35 posts · 70 bags"
+        ],
+        [
+          "Half-Acre Backyard (350 LF)",
+          "$11,170 / $5,076",
+          "$13,855 / $7,384",
+          "$14,625 / $8,298",
+          "$16,385 / $10,053",
+          "$7,940 / $3,982",
+          "46 posts · 92 bags"
+        ],
+        [
+          "1-Acre Perimeter (660 LF)",
+          "$20,780 / $9,416",
+          "$25,790 / $13,739",
+          "$27,180 / $15,428",
+          "$30,490 / $18,733",
+          "$14,760 / $7,392",
+          "85 posts · 170 bags"
+        ],
+        [
+          "5-Acre Stretch (1,000 LF)",
+          "$31,320 / $14,176",
+          "$38,880 / $20,709",
+          "$40,950 / $23,248",
+          "$45,960 / $28,253",
+          "$22,240 / $11,132",
+          "127 posts · 254 bags"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Small 60–100 LF Yards Cost More per Linear Foot",
+      "text": "On a 60 LF townhouse run, a $380 cedar walk gate adds $6.33/LF across the entire project, pushing total installed cost to **$44.83/LF**. Stretch that exact same cedar spec and one walk gate to a 350 LF half-acre backyard and the gate amortizes to just $1.09/LF, dropping total installed cost to **$39.59/LF**. On [100 linear foot fence projects](/fence-cost-by-yard-and-lot-size/100-linear-foot-fence-cost/), many contractors also apply a minimum crew mobilization charge."
+    },
+    {
+      "type": "h2",
+      "text": "1-Acre and 5-Acre Budgets: Why Ranch & Woven-Wire Fencing Takes Over"
+    },
+    {
+      "type": "p",
+      "text": "Enclosing an entire acre or multi-acre homestead with solid 6-foot privacy panels rapidly crosses $25,000 to $45,000—more than many homeowners want to spend on boundary demarcation alone. On properties above 1/2 acre, builders routinely split the fence line into a **140–220 LF privacy dog-run** behind the patio and **500–1,000 LF of open perimeter wire** across the outer acreage."
+    },
+    {
+      "type": "p",
+      "text": "Using 6-foot **woven-wire farm and deer fencing** spaced 12 feet on center drops a 660 LF 1-acre run to **$9,460 installed** ($14.33/LF) or **$4,411 DIY** ($6.68/LF) with 57 posts and 57 bags of concrete. Scaling to a 1,000 LF multi-acre stretch lands at **$14,220 installed** or **$6,621 DIY** (86 posts and 86 concrete bags)—nearly one-third the cost of wood or vinyl privacy."
+    },
+    {
+      "type": "h2",
+      "text": "Complete Material Takeoff Math for a 180-Linear-Foot 6-Foot Wood Fence"
+    },
+    {
+      "type": "p",
+      "text": "Understanding exact component counts protects DIYers from mid-weekend lumberyard runs and helps homeowners audit contractor material invoices. Note the two ways estimators count posts on a 180-LF backyard run with 8-foot bays (23 bays total) and one walk gate: if the walk gate hangs directly off an existing house-corner terminal post, you buy **25 posts**; if the walk gate sits mid-run with two dedicated hinge and latch posts, you buy **26 posts** (22 line posts plus 4 terminal/gate posts)."
+    },
+    {
+      "type": "table",
+      "caption": "180 LF 6-ft Cedar Material Takeoff: Standard Dog-Ear vs. Board-on-Board vs. Shadowbox (26 Posts, 1 Walk Gate)",
+      "headers": [
+        "Material Line Item",
+        "Standard Dog-Ear (30\" / 42\" Hole)",
+        "Board-on-Board (30\" / 42\" Hole)",
+        "Shadowbox (30\" / 42\" Hole)",
+        "Unit Cost Basis"
+      ],
+      "rows": [
+        [
+          "4x4 Pressure-Treated Posts",
+          "26 posts (8-ft / 10-ft)",
+          "26 posts (8-ft / 10-ft)",
+          "26 posts (8-ft / 10-ft)",
+          "$17.50 per 4x4 post"
+        ],
+        [
+          "2x4 Framing Rails (3 per bay)",
+          "71 rails",
+          "71 rails",
+          "71 rails",
+          "$6.80 per 2x4 rail"
+        ],
+        [
+          "1x6 Cedar Pickets (5.5\" actual)",
+          "396 pickets",
+          "550 pickets (1.5\" overlap)",
+          "593 pickets (staggered)",
+          "$3.45 per cedar picket"
+        ],
+        [
+          "80-lb Concrete Bags (or Foam Pouches)",
+          "52 bags / 76 bags (26 / 39 foam)",
+          "52 bags / 76 bags (26 / 39 foam)",
+          "52 bags / 76 bags (26 / 39 foam)",
+          "$7.25/bag · $19.50/foam"
+        ],
+        [
+          "Exterior Coated Screw Boxes + Gate Kit",
+          "3 boxes + $75 kit",
+          "4 boxes + $75 kit",
+          "4 boxes + $75 kit",
+          "$38.00/box · $75 walk kit"
+        ],
+        [
+          "Total Lumber & Concrete Material",
+          "$2,870 (30\") / $3,044 (42\")",
+          "$3,439 (30\") / $3,613 (42\")",
+          "$3,588 (30\") / $3,762 (42\")",
+          "Excludes tool rental & stain"
+        ],
+        [
+          "Oil Stain Coverage (Both Sides, 150 sq ft/gal)",
+          "15 gallons",
+          "18 gallons (+25% surface)",
+          "15 gallons",
+          "2,160–2,700 sq ft total"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Digging Hardware for Deeper Frost Lines, Clay, and Utility Corridors"
+    },
+    {
+      "type": "p",
+      "text": "When your lot jumps from 10 holes to 46+ holes, bit geometry and shaft reach determine whether digging finishes in one Saturday or stalls out on clay hardpan. Three specialized digging attachments solve the most common yard layout bottlenecks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**8-Inch Heavy-Duty Fishtail Earth Auger Bit:** Fits standard 3/4-inch or 7/8-inch powerhead drive shafts with a **36-inch spiral length**, self-centering fishtail screw tip, and replaceable hardened cutting blades—ideal for keeping 4x4 holes plumb in dense clay.",
+        "**18-Inch to 24-Inch Steel Auger Shaft Extension Rod:** Couples via a heavy clevis pin between the powerhead and bit to extend standard 30-inch augers down to **48–54 inches**, meeting northern 36-inch to 48-inch frost-line footing codes without hand-scooping deep holes.",
+        "**Heavy-Duty Fiberglass Clamshell Post Hole Digger:** Features **non-conductive fiberglass handles** with depth markings and sharpened 6.5-inch dual steel blades rated down to 48 inches—mandatory for safe manual potholing within 24 inches of marked 811 gas, fiber, and electric lines."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check HOA Setbacks and 811 Tolerances Before Ordering Materials",
+      "text": "Never dig powered auger holes inside the **18-inch to 24-inch 811 tolerance zone** on either side of painted utility flags—hand-dig those specific holes with a non-conductive fiberglass clamshell digger. Also verify whether corner lots or easements reduce your buildable backyard perimeter before committing to 180 or 260 LF of lumber, and size heavy walk or drive gates with a proven frame like our [Adjust-A-Gate steel frame comparison](/gate-hardware-latches-hinges-and-openers/adjust-a-gate-original-vs-wide-body-review/)."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Yard Measurement Workflow Before Requesting Quotes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate Corner Property Pins",
+          "text": "Confirm iron boundary pins from your closing plat map or hire a surveyor ($400–$1,500 depending on metro) before measuring any shared side line."
+        },
+        {
+          "name": "Walk the Run With a Measuring Wheel or 300-ft Tape",
+          "text": "Measure straight segments between corners and house tie-ins along the ground surface, noting any moderate or steep grade changes."
+        },
+        {
+          "name": "Mark Gates and Utility Crossings",
+          "text": "Flag 36-to-48-inch walk gates for mowers and 10-to-12-foot double drive gates for trailers, keeping hinges away from buried sprinkler manifolds."
+        },
+        {
+          "name": "Calculate Exact Post, Bag, and Panel Counts",
+          "text": "Divide each straight run by 8 ft (or 6 ft for aluminum and horizontal cedar), round up per segment, and multiply total posts by 2.0 to 3.0 bags of 80-lb concrete."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact yard linear footage, gate count, slope, and soil into the [Fence Cost Calculator](/fence-cost-calculator/) for an installed vs. DIY budget, or generate a full lumber, concrete, screw, and stain shopping list in our [Material & Post Takeoff Calculator](/fence-material-and-post-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many linear feet of fence do I need for a standard quarter-acre backyard?",
+      "a": "Most US quarter-acre residential backyards require 160 to 220 linear feet of fencing, with 180 LF serving as the standard benchmark when tying both side runs into the rear corners of the home. If you enclose the entire perimeter of a rectangular 1/4-acre lot rather than starting behind the house, total footage rises to roughly 260 to 400 LF depending on lot width and depth."
+    },
+    {
+      "q": "How much does a 180-linear-foot 6-foot privacy fence cost installed vs. DIY?",
+      "a": "At 1.0x national rates with one walk gate on flat loam, a 180 LF 6-foot fence averages $5,900 installed ($2,696 DIY) in pressure-treated pine, $7,310 installed ($3,899 DIY) in Western Red Cedar, and $7,740 installed ($4,388 DIY) in white PVC vinyl. Doing the work yourself typically saves $3,200 to $3,400 in crew labor before tool rental or auger purchase."
+    },
+    {
+      "q": "How many 80-lb concrete bags do I need for 180 linear feet of wood fence?",
+      "a": "Using 8-foot post spacing and one walk gate (25 to 26 total posts), budget 50 to 52 bags of 80-lb concrete ($7.25 per bag, or ~$363–$377) for standard 28-to-30-inch southern holes at 2 bags per post. In northern states with 40-to-48-inch frost depths, concrete volume jumps by 35% to 45%—requiring 68 to 76 bags—plus longer 9-foot or 10-foot posts."
+    },
+    {
+      "q": "Is it cheaper per foot to fence a 1/2-acre or 1-acre lot all at once?",
+      "a": "Yes, per-linear-foot cost drops slightly as fixed walk gates and crew mobilization spread across more footage—for example, 6-foot cedar drops from $44.83/LF on a 60 LF patio to $39.08/LF on a 660 LF 1-acre perimeter. However, total spend still climbs above $25,790 for solid cedar at 660 LF, which is why most acreage owners pair a smaller backyard privacy zone with 6-foot woven-wire farm fencing ($9,460 installed at 660 LF)."
+    }
+  ],
+  "amazonProductIds": [
+    "fishtail-8in-clay-earth-auger-bit",
+    "auger-extension-rod-18in-24in",
+    "fiskars-fiberglass-clamshell-post-hole-digger"
+  ],
+  "related": [
+    "/fence-cost-calculator/",
+    "/fence-cost-by-yard-and-lot-size/100-linear-foot-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/140-linear-foot-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/180-linear-foot-fence-cost/",
+    "/gate-hardware-latches-hinges-and-openers/adjust-a-gate-original-vs-wide-body-review/"
+  ]
+}

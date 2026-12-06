@@ -1,0 +1,271 @@
+{
+  "slug": "140-linear-foot-fence-cost",
+  "pillar": "fence-cost-by-yard-and-lot-size",
+  "path": "/fence-cost-by-yard-and-lot-size/140-linear-foot-fence-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "140 foot fence cost",
+  "title": "140-Foot Fence Cost: Pine, Cedar, Vinyl, Aluminum & Chain-Link Totals",
+  "seoTitle": "140-Foot Fence Cost (2026): Suburban Yard Pricing & Takeoff",
+  "metaDescription": "140-foot fence cost runs $2,480–$8,820 installed with 1 gate ($1,182–$5,628 DIY). Compare $/LF totals, custom end-bay cuts, 24–71 bags & our calculator.",
+  "excerpt": "Compare 2026 installed contractor quotes and DIY material costs for 140 linear feet—the classic footprint of a 40-by-60-foot suburban backyard wrap. Learn how to handle fractional 4-foot end bays cleanly on vinyl and wood runs.",
+  "quickAnswer": "A 140-foot fence costs $2,480 to $8,820 installed with one walk gate ($2,240–$8,260 without gates), or $1,182 to $5,628 in DIY materials. On 8-foot centers, 140 LF produces 17.5 bays (requiring 18 bays, 19–21 posts, and 40–54 concrete bags), making cut-rail notching tools and plumb post levels essential for DIY savings of $1,298 to $3,192.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic ground-level view looking down a straight 140-foot white vinyl privacy fence line along a suburban US yard with a hands-free magnetic post level strapped onto a freshly set vinyl corner post, green grass, clear afternoon sunlight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "140-foot white vinyl privacy fence line with magnetic level on corner post"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2026 Cost Breakdown for a 140-Foot Suburban Yard Fence"
+    },
+    {
+      "type": "p",
+      "text": "One hundred forty linear feet is one of the most frequent residential fencing footprints across US subdivisions—typically two 40-foot side wings connecting to a 60-foot rear property line (`40 + 60 + 40 LF`). At 2026 national unit rates, **6-foot pressure-treated pine** totals **$4,340** without gates or **$4,660** with one walk gate (**$2,136 DIY**). Choosing **6-foot Western Red Cedar** raises the installed budget to **$5,390** bare or **$5,770** gated (**$3,079 DIY**)."
+    },
+    {
+      "type": "p",
+      "text": "Homeowners opting for zero-stain **6-foot white PVC vinyl** spend **$5,670** bare or **$6,120** with one walk gate (**$3,468 DIY**), while **4-foot black aluminum ornamental** lands at **$4,760** base or **$5,220** gated (**$6,830** at 6 feet tall). In **4-foot galvanized chain-link**, 140 LF drops to **$2,240** base or **$2,480** with a walk gate (**$1,182 DIY**), and **black vinyl-coated chain-link** comes in at **$2,730** bare or **$3,020** gated."
+    },
+    {
+      "type": "table",
+      "caption": "140 Linear Foot Fence Installed vs. DIY Cost Matrix (2026 USD)",
+      "headers": [
+        "Material & Height",
+        "Materials + Labor (/LF)",
+        "Installed (No Gate)",
+        "Installed (+1 Walk Gate)",
+        "Installed (+Walk & Double Gate)",
+        "DIY Materials (+1 Walk Gate)"
+      ],
+      "rows": [
+        [
+          "4ft Galvanized Chain-Link",
+          "$7.50 mat + $8.50 lab",
+          "$2,240",
+          "$2,480",
+          "$3,100",
+          "$1,182"
+        ],
+        [
+          "4ft Black Vinyl Chain-Link",
+          "$10.00 mat + $9.50 lab",
+          "$2,730",
+          "$3,020",
+          "$3,760",
+          "$1,560"
+        ],
+        [
+          "6ft Galvanized Chain-Link",
+          "$11.00 mat + $11.00 lab",
+          "$3,080",
+          "$3,320",
+          "$3,940",
+          "$1,672"
+        ],
+        [
+          "6ft Pressure-Treated Pine",
+          "$14.00 mat + $17.00 lab",
+          "$4,340",
+          "$4,660",
+          "$5,480",
+          "$2,136"
+        ],
+        [
+          "4ft Black Aluminum Ornamental",
+          "$20.00 mat + $14.00 lab",
+          "$4,760",
+          "$5,220",
+          "$6,540",
+          "$3,053"
+        ],
+        [
+          "6ft Western Red Cedar Privacy",
+          "$20.50 mat + $18.00 lab",
+          "$5,390",
+          "$5,770",
+          "$6,720",
+          "$3,079"
+        ],
+        [
+          "6ft White Vinyl Privacy (PVC)",
+          "$23.00 mat + $17.50 lab",
+          "$5,670",
+          "$6,120",
+          "$7,270",
+          "$3,468"
+        ],
+        [
+          "6ft Board-on-Board Cedar",
+          "$25.00 mat + $21.00 lab",
+          "$6,440",
+          "$6,860",
+          "$7,910",
+          "$3,731"
+        ],
+        [
+          "6ft Composite Privacy (Trex Style)",
+          "$38.00 mat + $21.00 lab",
+          "$8,260",
+          "$8,820",
+          "$10,270",
+          "$5,628"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Post Spacing, Cut-Bay Planning & Concrete Bags for 140 LF"
+    },
+    {
+      "type": "p",
+      "text": "Unlike 120 or 160 feet, 140 linear feet does not divide evenly into 8-foot bays (`140 ÷ 8 = 17.5` bays). With a standard **4-foot walk gate** placed on one side wing, however, the remaining `136 LF` of solid fence equals **exactly seventeen 8-foot bays** (`136 ÷ 8 = 17.0`)—one of the cleanest tricks in residential estimating! Without a gate, you will frame **18 bays** (`17` full + one `4-foot` closure bay, or two `6-foot` end panels)."
+    },
+    {
+      "type": "table",
+      "caption": "140 LF Material Takeoff & Soil/Slope Adjustments (6ft Fence, 1 Walk Gate)",
+      "headers": [
+        "Takeoff / Site Factor",
+        "Mild Frost (30 in Hole)",
+        "Northern Frost (42 in Hole)",
+        "Quantity & Unit Pricing"
+      ],
+      "rows": [
+        [
+          "Wood / Vinyl Posts (8 ft bays)",
+          "19–21 posts",
+          "19–21 posts",
+          "$17.50 per 4x4 PT post ($333–$368)"
+        ],
+        [
+          "Aluminum (6 ft bays) / Chain-Link (10 ft)",
+          "26 alum / 16 CL",
+          "26 alum / 16 CL",
+          "52–71 bags (Alum) or 24–33 bags (CL)"
+        ],
+        [
+          "80-lb Concrete Bags (Pine / Cedar / Vinyl)",
+          "40–42 bags",
+          "54–57 bags",
+          "$290–$413 at $7.25/bag (1.6–2.3 tons)"
+        ],
+        [
+          "Wood Rails (2x4x8) & Cedar Pickets",
+          "56 rails / 309 pickets",
+          "56 rails / 309 pickets",
+          "430 BoB pickets; 12 gal stain both sides"
+        ],
+        [
+          "Moderate / Steep Slope (+14% / +28%)",
+          "1.14x / 1.28x labor",
+          "1.14x / 1.28x labor",
+          "+$333–$823 labor (+6% mat on steep)"
+        ],
+        [
+          "Clay Roots (+12%) / Rocky Soil (+25%)",
+          "1.12x / 1.25x labor",
+          "1.12x / 1.25x labor",
+          "+$286–$735 pro digging surcharge"
+        ],
+        [
+          "Old Fence Tear-Out + Survey + Permit",
+          "$4.50/LF + $775",
+          "$4.50/LF + $775",
+          "$630 tear-out + $650 survey + $125 permit"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Handling Custom Cut Vinyl Panels, Plumb Posts & Dog Gaps"
+    },
+    {
+      "type": "p",
+      "text": "When two 40-foot side returns intersect a 60-foot rear boundary (`40 + 60 + 40 LF`), your 60-foot leg equals seven full 8-foot bays plus one cut **4-foot bay**, and small layout shifts around house corners almost always require custom-trimmed rails. Three practical tools keep a 140-foot DIY build looking contractor-grade:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Locking Cut Vinyl Rails Cleanly**: Standard routed vinyl rails rely on factory-punched tabs to stay locked inside post pockets during high winds. A **Vinyl Fence Rail Notcher & Slotted Crimper Plier Tool** (hardened forged steel, compound leverage, `9/16\"` rail locking tab) punches clean factory-style tabs in one squeeze after you cut a PVC rail to fit a 4-foot or 6-foot closure bay.",
+        "**Hands-Free 2-Axis Plumb Checking**: Across 20 to 26 posts, holding a torpedo level while bracing concrete eats extra hands. A **Hands-Free Wrap-Around Magnetic Fence Post & Pipe Level** (`270°` hinge with rubber strap, fitting `4x4`, `6x6`, and `2-3/8\"` round pipe) straps right onto wood, vinyl, or steel posts to read X and Y plumb simultaneously.",
+        "**Closing Dig-Prone Gaps Under Gates & Borders**: On sloped or rocky 140-foot yards where bottom rail gaps invite pets to tunnel out, hammering a **No-Dig Rustproof Steel Garden & Dog Fence Panel Kit** (`32\"–48\"` tall across `20–50 ft`, powder-coated wrought metal, rubber mallet install) along vulnerable rear bays stops digging without tearing up fence rails."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Builder Strategy: Put Your 4-Foot Walk Gate on the Odd Bay",
+      "text": "Before digging a single hole on a 140-foot perimeter, place your 4-foot walk gate right beside the house wall on one of the side returns. Subtracting that 4-foot gate opening leaves 136 feet of fencing—which builds out to seventeen clean 8-foot bays with zero awkward narrow cut sections on vinyl or ornamental aluminum."
+    },
+    {
+      "type": "h2",
+      "text": "Double Gates, Coastal Hardware & Maintenance Costs"
+    },
+    {
+      "type": "p",
+      "text": "Adding a 10- or 12-foot double-drive gate for riding mower or boat access raises a 140-foot quote by **$620 to $1,450** over single-walk-gate pricing (**$5,480** for pine, **$6,720** for cedar, **$7,270** for white vinyl). Within 5 miles of saltwater coasts, specify **316 marine-grade stainless hinges and latches** instead of standard zinc-plated steel so salt spray does not seize gate hardware inside three seasons. For wood runs, budget **12 gallons of exterior stain** (`150 sq ft/gal`) every 3 years to coat both sides of a 140-foot, 6-foot fence."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 140-Foot Layout & Installation Workflow"
+    },
+    {
+      "steps": [
+        {
+          "name": "Map the Three Legs & Subtract Gate Width",
+          "text": "Measure each leg (e.g., 40 + 60 + 40 LF), place your 4-foot walk gate next to the house wall to absorb the half-bay remainder, and call 811."
+        },
+        {
+          "name": "Set Corner & Gate Posts With 2-Axis Levels",
+          "text": "Pour concrete around corner and gate posts first, strapping hands-free 2-axis post levels onto each post to verify plumb while bracing."
+        },
+        {
+          "name": "Notch Cut Vinyl Rails Before Snapping Panels",
+          "text": "For any trimmed vinyl end section, punch fresh 9/16-inch locking tabs with a rail notcher crimper so rails cannot slide out in wind gusts."
+        },
+        {
+          "name": "Seal Bottom Gaps & Stain Fresh Wood",
+          "text": "Install dig-barrier steel stakes under sloped bays if you have dogs, and allow pressure-treated pine 4 to 8 weeks to dry before staining."
+        }
+      ],
+      "type": "steps"
+    },
+    {
+      "type": "cta",
+      "text": "Run your 140-foot leg dimensions, soil type, and gate count through our Fence Cost Calculator or verify exact post and concrete counts in the Material Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many 8-foot fence panels do I need for 140 linear feet?",
+      "a": "Without a gate, 140 LF requires 18 panels (seventeen full 8-foot sections plus one cut 4-foot panel). If you include one 4-foot walk gate, the remaining 136 LF equals exactly seventeen uncut 8-foot panels—saving waste and custom rail notching."
+    },
+    {
+      "q": "How much does a 140-foot vinyl fence cost vs. cedar?",
+      "a": "Installed with one walk gate, 140 LF of 6-foot white PVC vinyl averages $6,120 ($3,468 DIY) compared to $5,770 installed ($3,079 DIY) for Western Red Cedar. Although vinyl costs $350 more upfront, cedar requires roughly 12 gallons of stain every 3 years, so vinyl typically breaks even around year 7 to 9."
+    },
+    {
+      "q": "How many bags of concrete for 140 feet of fence?",
+      "a": "Expect 40 to 42 bags of 80-lb concrete for 8-foot-spaced wood or vinyl in mild 30-inch frost zones ($290–$305), or 54 to 57 bags in 42-inch northern frost zones ($392–$413). Ornamental aluminum on 6-foot centers needs 52 to 71 bags across 26 posts."
+    },
+    {
+      "q": "What happens if I cut a vinyl fence rail without a rail notcher?",
+      "a": "Uncrimped cut vinyl rails lack the raised locking tabs that snap inside routed post pockets, allowing panels to rattle or pull free during 60+ mph wind gusts. A hand rail notcher punches factory-grade locking tabs in one squeeze."
+    }
+  ],
+  "amazonProductIds": [
+    "magnetic-fence-post-level-hands-free-4pk",
+    "vinyl-fence-panel-hole-saw-notcher-tool",
+    "no-dig-decorative-metal-dog-fence-panels"
+  ],
+  "related": [
+    "/fence-cost-by-yard-and-lot-size/",
+    "/fence-cost-calculator/",
+    "/fence-cost-by-yard-and-lot-size/200-foot-vinyl-privacy-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/300-foot-vinyl-privacy-fence-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-stainless-316-coastal-gate-hardware/"
+  ]
+}

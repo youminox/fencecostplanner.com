@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+scripts/.cache/
+scripts/.batches/
+*.tsbuildinfo
+.DS_Store

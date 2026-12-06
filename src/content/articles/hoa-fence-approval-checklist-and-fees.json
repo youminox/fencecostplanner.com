@@ -1,0 +1,180 @@
+{
+  "slug": "hoa-fence-approval-checklist-and-fees",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/hoa-fence-approval-checklist-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hoa fence approval guidelines",
+  "title": "HOA Fence Approval Checklist: Survey Plat, Color Swatches & Material Rules",
+  "seoTitle": "HOA Fence Approval Checklist: Plat, Swatches, Fees & Timeline",
+  "metaDescription": "Avoid HOA fence fines with a complete ARC packet: $650 survey plat, stain swatches, 15–30 day review & $125 permit checks. Run our Cost Calculator.",
+  "excerpt": "Building a fence before your Homeowners Association Architectural Review Committee (ARC) signs off can trigger daily fines and forced tear-downs. Follow this step-by-step approval checklist covering survey plats, stain swatches, review fees, and neighbor sign-offs.",
+  "quickAnswer": "Most US Homeowners Associations require written Architectural Review Committee (ARC) approval before digging a single post hole, with typical review windows of 15 to 30 days and application fees ranging from $0 to $150. A complete ARC packet includes a marked property survey plat ($650 allowance if missing), elevation drawings, exact stain or vinyl color swatches, and municipal permit proof ($125 allowance)—preventing costly $4.50/LF tear-out penalties.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic overhead flat-lay on a wooden workbench showing a residential property survey plat map, cedar wood stain sample blocks, aluminum fence finish swatches, and a magnetic post level in natural daylight, zero readable text or logos.",
+    "alt": "Property survey plat, wood stain samples, and layout tools for HOA fence approval"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why HOA Approval Is Separate From Your City Fence Permit"
+    },
+    {
+      "type": "p",
+      "text": "A common mistake among homeowners is assuming that a municipal building permit overrides HOA covenants—or that HOA approval replaces a city permit. In reality, you must satisfy both independently. A city permit checks zoning setbacks, sight triangles, and pool safety codes, while your HOA's Architectural Review Committee (ARC) enforces private CC&Rs (Covenants, Conditions, and Restrictions) governing aesthetics, materials, stain colors, and good-neighbor orientation."
+    },
+    {
+      "type": "p",
+      "text": "Because CC&Rs are binding deed restrictions, an HOA can legally reject a 6-foot pressure-treated pine fence even if your city issues a permit for it. Always secure ARC approval first, or submit both applications in parallel so you don't pay a $125 city permit fee for a style your HOA rejects."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Assume 'Deemed Approved' Without Checking Your CC&Rs",
+      "text": "Some HOA bylaws state that an ARC application is automatically approved after 30 days of silence, while others treat silence as a denial. Always get a dated, written approval letter or email before ordering materials or calling 811."
+    },
+    {
+      "type": "h2",
+      "text": "Complete HOA ARC Fence Application Checklist & Fee Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Incomplete packets are the number-one reason HOA fence approvals drag out for 6 to 8 weeks. Submitting every required document in a single PDF speeds up review and shows the committee your build meets neighborhood standards."
+    },
+    {
+      "type": "table",
+      "caption": "Standard HOA ARC Submission Packet & Cost Allowances",
+      "headers": [
+        "Submission Item",
+        "What the ARC Looks For",
+        "Typical Fee / Allowance",
+        "Common Rejection Trigger"
+      ],
+      "rows": [
+        [
+          "ARC Application Form",
+          "Signed owner info, contractor license, start/end dates",
+          "$0 to $150 review fee",
+          "Missing contractor insurance or dates"
+        ],
+        [
+          "Marked Property Survey Plat",
+          "Exact fence line drawn relative to easements & setbacks",
+          "$650 if new survey needed",
+          "Hand-sketched yard instead of scaled plat"
+        ],
+        [
+          "Material & Style Spec Sheet",
+          "Board-on-board cedar, white vinyl, or black aluminum specs",
+          "Included in contractor quote",
+          "Chain link or unapproved dog-ear pine"
+        ],
+        [
+          "Stain / Color Swatch",
+          "Manufacturer name + exact color code (e.g., semi-transparent cedar)",
+          "$10–$25 sample quart",
+          "Unstained lumber or bright non-neutral colors"
+        ],
+        [
+          "Neighbor Notification Sign-Off",
+          "Adjacent owners' signatures (required in ~40% of HOAs)",
+          "$0",
+          "Tying into neighbor's fence without consent"
+        ],
+        [
+          "Municipal Permit / 811 Ticket",
+          "City zoning clearance & utility locate confirmation",
+          "$125 permit allowance",
+          "Digging inside utility/drainage easements"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Common HOA Fence Rules That Catch Homeowners Off Guard"
+    },
+    {
+      "type": "p",
+      "text": "Even when you submit a clean survey plat, specific architectural rules inside your CC&Rs dictate how the fence must be built and oriented on your lot."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Finished-side-out mandate: Nearly all HOAs require horizontal 2x4 rails and 4x4 posts to face inward toward your yard, with smooth pickets facing the street and neighbors.",
+        "Drainage swale clearance: Many subdivisions require a 2-inch to 4-inch gap beneath panels across side-yard drainage swales so stormwater flows unimpeded.",
+        "Return setback from front wall: HOAs often require side-yard fences to tie back to the house at least 5 to 10 feet behind the front facade—never flush with the front corners.",
+        "Pre-approved stain palette: Expect to stain cedar within 30 to 90 days of installation using an approved semi-transparent tone (budget 1 gallon per 150 sq ft of fence face)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Timeline From ARC Submission to Post Digging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull Your Closing Survey & CC&Rs",
+          "text": "Check your home closing packet for the original boundary plat; if missing, budget $650 for a surveyor to mark pins and drainage easements."
+        },
+        {
+          "name": "Submit ARC Packet 30 Days Early",
+          "text": "Upload the marked plat, material specs, and stain swatch at least 30 days before your planned install date."
+        },
+        {
+          "name": "Call 811 & Prep Layout Tools",
+          "text": "Once written ARC approval and your $125 city permit arrive, call 811 and stage a hands-free magnetic 2-axis post level so every 4x4 wood or 5x5 vinyl post sets dead plumb."
+        },
+        {
+          "name": "Schedule Final ARC Compliance Walk",
+          "text": "Some HOAs inspect post-install height and stain color within 30 days; snap photos of finished-side-out alignment and swale gaps for your records."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DIY Tools That Keep Your Build Within Strict HOA Tolerances"
+    },
+    {
+      "type": "p",
+      "text": "HOAs frequently inspect plumb alignment and clean rail joints along visible street-facing returns. Using a hands-free wrap-around magnetic 2-axis post level lets one person plumb 4x4 wood, 5x5 vinyl, or 2-3/8\" steel posts in both X and Y axes before pouring concrete. If your HOA specifies white or tan vinyl privacy fencing, a compound-leverage vinyl rail notcher punches clean 9/16\" locking tabs on cut end-rails so panels lock tightly into corner posts without rattle."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to build your HOA budget with exact post counts, stain gallons, and permit allowances? Run your yard numbers in our Fence Cost Calculator or Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an HOA charge a refundable construction deposit for a fence?",
+      "a": "Yes. While many HOAs charge $0 to $150 for ARC review, master-planned communities sometimes collect a $250 to $500 refundable compliance deposit to cover potential curb, sidewalk, or irrigation damage during installation."
+    },
+    {
+      "q": "What if my HOA requires a specific fence builder or vinyl brand?",
+      "a": "HOAs can mandate an exact fence profile, height, and color code (for example, 6-foot tan vinyl or board-on-board cedar with a cap-and-trim top), though you can usually hire any licensed contractor or DIY if the final product matches the spec."
+    },
+    {
+      "q": "Can I use no-dig metal garden panels inside my yard without HOA approval?",
+      "a": "Temporary 32-inch to 48-inch no-dig steel pet panels tucked behind shrubs or inside an existing fence often bypass full ARC review, but any perimeter boundary fence or visible front-yard barrier typically requires approval."
+    },
+    {
+      "q": "How much stain do I need if my HOA mandates staining within 60 days?",
+      "a": "Plan on 150 square feet of coverage per gallon per coat. A 160-LF, 6-foot fence has 960 sq ft per side (1,920 sq ft both sides), requiring roughly 13 gallons for one coat on both faces."
+    }
+  ],
+  "amazonProductIds": [
+    "magnetic-fence-post-level-hands-free-4pk",
+    "vinyl-fence-panel-hole-saw-notcher-tool",
+    "no-dig-decorative-metal-dog-fence-panels"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/pool-fence-alarm-vs-perimeter-barrier-rules/",
+    "/fence-permits-property-lines-and-hoa-rules/privacy-fence-wind-engineering-permit-drawings/",
+    "/gate-hardware-latches-hinges-and-openers/best-hinges-for-6ft-cedar-privacy-gates/"
+  ]
+}

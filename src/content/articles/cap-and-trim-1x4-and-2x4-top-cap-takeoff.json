@@ -1,0 +1,176 @@
+{
+  "slug": "cap-and-trim-1x4-and-2x4-top-cap-takeoff",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/cap-and-trim-1x4-and-2x4-top-cap-takeoff/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence cap rail and trim board takeoff",
+  "title": "Cap-and-Trim Lumber Takeoff: 2x4 Top Caps & 1x4 Fascia Strips Per Bay",
+  "seoTitle": "Cap-and-Trim Fence Takeoff: 2x4 Top Caps & 1x4 Fascia",
+  "metaDescription": "Fence cap rail and trim board takeoff: exact 2x4 or 2x6 top cap counts, 1x4 fascia strips per 8-ft bay, mitering over 4x4 posts, and $/LF cost math.",
+  "excerpt": "Learn how to calculate 2x4 or 2x6 top cap lumber, 1x4 fascia trim strips, and stainless fasteners for a crisp architectural cap-and-trim privacy fence. Includes a 160-LF yard takeoff and post-anchoring tips.",
+  "quickAnswer": "A cap-and-trim upgrade on a standard 8-ft bay privacy fence adds one 8-ft 2x4 (or 2x6) top cap ($6.80–$11.50 per bay) and one 8-ft 1x4 fascia trim board ($4.50–$6.50 per bay), or two 1x4s if you trim both sides. Across 160 LF (20 bays), expect $240 to $410 in extra cedar or treated trim lumber ($1.50 to $2.55 per LF) plus 16d finish or 2-1/2\" trim screws.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up architectural detail of a 6-foot Western Red Cedar cap-and-trim privacy fence in a US backyard, showing a flat 2x6 cedar top cap rail overhanging a horizontal 1x4 fascia trim board and vertical cedar pickets, mitered joint centered over a 4x4 post, warm late afternoon sun, no text, no logos.",
+    "alt": "Cedar cap-and-trim privacy fence showing 2x6 top cap and 1x4 fascia strip over pickets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2x4 vs. 2x6 Top Cap Width: Why Nominal Dimensions Matter"
+    },
+    {
+      "type": "p",
+      "text": "A clean fence cap rail and trim board takeoff depends on actual—not nominal—lumber thickness. On a standard good-neighbor or dog-ear conversion fence, you have a 3.5-inch wide 4x4 post, a 1.5-inch thick 2x4 rail (if face-mounted), a 5/8-inch thick cedar picket, and a 3/4-inch thick 1x4 fascia strip. Add those layers together: if your pickets and 1x4 fascia sit flush on the front face of a 4x4 post, the assembly from the back of the post to the front of the fascia measures 3.5\" + 0.625\" + 0.75\" = 4.875 inches."
+    },
+    {
+      "type": "p",
+      "text": "Because a nominal 2x4 is only 3.5 inches wide, a 2x4 top cap only covers the top edge cleanly if your rails and pickets are recessed between the 4x4 posts—leaving the 4x4 face flush with the pickets. If your 2x4 rails are face-nailed onto the 4x4 posts (adding 1.5\" + 0.625\" + 0.75\" = 6.375\" total thickness), even a 5.5-inch wide 2x6 top cap will sit slightly shy unless you set the rails between posts with brackets."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Estimator Rule: Use 2x6 Cap Over 4x4 Posts + Pickets",
+      "text": "When rails are recessed between 4x4 posts, total wall thickness (post + picket + 1x4 trim) is 4.875 inches. A 5.5-inch wide 2x6 top cap gives a crisp 5/16-inch drip overhang on both sides, shedding rain away from the picket end-grain."
+    },
+    {
+      "type": "h2",
+      "text": "160-LF Cap-and-Trim Takeoff: Single-Sided vs. Double-Sided"
+    },
+    {
+      "type": "p",
+      "text": "Below is the complete lumber and fastener takeoff for adding cap-and-trim to a 160-LF fence (20 bays at 8 ft on center, 21 posts at $17.50 each, $7.25 per 80-lb concrete bag, $6.80 per 2x4x8 rail, $3.45 per 5.5-inch picket, and $38.00 per box of exterior screws). Note that single-sided trim puts a 1x4 fascia on the yard side only, while double-sided (good-neighbor) trim finishes both sides."
+    },
+    {
+      "type": "table",
+      "caption": "160-LF Cap-and-Trim Add-On Takeoff (20 Bays @ 8 ft OC)",
+      "headers": [
+        "Trim Component",
+        "Single-Sided (2x4 Cap)",
+        "Double-Sided (2x6 Cap)",
+        "Estimator Notes"
+      ],
+      "rows": [
+        [
+          "Top Cap Rails (8 ft)",
+          "20 pcs 2x4x8 ($136.00)",
+          "20 pcs 2x6x8 (~$220–$260)",
+          "Recess rails between posts for 2x4 cap"
+        ],
+        [
+          "1x4x8 Fascia Trim Boards",
+          "20 boards (~$100–$130)",
+          "40 boards (~$200–$260)",
+          "1 per bay (single) or 2 per bay (both)"
+        ],
+        [
+          "1x2 Under-Cap Cleat (Optional)",
+          "20 strips (~$50)",
+          "20 strips (~$50)",
+          "Supports cap overhang if needed"
+        ],
+        [
+          "Trim Fasteners (Stainless/Coated)",
+          "1 box 2-1/2\" + 1-5/8\" ($38)",
+          "1.5 boxes (~$57)",
+          "Use 304 stainless to avoid cedar bleed"
+        ],
+        [
+          "Total Cap & Trim Adder",
+          "$274–$354 ($1.71–$2.21/LF)",
+          "$477–$627 ($2.98–$3.92/LF)",
+          "Plus ~10% waste for mitered corners"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Staggering Joints & Mitering Over 4x4 Posts"
+    },
+    {
+      "type": "p",
+      "text": "Never butt two 2x4 or 2x6 top cap boards in mid-air between posts—sun and moisture will cup the unsupported seam within one summer. Always land every top cap butt joint or 45-degree scarf joint dead center on top of a 4x4 post. Even better, stagger your 1x4 fascia seams by 4 feet (starting the first bay with a 4-ft 1x4 cut from an 8-ft board) so the fascia seam doesn't stack directly under the top cap seam."
+    },
+    {
+      "type": "p",
+      "text": "For 90-degree yard corners, miter the 2x4 or 2x6 top cap at 45 degrees over the corner post, pre-drill both sides to prevent splitting, and seal the exposed end-grain with clear penetrating oil or end-cut preservative before driving two 3-inch exterior screws."
+    },
+    {
+      "type": "h2",
+      "text": "Post Alignment & Retrofitting Existing Fences"
+    },
+    {
+      "type": "p",
+      "text": "A cap-and-trim rail acts like a straightedge across your entire yard: if one 4x4 post leans 1 inch out of plumb or sits 1/2 inch low, the top cap will highlight it immediately. Before trimming an existing fence, inspect every 4x4 post base. If a post is leaning due to ground-line rot inside an otherwise solid concrete footing, drive a Heavy-Gauge Steel 4x4 Fence Post Repair Anchor Stake (2-Pack / 4-Pack) alongside the rotted stub into the concrete. Where your fence terminates onto a concrete patio slab, bolt the end post down using a Heavy-Duty Black Powder-Coated 4x4 Post Base Flange for Concrete Patios—or, for light 4-ft decorative picket runs in firm turf, drive a Heavy-Duty 30-Inch Steel 4x4 Ground Spike Post Anchor (No-Concrete)."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Cap-and-Trim Installation"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Snap a Level Chalk Line & Trim Post Tops",
+          "text": "Cut all 4x4 posts and picket tops to a dead-even string line (usually 70.5 inches above grade so the 1.5-inch top cap brings finished height to exactly 72 inches)."
+        },
+        {
+          "name": "Install the 1x4 Fascia Strips",
+          "text": "Clamp the 1x4 fascia flush with the top edge of the pickets and screw through the 1x4 into the top 2x4 rail every 16 inches using 1-5/8\" stainless trim screws."
+        },
+        {
+          "name": "Cut Scarf or Butt Joints Over Post Centers",
+          "text": "Cut 2x4 or 2x6 top caps so every seam lands on the center 1.75 inches of a 4x4 post, sealing every cut end with exterior wood preservative."
+        },
+        {
+          "name": "Fasten Top Cap with Twin 3-Inch Screws",
+          "text": "Drive two 3-inch coated deck screws into each 4x4 post top and one 2-1/2\" screw every 24 inches down into the top 2x4 rail (avoiding driving screws into the thin 5/8\" picket tops)."
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "HOA height check: Adding a 1.5-inch thick top cap on top of 72-inch pickets pushes total height to 73.5 inches; trim 1.5 inches off picket tops if your HOA enforces a strict 6-ft ceiling.",
+        "Sloped yards: On racked fences (+14% moderate slope factor), miter top cap joints at half the slope angle (e.g., 4 degrees on an 8% grade) so the cap stays continuous; on steep stepped fences (+28% factor), cap each 8-ft bay individually."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Pricing a cedar cap-and-trim upgrade? Plug your yard footage into our Fence Cost Calculator or Material & Post Takeoff Calculator to compare standard dog-ear vs. cap-and-trim lumber totals."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use 2x4 or 2x6 lumber for a fence top cap?",
+      "a": "Use a 2x4 if your rails are recessed between 4x4 posts and you only trim one side (4.125\" total thickness). Use a 2x6 (5.5\" actual width) if you trim both sides or face-mount rails onto posts, giving a clean drip overhang."
+    },
+    {
+      "q": "How do I keep a 2x6 fence top cap from warping in the sun?",
+      "a": "Select kiln-dried Western Red Cedar or #1 grade lumber, seal all four sides (especially cut ends) with penetrating oil stain before installation, and fasten the cap every 24 inches into the top rail—never just at the 8-ft posts."
+    },
+    {
+      "q": "Can I put a cap-and-trim rail on a sloped fence?",
+      "a": "Yes. On smooth slopes up to about 10% grade, you can rack the pickets and run a continuous mitered top cap. On steeper slopes, step each 8-ft bay and cap each level section separately."
+    },
+    {
+      "q": "What screws prevent black streaks on cedar 1x4 fascia trim?",
+      "a": "Use 304 or 316 stainless steel trim screws. Standard zinc-plated or cheap ceramic-coated screws react with natural cedar tannins when wet, leaving permanent black teardrop stains down the 1x4 fascia."
+    }
+  ],
+  "amazonProductIds": [
+    "simpson-ez-mender-post-repair-plate",
+    "black-powder-coated-4x4-concrete-post-base",
+    "no-dig-4x4-ground-spike-post-anchors"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/concrete-volume-formula-for-round-post-holes/",
+    "/fence-post-concrete-and-takeoff-math/how-many-gallons-of-stain-for-wood-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-wireless-intercom-call-boxes-for-gates/"
+  ]
+}

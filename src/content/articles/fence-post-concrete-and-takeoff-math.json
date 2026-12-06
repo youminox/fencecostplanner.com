@@ -1,0 +1,298 @@
+{
+  "slug": "fence-post-concrete-and-takeoff-math",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "post depth, concrete & takeoff math guide",
+  "title": "Fence Post Depth, Concrete Bags & Material Takeoff Math: Complete US Engineering Guide",
+  "seoTitle": "Post Depth, Concrete & Takeoff Math: Exact US Bag & Lumber Formulas",
+  "metaDescription": "Master 1/3 post burial depth, 3x hole diameter, 50-lb vs. 80-lb concrete vs. foam, 6-ft vs. 8-ft bays, and stain coverage. Run our Takeoff Calculator.",
+  "excerpt": "Every structural formula behind a rock-solid US residential fence, from 1/3 post burial depth and frost-line footings to cylinder concrete yields, picket overlap math, and two-side stain coverage.",
+  "quickAnswer": "Set every wood or metal fence post to at least 1/3 of its total length—or 6 inches below your local frost line, whichever is deeper—inside a hole 3 times the post width (10–12 inches for a 4x4; 14–16 inches for a 6x6 gate post). Expect 2 to 3.5 eighty-pound bags of concrete ($7.25/bag) per standard 4x4 post, and 439 to 658 pickets plus 16 to 20 gallons of stain for a 200-LF, 6-foot cedar build.",
+  "readingMinutes": 10,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up construction view of a freshly augered 12-inch circular fence post hole in brown clay soil with a plumb 4x4 pressure-treated wood post, 6-inch crushed gravel drainage base visible beside it, yellow tape measure showing 36-inch depth, and stacked 80-lb concrete bags in soft morning daylight, zero text or watermarks.",
+    "alt": "12-inch augered fence post hole with 4x4 treated wood post, crushed gravel base, tape measure, and stacked 80-lb concrete bags"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 1/3 Post Burial Formula and Regional US Frost-Line Depths"
+    },
+    {
+      "type": "p",
+      "text": "A 6-foot solid privacy fence acts like a 1,200-square-foot sail in a thunderstorm. Preventing leaning posts starts with the **1/3 burial rule**: at least one-third of the total post length must sit below grade (so an 8-foot post needs **32 inches** in the ground, or **24 to 30 inches** minimum in calm southern soil with a 4- to 6-inch crushed gravel drainage bed at the bottom)."
+    },
+    {
+      "type": "p",
+      "text": "Where winter ground freezes, local building code overrides the 1/3 rule. Footings must extend **below the regional frost line** so expanding ice lenses do not jack concrete collars upward (frost heave). In Texas, Florida, and Arizona where frost lines sit at **6 to 12 inches**, 28- to 30-inch holes using 8-foot posts suffice. In Ohio or Colorado (**36-inch frost line**), required post holes drop to **40 inches**, calling for 9- or 10-foot posts. Across upstate New York, Michigan, and Minnesota (**42- to 48-inch frost lines**), inspectors routinely require **44- to 52-inch holes** and 10-foot posts."
+    },
+    {
+      "type": "h2",
+      "text": "Hole Diameter Math: 50-lb vs. 80-lb Concrete Bags vs. Expanding Post Foam"
+    },
+    {
+      "type": "p",
+      "text": "A properly sized footing hole equals **3 times the actual width of the post**. A nominal 4x4 wood post measures **3.5 inches square**, placing the ideal hole diameter at **10.5 to 12 inches**. A nominal 6x6 gate or corner post measures **5.5 inches square**, requiring a **14- to 16-inch hole** to resist heavy latch torque and racking loads."
+    },
+    {
+      "type": "p",
+      "text": "To calculate exact concrete volume, compute cylinder volume in cubic feet minus post displacement: **V = (pi x r^2 x depth / 1,728) - (post_width^2 x depth / 1,728)**. Because one **80-lb concrete bag** yields **0.60 cubic feet** and one **50-lb bag** yields **0.375 cubic feet**, dividing net hole volume by yield prevents mid-pour hardware store runs. Note that expanding polyurethane post foam pouches (**$19.50/pouch**) replace roughly two 80-lb bags (**$14.50** at $7.25/bag) in weight-saving convenience for standard 30-inch holes, though deep 36- to 48-inch frost holes require 1.5 to 2 pouches per post."
+    },
+    {
+      "type": "table",
+      "caption": "Exact Cylinder Concrete Volume & Bag Yield per Fence Post Hole (0.60 ft3 per 80-lb Bag | 0.375 ft3 per 50-lb Bag)",
+      "headers": [
+        "Hole Width x Depth",
+        "Post Size (Actual)",
+        "Gross Hole Vol.",
+        "Post Displacement",
+        "Net Concrete Vol.",
+        "80-lb Bags Needed",
+        "50-lb Bags Needed"
+      ],
+      "rows": [
+        [
+          "10 in x 30 in",
+          "4x4 (3.5 in)",
+          "1.36 cu ft",
+          "0.21 cu ft",
+          "1.15 cu ft",
+          "1.92 bags (buy 2)",
+          "3.07 bags (buy 3–4)"
+        ],
+        [
+          "12 in x 30 in",
+          "4x4 (3.5 in)",
+          "1.96 cu ft",
+          "0.21 cu ft",
+          "1.75 cu ft",
+          "2.92 bags (buy 3)",
+          "4.67 bags (buy 5)"
+        ],
+        [
+          "12 in x 36 in",
+          "4x4 (3.5 in)",
+          "2.36 cu ft",
+          "0.26 cu ft",
+          "2.10 cu ft",
+          "3.50 bags (buy 3.5–4)",
+          "5.60 bags (buy 6)"
+        ],
+        [
+          "12 in x 42 in",
+          "4x4 (3.5 in)",
+          "2.75 cu ft",
+          "0.30 cu ft",
+          "2.45 cu ft",
+          "4.09 bags (buy 4+)",
+          "6.54 bags (buy 7)"
+        ],
+        [
+          "14 in x 36 in",
+          "6x6 (5.5 in)",
+          "3.21 cu ft",
+          "0.63 cu ft",
+          "2.58 cu ft",
+          "4.29 bags (buy 4.5)",
+          "6.87 bags (buy 7)"
+        ],
+        [
+          "14 in x 42 in",
+          "6x6 (5.5 in)",
+          "3.74 cu ft",
+          "0.74 cu ft",
+          "3.01 cu ft",
+          "5.01 bags (buy 5)",
+          "8.02 bags (buy 8)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip Dry-Pouring on Gate Posts & Crown Every Collar",
+      "text": "Dry-pouring concrete powder into dry clay leaves pockets of unhydrated dust that crumble under gate weight. Always wet-mix corner and gate footings, and trowel a sloped concrete collar 1 to 2 inches above grade—as detailed in our [sloped concrete collar guide](/fence-post-concrete-and-takeoff-math/sloped-concrete-collar-crown-above-grade/)—so rainwater drains away from the wood fiber."
+    },
+    {
+      "type": "h2",
+      "text": "6-ft vs. 8-ft Post Spacing and Picket Overlap Takeoff Formulas"
+    },
+    {
+      "type": "p",
+      "text": "Standard US wood and vinyl fences run on **8-foot centers** (`bays = ceil(LF / 8)`). In hurricane-prone coastal zones, wind corridors, or heavy horizontal cedar slat builds, shortening spans to **6-foot centers** cuts rail sag and wind load per post by 25%, though it raises post count and concrete volume by roughly **32% to 35%**. Always add **2 extra posts per double driveway gate** and **1 to 2 extra terminal/king posts per walk gate**—see our [how many bags per post](/fence-post-concrete-and-takeoff-math/how-many-bags-of-concrete-per-fence-post/) and [6x6 gate post concrete](/fence-post-concrete-and-takeoff-math/concrete-bags-for-6x6-gate-and-corner-posts/) deep dives for isolated gate framing math."
+    },
+    {
+      "type": "p",
+      "text": "For pickets, standard dog-ear 1x6 boards measure **5.5 inches wide** (5.55 inches installed with minimal kerf): `pickets = ceil((LF x 12) / 5.55) + 6 waste`. Switching to **board-on-board** with a **1.5-inch overlap** reduces net face coverage to **4.0 inches per board**, jumping a 200-LF order from **439 pickets to 610 pickets** (+39%). Alternating **shadowbox** layouts require roughly **658 pickets** (`ceil((LF x 12 / 4.25) x 1.15) + 8`)."
+    },
+    {
+      "type": "table",
+      "caption": "200-LF, 6-Ft Cedar Privacy Bill of Materials Comparison (1 Walk Gate, Baseline Unit Costs)",
+      "headers": [
+        "Build Configuration",
+        "Bays / Total Posts",
+        "2x4 Rails",
+        "5.5\" Pickets (w/ Waste)",
+        "80-lb Concrete ($7.25 ea)",
+        "Foam Alt. ($19.50 ea)",
+        "Stain (Both Sides)",
+        "Est. Material Total"
+      ],
+      "rows": [
+        [
+          "8-ft Bays, Standard Edge-to-Edge (30\" Hole)",
+          "25 bays / 28 posts",
+          "77 rails",
+          "439 pickets",
+          "56 bags ($406.00)",
+          "28 pouches ($546.00)",
+          "16 gal",
+          "$3,123"
+        ],
+        [
+          "8-ft Bays, Board-on-Board 1.5\" Overlap (30\" Hole)",
+          "25 bays / 28 posts",
+          "77 rails",
+          "610 pickets",
+          "56 bags ($406.00)",
+          "28 pouches ($546.00)",
+          "20 gal",
+          "$3,751"
+        ],
+        [
+          "8-ft Bays, Shadowbox Alternating (30\" Hole)",
+          "25 bays / 28 posts",
+          "77 rails",
+          "658 pickets",
+          "56 bags ($406.00)",
+          "28 pouches ($546.00)",
+          "16 gal",
+          "$3,917"
+        ],
+        [
+          "6-ft High-Wind Bays, Standard Pickets (30\" Hole)",
+          "34 bays / 37 posts",
+          "104 rails",
+          "439 pickets",
+          "74 bags ($536.50)",
+          "37 pouches ($721.50)",
+          "16 gal",
+          "$3,595"
+        ],
+        [
+          "8-ft Bays, Standard, 36\" Midwest Frost Hole",
+          "25 bays / 28 posts",
+          "77 rails",
+          "439 pickets",
+          "70 bags ($507.50)",
+          "42 pouches ($819.00)",
+          "16 gal",
+          "$3,225"
+        ],
+        [
+          "8-ft Bays, Standard, 42\" Northern Frost Hole",
+          "25 bays / 28 posts",
+          "77 rails",
+          "439 pickets",
+          "82 bags ($594.50)",
+          "42 pouches ($819.00)",
+          "16 gal",
+          "$3,312"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Auger Powerheads and Bits for Loam, Dense Clay, and Frost Footings"
+    },
+    {
+      "type": "p",
+      "text": "Matching your digging gear to soil density and bit diameter saves hours of sheared pins and bruised wrists. For 30 to 60 standard holes in compacted clay or farm loam, a **52cc–63cc 2-Stroke Gas Earth Auger Post Hole Digger** equipped with a centrifugal clutch and dual 6-inch and 8-inch auger bits bores cleanly down to 36–48 inches. Where clay hardpan resists blunt spirals, swapping to an **8-Inch Heavy-Duty Fishtail Earth Auger Bit with Replaceable Blades** (3/4-inch or 7/8-inch drive shaft, 36-inch length) keeps the bit centered and lets you swap worn cutting edges mid-project."
+    },
+    {
+      "type": "p",
+      "text": "When frost codes demand **10-inch or 12-inch holes** 42 to 48+ inches deep—or when setting heavy 6x6 gate posts—step up to a **Heavy-Duty Two-Person Gas Post Hole Auger** driven by a 71cc–99cc engine on a dual-operator frame. Splitting rotational torque across two operators prevents dangerous single-person spin-outs when a wide 12-inch flight snags a cobble or root."
+    },
+    {
+      "type": "h2",
+      "text": "Fastener Counts and Two-Side Stain Gallon Coverage Math"
+    },
+    {
+      "type": "p",
+      "text": "Underordering screws and stain forces frustrating mid-project trips and color-lot mismatches. Count horizontal **2x4 rails** by fence height: **2 rails** for 4-foot fences, **3 rails** for 6-foot privacy builds, and **4 rails** for 8-foot spans (plus 2 extra rails per walk gate and 4 per double drive gate). Drive **2 exterior coated star-drive screws** at each picket-to-rail intersection—meaning **6 screws per 6-foot picket**. For 439 standard pickets, `439 x 3 x 2 = 2,634 screws`, requiring **three 1,000-count boxes** ($38/box); board-on-board (610 pickets) and shadowbox (658 pickets) push past 3,600 fasteners, requiring **four 1,000-count boxes**."
+    },
+    {
+      "type": "p",
+      "text": "For oil-based penetrating stain, rough-sawn cedar absorbs generously on its first coat at roughly **150 square feet per gallon**. Calculate total stainable area across both faces: `200 LF x 6 ft x 2 sides = 2,400 sq ft`, which equals **16 gallons** (`2,400 / 150`). Because board-on-board exposes overlapping picket edges and extra board surface (`1.25x` factor), budget **20 gallons** (`3,000 / 150`) to seal both sides uniformly."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Wait 4 to 8 Weeks Before Staining Fresh Cedar or Pine",
+      "text": "Green pressure-treated pine and high-moisture cedar pickets arrive from the lumberyard above 20% wood moisture content. Let new wood dry in place until water drops soak rapidly into a board face (typically 4–8 weeks for treated pine, 2–4 weeks for kiln-dried cedar) before rolling or spraying stain."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Site Layout and Bill of Materials Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mark property pins and run mason string",
+          "text": "Stretch dry mason line 6 inches above grade along every fence leg, verifying 90-degree corners with the 3-4-5 triangle method before spraying post centers."
+        },
+        {
+          "name": "Lay out gate openings before line bays",
+          "text": "Stake 6x6 gate posts first at your exact clear-opening width (42–48 in walk gate; 10–12 ft double gate), then divide remaining runs evenly into 6-ft or 8-ft bays."
+        },
+        {
+          "name": "Order 5% extra pickets and full-box fasteners",
+          "text": "Add 6 to 10 spare pickets to cull knotty or cupped boards at the yard, and match stainless or polymer-coated screws to cedar tannins."
+        },
+        {
+          "name": "Pair latch hardware to gate frame geometry",
+          "text": "Before cutting gate rails, verify latch clearance and post spacing using our [two-sided key-lockable gate latch guide](/gate-hardware-latches-hinges-and-openers/best-two-sided-key-lockable-gate-latches/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Skip manual spreadsheet formulas—enter your exact linear footage, fence height, bay spacing, picket overlap, and frost depth into our Material & Post Takeoff Calculator for an instant lumber, concrete, screw, and stain shopping list."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many 80-lb bags of concrete do I need per fence post?",
+      "a": "A standard 4x4 wood post (3.5 in actual) set in a 10-inch diameter, 30-inch-deep hole requires 1.92 eighty-pound bags (order 2 bags). Widening the hole to 12 inches at 30 inches deep increases yield to 2.92 bags (order 3 bags), while northern 42-inch frost holes take 4+ bags for a 4x4 and 5 bags for a 14-inch 6x6 gate post footing."
+    },
+    {
+      "q": "Should I space fence posts 6 feet or 8 feet apart?",
+      "a": "Use 8-foot spacing on calm, flat inland lots for standard 6-foot vertical cedar, pine, or vinyl fences. Drop to 6-foot spacing in high-wind corridors, coastal hurricane zones, or horizontal slat fences—doing so increases post and concrete counts by roughly 32% (from 28 to 37 posts on a 200-LF yard) but prevents rail bowing and blowout."
+    },
+    {
+      "q": "Are 50-lb or 80-lb concrete bags better for DIY fence posts?",
+      "a": "Eighty-pound bags yield 0.60 cubic feet per bag compared to 0.375 cubic feet for 50-lb bags, meaning you buy, open, and mix 37.5% fewer bags at a lower cost per cubic foot. Choose 50-lb bags only if lifting 80-lb sacks poses an injury risk or if you are mixing small batches in tight side yards."
+    },
+    {
+      "q": "How much stain does a 200-foot, 6-foot privacy fence take?",
+      "a": "At an average rough-sawn absorption rate of 150 square feet per gallon, staining both sides of a 200-LF, 6-foot standard dog-ear cedar fence (2,400 sq ft) takes 16 gallons. A 200-LF board-on-board fence with 1.5-inch overlaps adds roughly 25% surface area (3,000 sq ft), requiring 20 gallons for full two-sided coverage."
+    }
+  ],
+  "amazonProductIds": [
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc",
+    "fishtail-8in-clay-earth-auger-bit"
+  ],
+  "related": [
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-many-bags-of-concrete-per-fence-post/",
+    "/fence-post-concrete-and-takeoff-math/concrete-bags-for-6x6-gate-and-corner-posts/",
+    "/fence-post-concrete-and-takeoff-math/sloped-concrete-collar-crown-above-grade/",
+    "/gate-hardware-latches-hinges-and-openers/best-two-sided-key-lockable-gate-latches/"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "post-cap-sizing-true-3-5-vs-4x4-nominal",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/post-cap-sizing-true-3-5-vs-4x4-nominal/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fence post cap sizing 3.5 vs 4 inch",
+  "title": "Ordering Fence Post Caps: True 3-5/8\" Wood vs. 4\" & 5\" Vinyl Sleeves",
+  "seoTitle": "Fence Post Cap Sizing 3.5 vs 4 Inch: Wood, Vinyl & Metal Fit",
+  "metaDescription": "Avoid return shipping with our fence post cap sizing 3.5 vs 4 inch guide. Compare true 3-5/8\" wood caps, 4\"/5\" vinyl sleeves, and post-setting auger gear.",
+  "excerpt": "Ordering a 4-inch post cap for a standard 4x4 wood fence post is one of the most common DIY takeoff mistakes—leaving a 1/2-inch gap that rattles in the wind. Learn exact inside-dimension sizing across nominal wood, rough-sawn cedar, and vinyl sleeves.",
+  "quickAnswer": "A nominal pressure-treated 4x4 wood post actually measures 3.5 × 3.5 inches, so you must order a 3-5/8\" inside-dimension cap—never a true 4-inch cap, which only fits 4x4 vinyl sleeves or rough-sawn cedar. On a 25-post fence, ordering the wrong cap size wastes $150 to $375 plus return shipping and delays sealing exposed top end grain.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up photograph of a newly installed cedar 4x4 fence post topped with a matte black pyramid metal post cap beside a measuring tape showing 3.5 inches across the wood post face, soft natural afternoon light, residential backyard, photorealistic, no text, no logos, no watermarks.",
+    "alt": "Pyramid metal post cap fitted onto a 3.5-inch nominal 4x4 cedar fence post"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Nominal vs. Actual Dimensions: Why \"4x4\" Means 3.5 Inches in Wood"
+    },
+    {
+      "type": "p",
+      "text": "American lumber is sold by its rough-cut green dimensions before kiln-drying and four-side planing (S4S). A nominal 4x4 pressure-treated pine or Western Red Cedar post sold at big-box home centers measures 3.50 × 3.50 inches—though freshly treated wet pine can swell to 3.56 inches and sun-baked cedar can shrink to 3.44 inches. To accommodate that +/- 1/16-inch tolerance, wood post caps are manufactured with a 3-5/8\" (3.625\") inside opening."
+    },
+    {
+      "type": "p",
+      "text": "Vinyl and composite fence posts are the opposite: they are extruded to true outside dimensions. A 4x4 vinyl post measures a true 4.00 × 4.00 inches, and a standard 5x5 vinyl privacy post measures a true 5.00 × 5.00 inches. If you mistakenly buy true 4-inch vinyl caps for a wood 4x4 fence, you will have a 1/4-inch rattle on every side."
+    },
+    {
+      "type": "h2",
+      "text": "Complete Fence Post Cap Sizing Chart (Wood, Vinyl & Metal)"
+    },
+    {
+      "type": "p",
+      "text": "Measure your actual post width with a tape measure at the top cut before ordering, then match it to the exact cap inside dimension (ID) in the chart below."
+    },
+    {
+      "type": "table",
+      "caption": "Exact Fence Post Dimensions vs. Required Post Cap Inside Opening",
+      "headers": [
+        "Post Material & Trade Name",
+        "Actual Post Width",
+        "Required Cap Inside Size",
+        "Typical Fit / Fastening",
+        "Common Mistake to Avoid"
+      ],
+      "rows": [
+        [
+          "Nominal 4x4 Wood (S4S PT / Cedar)",
+          "3.50\" × 3.50\"",
+          "3-5/8\" × 3-5/8\" ID",
+          "Exterior silicone or side brads",
+          "Ordering 4\" vinyl caps (too loose)"
+        ],
+        [
+          "Rough-Sawn 4x4 Cedar / Redwood",
+          "3.75\" – 4.00\"",
+          "4-1/16\" × 4-1/16\" ID",
+          "Side trim screws (pre-drilled)",
+          "Forcing 3-5/8\" caps (splits cap)"
+        ],
+        [
+          "Nominal 6x6 Gate Post (S4S Wood)",
+          "5.50\" × 5.50\"",
+          "5-5/8\" × 5-5/8\" ID",
+          "Exterior adhesive + stainless brad",
+          "Ordering 5\" vinyl caps (won't fit)"
+        ],
+        [
+          "4x4 Vinyl / PVC Post Sleeve",
+          "4.00\" × 4.00\"",
+          "4-1/16\" × 4-1/16\" ID",
+          "PVC vinyl cement (2-dot inside)",
+          "Ordering 3-5/8\" wood caps (too small)"
+        ],
+        [
+          "5x5 Vinyl / PVC Privacy Post",
+          "5.00\" × 5.00\"",
+          "5-1/16\" × 5-1/16\" ID",
+          "PVC vinyl cement or snap-tab",
+          "Forgetting internal steel stiffener clearance"
+        ],
+        [
+          "2-3/8\" Galvanized Steel Pipe Post",
+          "2.375\" OD Round",
+          "2-3/8\" Dome / Bullet Cap",
+          "Friction tap-on with rubber mallet",
+          "Ordering 2\" cap (fits 1-7/8\" line post)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why End-Grain Sealing Matters More Than Aesthetics",
+      "text": "Uncapped wood fence posts absorb rainwater straight down into the vertical end-grain fibers like a bundle of drinking straws, causing deep top-down splitting (checking) within 2 to 3 winters. Installing a pyramid metal or copper cap—or cutting a 15-degree bevel top—can add 4 to 6 years to a wood post's lifespan."
+    },
+    {
+      "type": "h2",
+      "text": "How Swollen Wet Pine & Post Sleeves Affect Cap Fit"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Wait 2–3 weeks on soaked pressure-treated posts: Freshly treated #2 Southern Yellow Pine often arrives waterlogged at 3.60\"+ wide. If a 3-5/8\" cast aluminum cap is tight, wait two sunny weeks for surface moisture to dry or lightly chamfer the top 1/4 inch with a block plane.",
+        "Never use rigid epoxy on wood caps: Wood expands and contracts across seasons. Use a flexible exterior polyurethane adhesive or two small stainless trim screws through the side skirt so the cap does not pop off in winter.",
+        "Measure vinyl post sleeves at the top cut: Some post-sleeve wraps (4x4 PVC over a 3.5\" wood core) measure 4.125\" OD depending on wall thickness—always caliper or tape-measure the actual sleeve before ordering 25+ caps."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Post Cap Takeoff & Installation"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Count Line, Corner & Gate Posts Separately",
+          "text": "A 200-LF fence might have 24 line/corner 4x4 posts (3-5/8\" caps) and two 6x6 gate posts (5-5/8\" caps). Separate them on your takeoff sheet."
+        },
+        {
+          "name": "Verify Top-Cut Squareness",
+          "text": "After setting posts and cutting tops to final height, check that each post top is square and free of splinters so the cap skirt seats flush."
+        },
+        {
+          "name": "Apply Flexible Adhesive or PVC Cement",
+          "text": "For wood posts, run a pea-sized dab of exterior construction adhesive on the inside crown; for vinyl posts, apply two small dots of clear PVC cement inside opposite corners so caps remain removable if a rail ever needs repair."
+        },
+        {
+          "name": "Pre-Drill Metal Skirt Holes if Fastening",
+          "text": "If installing cast aluminum or copper caps in high-wind zones, pre-drill and drive stainless finish brads through the side flange."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Post-Hole Augers That Set Straight Posts for Clean Cap Alignment"
+    },
+    {
+      "type": "p",
+      "text": "Post caps look crooked when the posts underneath lean or sit at uneven heights. Boring clean, plumb holes with the right earth auger makes setting uniform post lines dramatically faster."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Brushless Cordless Post Hole Auger with 8-Inch Earth Bit: 56V–80V brushless battery powerhead with an 8-inch steel bit, 36-inch max depth (with extension), and electronic anti-kickback clutch for 15–40 backyard holes.",
+        "52cc–63cc 2-Stroke Gas Earth Auger Post Hole Digger: High-RPM gas auger packaged with 6\" and 8\" dual bits for boring 30–60+ holes through compacted clay up to 36–48 inches deep.",
+        "Heavy-Duty Two-Person Gas Post Hole Auger (71cc–99cc): Dual-operator frame compatible with 10\" and 12\" auger bits for deep 48-inch+ northern frost-line footings and oversized 6x6 gate posts."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Building a full material list for your fence? Run your linear feet, post sizes, and gate openings through our Material & Post Takeoff Calculator to get exact post, cap, and concrete counts."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a 4x4 vinyl post cap fit a 4x4 pressure-treated wood post?",
+      "a": "No. A 4x4 vinyl post cap has a 4-1/16\" inside opening, while a standard 4x4 pressure-treated wood post measures only 3.5\" × 3.5\". It will be 1/2 inch too wide and will rattle or blow off unless you add thick wood shims."
+    },
+    {
+      "q": "How do I size a post cap for a 2-3/8\" steel post?",
+      "a": "Measure the outside diameter (OD) of the steel pipe. Standard terminal and heavy-duty wood-to-steel fence posts are 2-3/8\" OD, while standard chain-link line posts are 1-7/8\" OD (often sold as \"2-inch\"). Order caps matching the exact OD."
+    },
+    {
+      "q": "Should I glue vinyl fence post caps permanently?",
+      "a": "Use just two small dots of clear PVC cement on opposite inside corners rather than a full bead around the perimeter. That holds the cap securely in 80+ mph winds while still allowing you to pop the cap off with a putty knife if you ever need to replace a rail."
+    },
+    {
+      "q": "Are metal post caps worth the extra cost over flat wood caps?",
+      "a": "Yes. Cast aluminum and copper pyramid caps shed water completely and resist UV cracking, whereas flat nail-on wood caps eventually cup, split, and trap moisture against the post end grain."
+    }
+  ],
+  "amazonProductIds": [
+    "ego-40v-60v-cordless-earth-auger-8in",
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-to-calculate-vinyl-fence-panels-and-posts/",
+    "/fence-post-concrete-and-takeoff-math/fence-gate-width-framing-and-clearance-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-anti-theft-hinge-pins-for-outward-gates/"
+  ]
+}

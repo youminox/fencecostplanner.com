@@ -1,0 +1,77 @@
+{
+  "slug": "swing-driveway-gate-vs-sliding-cantilever-gate-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/swing-driveway-gate-vs-sliding-cantilever-gate-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "swing driveway gate vs sliding cantilever gate fence",
+  "title": "Double Swing vs. Cantilever Sliding Driveway Gate: Hardware & Slope Cost",
+  "seoTitle": "Swing vs Cantilever Sliding Driveway Gate: Hardware & Slope Cost",
+  "metaDescription": "Double swing drive gates add about $820 on wood; cantilever slides need 1.5x the opening in clear run. Compare footings, slope, and cost, then run the calculator.",
+  "excerpt": "This comparison shows how much clear space, concrete, hardware and slope allowance each driveway gate style demands. You will leave knowing which design fits a 12-ft opening on flat, sloped or snowy ground.",
+  "quickAnswer": "A 12-ft double swing wood drive gate adds roughly $820 over fence cost plus a $165 hardware kit, while a cantilever slide costs several times more installed because it needs about 18 ft of clear run and heavy footings. Swing gates need about 6 ft of arc clearance per leaf and struggle on slopes over 8 to 10 percent; cantilevers shrug off slopes and snow. Choose swing for budget and flat yards, cantilever for tight, sloped or snowy drives.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon view of a suburban residential driveway entrance showing a black steel cantilever sliding gate partly open beside the fence line, heavy square steel posts on concrete footings, gravel driveway, no text, no logos, no watermarks",
+    "alt": "Black steel cantilever sliding driveway gate partly open on a residential driveway with heavy posts"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two Gate Designs, Two Different Problems" },
+    { "type": "p", "text": "A driveway gate fights gravity, wind and geometry at once. A double swing gate hangs two leaves from hinge posts and relies on those posts staying plumb under a cantilevered load. A cantilever slide hangs the whole leaf from rollers on two support posts and rolls it on a track-free frame that clears the ground. The two solve the same 12-ft opening in completely different ways, and the winner changes with your driveway slope, snow load and lot width." },
+    { "type": "h2", "text": "Space and Slope: The Deciding Factors" },
+    { "type": "p", "text": "A 12-ft opening with two 6-ft swing leaves needs a 6-ft swept arc in front of or behind the gate, with no parked cars, shrubs or rising pavement in the path. On an uphill driveway the leaf drags unless you install rise hinges or cut the bottom rail on a diagonal, and as a rule of thumb swing gates start to become frustrating beyond about an 8 to 10 percent slope. A 10 percent slope over a 6-ft leaf is 7.2 inches of rise, which is more than enough to scrape the pavement." },
+    { "type": "p", "text": "A cantilever gate needs the opposite resource: linear space along the fence. The leaf must extend roughly 50 percent past the opening to carry its counterbalance, so a 12-ft opening needs about 18 ft of straight, clear fence line beside it. That is easy on a long rural frontage and impossible on a narrow suburban lot with a side-yard neighbor. Because the leaf floats above grade, it ignores slope across the opening and sweeps through snow, which makes it the standard in the Snow Belt." },
+    { "type": "table", "caption": "12-ft driveway opening comparison", "headers": ["Factor", "Double swing", "Cantilever slide"], "rows": [
+      ["Clear space needed", "6 ft arc per leaf", "About 18 ft along fence"],
+      ["Slope tolerance", "Up to about 8-10% unless rise hinges", "Slope-tolerant, level frame"],
+      ["Snow performance", "Drags in drifts", "Rolls above grade"],
+      ["Leaf weight (6-ft by 6-ft cedar)", "About 90 lb per leaf", "About 250-400 lb total"],
+      ["Wood gate add-on cost (pine)", "About $820 plus $165 hardware kit", "Custom, often 3-6x higher"],
+      ["Typical lifespan of hardware", "10-15 years hinges and latch", "15-25 years rollers and bearings"]
+    ] },
+    { "type": "h2", "text": "Footings, Concrete and Post Loads" },
+    { "type": "p", "text": "Swing gate hinge posts carry the leaf weight as a bending load. A 6x6 post in a 12-inch by 42-inch hole holds about 2.0 cubic feet of fill after subtracting the post, which is roughly 3.4 bags of 80-lb concrete. Round up to four bags at $7.25, or $29 per hinge post, and bury at least one-third of the post or below the frost line, whichever is deeper. In a 36-inch frost zone use a 10-ft post. A leaf weighing 90 lb, hanging 6 ft from the post, applies a 540 ft-lb moment before the wind, and wind on a solid leaf can double that." },
+    { "type": "p", "text": "Cantilever gates concentrate load in two support posts that sit close together and carry the entire leaf and counterweight. The support posts usually are 4 to 6-inch steel pipe set in 18 to 24-inch diameter footings, 36 to 48 inches deep, which can take 8 to 14 bags each. A 14-bag footing is $101.50 in concrete alone. Add a catch post and an end post, and a cantilever footing package often costs $400 to $600 in materials. For a wood-infill panel on round steel posts, steel pipe-to-2x4 rail ties clamp horizontal rails directly onto the 2-3/8-inch pipe, which avoids welding." },
+    { "type": "callout", "variant": "benchmark", "title": "Concrete bag math for a 12-ft double swing gate", "text": "Two hinge posts at four 80-lb bags each plus one center drop-rod footing at one bag equals nine bags, or about $65 in concrete at $7.25 per bag. The same opening in a cantilever needs roughly 28 to 40 bags in four footings." },
+    { "type": "h2", "text": "Cost Over Time" },
+    { "type": "p", "text": "Swing gates cost less up front because there is less steel, no roller carriage and no extended footing. A wood double drive gate adds $820 over standard pine fence cost, and the drive gate hardware kit, comprising hinges, a drop rod and a latch, runs about $165. Cedar raises the add-on to about $950. A cantilever steel or aluminum slide runs several times that, and automation costs more again because a sliding opener needs a drive rail or rack." },
+    { "type": "p", "text": "Maintenance flips the story. Swing gates sag: a 90-lb leaf on a 6x6 post will drop 1 to 2 inches in three to five years unless you use a diagonal brace, an adjustable turnbuckle, and a heavy-duty hinge with a thrust bearing. Cantilever slides have rollers to grease and a counterweight to adjust but do not sag in the same way because the frame is steel and the load is carried through four rollers." },
+    { "type": "ul", "items": [
+      "Cap wood posts with a cast aluminum or copper pyramid cap to shed water and stop top-down checking, which extends post life by years.",
+      "Use galvanized or stainless hinges with at least a 5/8-inch pin and 3/16-inch strap on leaves over 80 lb.",
+      "Mount a drop rod into a concrete-set sleeve at the center of a double swing gate to hold the leaves against wind.",
+      "Leave 2 inches of clearance below a swing gate and 4 to 6 inches below a cantilever frame to clear snow and gravel.",
+      "Check HOA covenants and fire department access rules; some require a Knox box or a specific clear opening width."
+    ] },
+    { "type": "h2", "text": "Which Should You Choose?" },
+    { "type": "p", "text": "Choose a double swing gate when the driveway is flat, you have at least 6 ft of arc clearance on one side, you want the lowest installed cost, and you plan on a wood or vinyl look that matches the fence. Choose a cantilever slide when the driveway slopes more than 10 percent, snow drifts are routine, the lot has room for a 50 percent tail, or you want a rock-solid security leaf that is simple to automate. On a lot with a slope, remember that fence runs tied into the gate also follow the +14 percent and +28 percent slope multipliers in our pricing model." },
+    { "type": "steps", "items": [
+      { "name": "Measure the opening and the clear space", "text": "Tape the opening width and the straight, unobstructed fence line beside it; a cantilever needs about 1.5 times the opening." },
+      { "name": "Check the slope across the swing", "text": "Measure the rise over 6 ft with a level; above 8 to 10 percent, plan rise hinges or choose a slide." },
+      { "name": "Locate utilities and set the footings", "text": "Call 811, then auger below the frost line; use four bags per swing hinge post and 8 to 14 bags per cantilever support post." },
+      { "name": "Hang hardware and test", "text": "Install heavy-duty hinges or rollers, a turnbuckle brace, and test the gate through its full travel before you add infill." },
+      { "name": "Finish and cap", "text": "Seal cut ends, cap posts, and recheck level after the first freeze-thaw cycle." }
+    ] },
+    { "type": "cta", "text": "Add your drive gate to the Fence Cost Calculator with your slope and soil inputs, then use the Material & Post Takeoff Calculator to count footing bags for each post." }
+  ],
+  "faqs": [
+    { "q": "How much clear space does a cantilever gate need?", "a": "Plan on about 1.5 times the opening width in straight, unobstructed fence line, so a 12-ft opening needs about 18 ft. The extra tail carries the counterbalance. Without that run you will need a different style or a sectional bi-parting slide." },
+    { "q": "How many bags of concrete do swing gate posts need?", "a": "A 6x6 hinge post in a 12-inch by 42-inch hole needs about 3.4 bags of 80-lb concrete, so use four bags at $7.25 for $29 per post. Go deeper in frost zones, since a heavy gate post carries a bending load that line posts never see." },
+    { "q": "Can a swing gate work on a sloped driveway?", "a": "Up to about 8 to 10 percent it can with rise hinges or a diagonal-cut bottom rail. A 10 percent slope over a 6-ft leaf is about 7.2 inches of lift, which scrapes pavement. Above that, a cantilever slide is the better choice." },
+    { "q": "Do I need a permit for a driveway gate?", "a": "Often yes. Many municipalities require a permit and setback verification, and an HOA may need to approve the style. Automated gates must also meet UL 325 entrapment protection and may need fire department access. Budget around $125 for a permit allowance and call 811 before any digging." }
+  ],
+  "amazonProductIds": [
+    "pyramid-black-aluminum-4x4-post-caps-12pk",
+    "solid-copper-4x4-pyramid-post-caps",
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/wait-time-before-staining-pressure-treated-pine/",
+    "/fence-material-comparisons-and-lifespan/kiln-dried-after-treatment-kdat-lumber-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-lockable-pool-gate-drop-rods/"
+  ]
+}

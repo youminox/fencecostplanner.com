@@ -1,0 +1,183 @@
+{
+  "slug": "hoa-fence-stain-color-palette-rules",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/hoa-fence-stain-color-palette-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hoa approved fence stain colors",
+  "title": "HOA-Approved Fence Stain Colors: Natural Cedar, Clear Sealer & Earth Tones",
+  "seoTitle": "HOA Fence Stain Colors: Cedar, Clear Sealer & Earth-Tone Rules",
+  "metaDescription": "HOA-approved fence stain colors explained: compare clear sealer vs. semi-transparent cedar, 150 sq ft/gal math, and fine risks in our Fence Cost Calculator.",
+  "excerpt": "Most US homeowners associations ban solid opaque paint and dark espresso stains on wood fences, limiting owners to clear water sealers or two pre-approved semi-transparent cedar tones. Here is how to decode your CC&Rs, calculate stain gallonage at 150 sq ft/gal, and avoid forced-stripping fines.",
+  "quickAnswer": "Most HOA Architectural Review Committees (ARCs) approve only clear UV sealers, natural honey cedar, and light warm-earth semi-transparent stains—explicitly banning solid-body paints, grays, blacks, and redwood reds. Because rough-sawn cedar absorbs stain at roughly 150 sq ft per gallon, a 150 LF 6-ft fence (900 sq ft per side) requires 6 gallons per side ($1.80–$3.40/LF DIY). Applying an unapproved color can trigger $50–$250/week HOA fines plus $4.50/LF+ in mandatory stripping or replacement costs.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of three western red cedar fence sample boards leaning against a suburban US HOA fence, showing clear sealer, natural honey cedar semi-transparent stain, and warm chestnut tone in crisp morning sunlight, green lawn below, no text or labels",
+    "alt": "Three cedar fence stain sample boards showing clear sealer and semi-transparent earth tones"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why HOAs Ban Solid Paint and Dark Trend Colors on Wood Fences"
+    },
+    {
+      "type": "p",
+      "text": "If you walk through a newer master-planned subdivision in Texas, Florida, or Colorado, you will notice every backyard fence shares the exact same honey-amber or weathered-silver hue. Homeowners associations enforce strict stain color palettes not just for uniform curb appeal, but to prevent peeling eyesores."
+    },
+    {
+      "type": "p",
+      "text": "Solid-body acrylic paints form a surface film over pressure-treated pine or western red cedar. Within 2 to 3 freeze-thaw cycles or humid summers, trapped moisture pushes that film off in ragged sheets, leaving a patchy fence that lowers neighboring property values. Semi-transparent oil- or water-based stains soak into the wood grain and fade evenly, which is why 90% of HOA CC&Rs mandate clear or semi-transparent earth tones."
+    },
+    {
+      "type": "table",
+      "caption": "Typical HOA Fence Stain Categories, Approval Odds & Lifespan Math",
+      "headers": [
+        "Finish Type",
+        "Typical HOA Status",
+        "Coverage (Rough Cedar)",
+        "Recoat Cycle",
+        "DIY Material Cost / LF (1 Side, 6-ft)"
+      ],
+      "rows": [
+        [
+          "Clear UV Water Repellent",
+          "Usually Approved (sometimes no ARC form needed)",
+          "150–175 sq ft/gal",
+          "1.5–2 years",
+          "$1.40–$2.10/LF"
+        ],
+        [
+          "Semi-Transparent Natural / Honey Cedar",
+          "Standard Approved Palette",
+          "140–160 sq ft/gal",
+          "3–4 years",
+          "$1.75–$2.95/LF"
+        ],
+        [
+          "Semi-Transparent Warm Chestnut / Driftwood",
+          "Conditional (ARC approval required)",
+          "140–160 sq ft/gal",
+          "3–4 years",
+          "$1.85–$3.10/LF"
+        ],
+        [
+          "Semi-Solid Espresso / Charcoal",
+          "Frequently Rejected (too dark)",
+          "175–200 sq ft/gal",
+          "4–5 years",
+          "$2.00–$3.25/LF"
+        ],
+        [
+          "Solid Opaque Paint (Black, White, Gray)",
+          "Banned in Most HOAs",
+          "250–300 sq ft/gal",
+          "5–7 years (peels)",
+          "$2.20–$3.50/LF (+ high violation risk)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Fence and Estimate Stain Gallonage Accurately"
+    },
+    {
+      "type": "p",
+      "text": "Before submitting an ARC packet, you must know your exact linear footage (LF) and whether your lot borders a greenbelt, retention pond, or perimeter street—where HOAs often require staining both sides of the fence. Measure the run with a 330-foot open-reel fiberglass surveyor tape rather than pacing it off; guessing 140 LF when you actually have 175 LF leaves you short by 1.5 gallons mid-project and risks a dye-lot mismatch."
+    },
+    {
+      "type": "p",
+      "text": "Use this standard estimator formula for a 6-foot-tall privacy fence:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard Flat Privacy Run: Multiply linear feet by 6 (height) to get square feet per side. Divide by 150 sq ft/gal. A 180 LF fence = 1,080 sq ft per side = 7.2 gallons (order 8 gallons).",
+        "Board-on-Board Overlap (+25% Surface Area): Because 5.5-inch pickets overlap by 1.5 inches, add 25% to your stain quantity—jumping a 180 LF single-side order from 8 gallons to 10 gallons.",
+        "New Pressure-Treated Pine Wait Time: Never stain green ACQ pressure-treated pine on installation day. Wait 60 to 90 days until a water droplet soaks into the wood within 10 seconds; otherwise the stain beads up and fails ARC inspection for blotchiness."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Perimeter Street & Greenbelt Dual-Side Rules",
+      "text": "If your backyard backs up to an arterial road, walking trail, or community pond, check your CC&Rs for \"exterior-facing maintenance\" clauses. Many HOAs require homeowners to stain the street-facing side in the exact developer-specified code (e.g., Sherwin-Williams SuperDeck Cedar Bark or Ready Seal Natural Cedar) while allowing clear sealer inside."
+    },
+    {
+      "type": "h2",
+      "text": "Submitting a Bulletproof HOA Stain Approval Packet"
+    },
+    {
+      "type": "p",
+      "text": "Architectural Review Committees meet once or twice a month. Submitting an incomplete request—such as writing \"brown cedar stain\" without a manufacturer SKU—triggers an automatic 30-day rejection cycle."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull the exact approved color list from your portal",
+          "text": "Look for named SKUs (e.g., Ready Seal 112 Natural Cedar, Wood Defender Transparent Cedar, or Behr Semi-Transparent Cedar Naturaltone). Never substitute a \"close match\" without written ARC sign-off."
+        },
+        {
+          "name": "Stain a 12-inch scrap picket for real-world verification",
+          "text": "Wood species shifts stain color dramatically: the same honey cedar stain looks orange on Western Red Cedar and golden-tan on Southern Yellow Pine. Photograph the dry sample board in daylight."
+        },
+        {
+          "name": "Attach your lot survey and neighbor-side plan",
+          "text": "Highlight which linear runs face your yard versus shared boundary lines, and confirm you will use brush/roller or cardboard shields to prevent overspray onto neighbor fences."
+        },
+        {
+          "name": "Verify fence plumb and grade before staining",
+          "text": "If you are building a new fence first, use a 2-axis magnetic post level and an outdoor green cross-line laser level so your top cap and pickets sit dead-level—uneven panels draw extra scrutiny during final HOA sign-off."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Happens If You Apply an Unapproved Stain Color?"
+    },
+    {
+      "type": "p",
+      "text": "Painting a fence matte black or dark charcoal in a strict HOA rarely goes unnoticed. Management companies run biweekly drive-by compliance sweeps. You will typically receive a 14-day cure notice followed by escalating fines ($50 to $250 per week) and a lien warning."
+    },
+    {
+      "type": "p",
+      "text": "Worse, stripping solid paint or dark stain off rough-sawn cedar is nearly impossible without gouging the wood grain. Chemical strippers plus pressure washing run $3.00 to $5.50 per linear foot, and many homeowners end up tearing out and replacing the pickets entirely—at $3.45 per cedar picket plus $4.50/LF tear-out labor—to satisfy the board."
+    },
+    {
+      "type": "cta",
+      "text": "Budgeting a new cedar fence plus HOA-compliant stain and layout gear? Calculate your exact linear footage, picket count, and 20-year maintenance costs in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an HOA force me to stain my fence even if I prefer natural weathered gray wood?",
+      "a": "Yes, if your CC&Rs explicitly require \"periodic staining or sealing\" to maintain a uniform subdivision appearance. Other HOAs allow cedar to weather naturally as long as it is not stained an unapproved color. Always read the maintenance section of your Architectural Guidelines before skipping sealer."
+    },
+    {
+      "q": "Why does my HOA require semi-transparent stain instead of solid stain?",
+      "a": "Semi-transparent stains penetrate into wood fibers without forming a film, so they weather by fading rather than peeling or flaking. Solid stains act like exterior house paint and peel aggressively on ground-contact fences exposed to lawn sprinklers and freeze-thaw cycles."
+    },
+    {
+      "q": "Can I use a different stain color on the inside of my fence than the outside?",
+      "a": "Often no, because stain bleeds through the 1/8-inch to 3/8-inch gaps between pickets and leaves visible streaks on the exterior side. Even if your HOA only regulates street-facing sides, most boards require both sides to match—or require clear sealer on the inside."
+    },
+    {
+      "q": "How long should I wait after building a cedar or pine fence before applying HOA-approved stain?",
+      "a": "Kiln-dried Western Red Cedar can usually be stained within 2 to 4 weeks once mill glaze settles. Pressure-treated Southern Yellow Pine is saturated with chemical preservative and typically needs 60 to 90 days of dry weather before it will absorb oil- or water-based stain evenly."
+    }
+  ],
+  "amazonProductIds": [
+    "outdoor-green-rotary-cross-line-laser-level",
+    "fiberglass-330ft-tape-measure-layout-kit",
+    "magnetic-fence-post-level-hands-free-4pk"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/fence-permit-retroactive-fine-if-built-without/",
+    "/fence-permits-property-lines-and-hoa-rules/solar-access-and-neighbor-shade-fence-rules/",
+    "/gate-hardware-latches-hinges-and-openers/best-stainless-316-coastal-gate-hardware/"
+  ]
+}

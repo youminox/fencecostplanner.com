@@ -1,0 +1,169 @@
+{
+  "slug": "gate-wheel-support-capacity-by-gate-weight",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/gate-wheel-support-capacity-by-gate-weight/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how heavy is a 6ft cedar gate",
+  "title": "How Heavy Is a 6ft Cedar Gate? Gate Weight Math for Sizing Hinges & Caster Wheels",
+  "seoTitle": "6ft Cedar Gate Weight Math: Sizing Hinges, Posts & Caster Wheels",
+  "metaDescription": "How heavy is a 6ft cedar gate? Dry vs. wet weight math (68–185 lbs), hinge load ratings, spring-loaded caster sizing, and 6x6 post concrete specs. Calculate now.",
+  "excerpt": "Calculate exact dry and rain-soaked weights for 3-foot to 6-foot cedar and steel-frame gates so you can size hinges, spring-loaded gate wheels, and 6x6 hinge posts without sagging.",
+  "quickAnswer": "A standard 6-foot-tall by 4-foot-wide Western Red Cedar privacy walk gate weighs 68 to 85 lbs dry and 85 to 105 lbs rain-soaked; a 6x6-foot drive leaf weighs 105 to 145 lbs dry (up to 175 lbs wet with a 2x4 or steel frame). Pair any gate over 75 lbs with heavy-duty strap hinges rated at 1.5x the wet weight, a 6x6 hinge post set in 3 to 4 80-lb concrete bags, and a spring-loaded gate wheel rated for 125–200 lbs only on flat paved or compacted surfaces.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-angle view of a newly built 6-foot Western Red Cedar residential privacy gate with black powder-coated heavy-duty strap hinges, diagonal Z-brace framing, and a spring-loaded pneumatic gate wheel rolling on a concrete driveway apron, crisp natural morning sunlight, zero text or logos",
+    "alt": "6-foot cedar privacy gate with heavy strap hinges and spring-loaded caster wheel on concrete"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Component-by-Component Weight Math for a 6ft Cedar Gate"
+    },
+    {
+      "type": "p",
+      "text": "Estimating gate weight by guesswork is the fastest way to snap a light 4-inch T-hinge or pull a 4x4 hinge post out of plumb within six months. Every 6-foot cedar privacy gate consists of three measurable loads: vertical pickets (5.5 inches wide by 5/8 inch thick), horizontal and diagonal framing rails (kiln-dried or pressure-treated 2x4s), and hardware. Western Red Cedar averages 23 to 27 lbs per cubic foot dry, while pressure-treated Southern Yellow Pine framing lumber runs 35 to 42 lbs per cubic foot—and absorbs up to 25% additional water weight during winter rains."
+    },
+    {
+      "type": "p",
+      "text": "Take a standard 48-inch-wide by 72-inch-tall walk gate. At 5.5 inches per picket ($3.45 per cedar picket), you need 9 pickets (48 / 5.5 = 8.73, rounded up). Each 6-foot cedar picket weighs roughly 4.2 lbs dry (37.8 lbs total). Add two 4-foot horizontal 2x4 rails and one 6.5-foot diagonal compression brace (14.5 linear feet of 2x4 at ~1.8 lbs/LF for fir or ~2.2 lbs/LF for treated pine), which adds 26 to 32 lbs. Include 5 lbs for exterior screws and strap hinges, and your 4-foot walk gate totals 69 to 75 lbs dry—and 86 to 95 lbs soaked."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Gate Weight, Hinge Capacity & Caster Wheel Sizing by Width (6ft Height)",
+      "headers": [
+        "Gate Width x Height",
+        "Construction Style",
+        "Dry Weight (lbs)",
+        "Wet Weight (+25%)",
+        "Min Hinge Rating (Pair)",
+        "Recommended Gate Wheel"
+      ],
+      "rows": [
+        [
+          "3ft x 6ft Walk Gate",
+          "Cedar Pickets + 2x4 Frame",
+          "54 – 62 lbs",
+          "68 – 78 lbs",
+          "120 lbs total",
+          "Not needed if 6x6 post + Z-brace"
+        ],
+        [
+          "4ft x 6ft Walk Gate",
+          "Cedar Pickets + 2x4 Frame",
+          "69 – 78 lbs",
+          "86 – 98 lbs",
+          "150 lbs total",
+          "Optional 125-lb spring caster"
+        ],
+        [
+          "5ft x 6ft Wide Walk",
+          "Board-on-Board + 2x4 Frame",
+          "98 – 115 lbs",
+          "122 – 144 lbs",
+          "225 lbs total (3 hinges)",
+          "150–200 lb spring caster (flat apron)"
+        ],
+        [
+          "6ft x 6ft Drive Leaf",
+          "Cedar + Steel Tube Frame",
+          "118 – 145 lbs",
+          "148 – 181 lbs",
+          "275+ lbs (weld/heavy strap)",
+          "200–300 lb dual-spring pneumatic"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Board-on-Board and Wet Treated Frames Multiply Hinge Load"
+    },
+    {
+      "type": "p",
+      "text": "If you build a board-on-board cedar gate with a 1.5-inch overlap, effective picket coverage drops from 5.5 inches to 4.0 inches per board. On a 48-inch gate, picket count jumps from 9 to 12 boards (+12.6 lbs dry). Swap standard cedar rails for wet pressure-treated 2x4s and add a steel anti-sag frame kit, and a 5-foot leaf easily clears 140 lbs after a week of Pacific Northwest or Mid-Atlantic rain. Because the center of gravity sits 24 to 36 inches away from the hinge pin, that 140-lb gate exerts roughly 350 to 420 foot-pounds of cantilevered torque on the top hinge screws."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "When a Gate Wheel Causes More Sag Than It Fixes",
+      "text": "Never bolt a rigid or spring-loaded gate wheel onto a gate that swings over sloped grass, gravel, or frost-heaved turf. As the ground rises 2 inches, a rigid wheel lifts the gate off its top hinge pin and twists the latch stile out of alignment. Gate wheels only work reliably on flat concrete, asphalt, or compacted paver aprons—and they are a supplement to, never a replacement for, a proper bottom-hinge-to-top-latch diagonal compression brace."
+    },
+    {
+      "type": "h2",
+      "text": "Sizing Hinges, Diagonal Bracing & Gate Wheel Load Capacity"
+    },
+    {
+      "type": "p",
+      "text": "Always size gate hardware for 1.5 times the wet weight of the gate leaf. If a 5-foot cedar gate weighs 130 lbs soaked, your hinge pair (or trio) must carry at least 195 lbs combined. Use 3/8-inch lag bolts or through-bolts—never short 1.5-inch wood screws—to anchor strap hinges into the gate post."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Walk Gates Under 75 lbs (3ft–4ft): Two 8-inch heavy-duty strap hinges with 3/8-inch lags and a properly angled 2x4 diagonal brace (bottom-hinge corner up to top-latch corner) will hold level for years without a caster.",
+        "Wide Walk & Single Drive Leaves (85–145 lbs): Upgrade to three heavy strap hinges (top, middle, bottom) or a welded steel gate frame, plus a spring-loaded 4-inch or 6-inch gate wheel rated for 150 to 200 lbs on smooth concrete.",
+        "Heavy Double-Drive Gates (150+ lbs per leaf): Use weld-on barrel hinges or 14-inch structural strap hinges, and fit a 6-inch to 8-inch pneumatic spring-loaded caster rated at 250+ lbs so the tire absorbs minor expansion-joint bumps."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Setting the Hinge Post: Depth, Diameter & Mixing Concrete Right"
+    },
+    {
+      "type": "p",
+      "text": "Even a 250-lb-rated hinge and 200-lb caster wheel will fail if the gate post leans. Replace standard 4x4 line posts with a 6x6 timber post (5.5\" x 5.5\") or a 2-7/8-inch Schedule 40 steel pipe at every gate opening. Dig the hinge-post hole 6 inches deeper than your line posts—typically 36 to 42 inches deep in mild climates and 6 inches below local frost line in northern states—and 12 inches wide."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Clear Roots & Auger to Frost Depth",
+          "text": "Call 811 at least 3 business days before digging. Slice through surface tree roots with a serrated V-tip digging shovel, then bore a clean 12-inch hole to 36–42 inches using a brushless cordless earth auger or two-man gas auger."
+        },
+        {
+          "name": "Mix Structural Concrete in Batches",
+          "text": "For heavy 6x6 gate posts, wet-mix 3 to 4 80-lb bags ($7.25/bag, $21.75–$29.00 per post) in a 5-gallon bucket or wheelbarrow with a cordless paddle mixer rather than dry-pouring, ensuring zero air pockets around the base."
+        },
+        {
+          "name": "Brace Plumb & Cure 72 Hours",
+          "text": "Trowel the concrete collar 1 inch above grade to shed rainwater away from the wood fibers, clamp temporary 2x4 braces in two perpendicular planes, and wait a full 72 hours before hanging the cedar gate leaf."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to price out 6x6 gate posts, cedar pickets ($3.45 each), 80-lb concrete bags, and a $75 walk-gate or $165 drive-gate hardware kit for your layout? Plug your yard dimensions into the Fence Cost Calculator and Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should a gate wheel carry the full weight of a 6ft cedar gate?",
+      "a": "No. A spring-loaded gate wheel should only support 20% to 40% of the gate's weight—just enough to relieve cantilevered sag on the top hinge while keeping the tire pressed firmly against the driveway. If the wheel carries 100% of the load, the gate will bind or lift off its hinges on uneven pavement."
+    },
+    {
+      "q": "Which way does the diagonal brace go on a 6ft cedar gate?",
+      "a": "For a standard 2x4 wood compression brace, run the diagonal from the bottom hinge corner up to the top latch corner. Wood resists compression far better than tension; if you run it from top-hinge to bottom-latch, the fasteners must carry the entire load and the gate will sag unless you use a steel anti-sag cable turnbuckle."
+    },
+    {
+      "q": "Can I hang a 100-lb cedar gate on a standard 4x4 post?",
+      "a": "It is risky. A 4x4 (3.5\" x 3.5\") pressure-treated post tends to twist and bow under 100+ lbs of cantilevered wet gate load, causing the latch to miss the striker plate. Step up to a 6x6 post or a 2-7/8-inch steel post buried 36 to 42 inches deep in wet-mixed concrete."
+    },
+    {
+      "q": "Do IRC pool codes allow a standard gate wheel on a pool-enclosure gate?",
+      "a": "Yes, provided the gate remains self-closing and self-latching from any open position. A sticky or high-friction caster wheel can prevent self-closing springs from latching the gate completely—always test that the gate latches cleanly from 6 inches open after installing a wheel."
+    }
+  ],
+  "amazonProductIds": [
+    "cordless-mud-concrete-paddle-mixer",
+    "root-slayer-serrated-fence-shovel",
+    "ego-40v-60v-cordless-earth-auger-8in"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/calculating-fence-slope-angle-degrees-and-rise/",
+    "/fence-post-concrete-and-takeoff-math/hog-wire-panel-size-4x8-framing-math/",
+    "/gate-hardware-latches-hinges-and-openers/magnalatch-series-3-vertical-vs-alert-review/"
+  ]
+}

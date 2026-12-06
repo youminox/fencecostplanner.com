@@ -1,0 +1,55 @@
+{
+  "slug": "6ft-post-spacing-vs-8ft-post-spacing-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/6ft-post-spacing-vs-8ft-post-spacing-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "6ft post spacing vs 8ft post spacing fence",
+  "title": "6-Foot vs. 8-Foot Fence Post Spacing: Extra Posts vs. Sag Prevention",
+  "seoTitle": "6ft vs 8ft Fence Post Spacing: 4 Extra Posts Per 100 LF",
+  "metaDescription": "6ft vs 8ft fence post spacing: 18 vs 14 posts per 100 LF, about $2.76/LF extra, 25% less wind area per post. Compare yours in the calculator.",
+  "excerpt": "Tightening post spacing from 8 ft to 6 ft adds four posts and about $2.76 per linear foot on a 100 LF fence, but it cuts wind load per post by a quarter. This guide shows where the extra money buys real stiffness and where it is wasted.",
+  "quickAnswer": "On 100 LF, 8-ft spacing needs 14 posts and 13 sections, while 6-ft spacing needs 18 posts and 17 sections, adding about $136 in posts, concrete, and rails plus about $140 of labor, roughly $2.76/LF on a $38.50/LF cedar fence. The tighter span cuts wind area per post from 48 to 36 sq ft, which matters on board-on-board, tall fences, and windy lots, but a properly installed on-edge 2x4 rail does not sag from picket weight at 8 ft. Use 8 ft for standard 6-ft privacy and 6 ft where wind, weight, or warranties demand it.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic aerial-angle view of a new cedar privacy fence under construction in a US backyard with posts set at close regular spacing, a tape measure stretched along the string line between two posts, stack of 2x4 rails on sawhorses, bright natural daylight, no people, no text, no logos, no watermarks",
+    "alt": "Tape measure stretched between fence posts along a string line on a cedar privacy fence under construction"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why 8 Feet Became the Default" },
+    { "type": "p", "text": "Eight-foot spacing exists because lumber comes in 8-ft lengths. A rail cut to fit between posts 7.5 ft apart yields no waste from a standard stick, and pre-built 6x8 panels are sized to match. It is a price and convenience standard, not an engineering optimum. If your fence is heavy, tall, or wind-exposed, 6-ft spacing is often the better structure." },
+    { "type": "h2", "text": "Post Count and Material Math" },
+    { "type": "p", "text": "On 100 LF, you divide by the spacing and round up the sections, then add one end post. At 8 ft, that is 12.5 rounded up to 13 sections, which needs 14 posts. At 6 ft, it is 16.7 rounded up to 17 sections, which needs 18 posts. At 2 bags of 80-lb concrete per post, concrete goes from 28 bags at $7.25 ($203) to 36 bags ($261)." },
+    { "type": "p", "text": "Pickets do not change, because the fence length is the same. At 5.5 in. per picket, 100 LF needs 218 pickets, which is about $752 at $3.45 each. Rails are where the math shifts. At 8-ft spacing, three rails per section need 39 eight-foot 2x4s at $6.80, which is $265. At 6-ft spacing, you need 51 six-foot rail pieces, which you can cut from 26 twelve-foot sticks at about $10.50 each, or $273." },
+    { "type": "table", "caption": "Core structure cost for 100 LF of 6-ft cedar privacy fence", "headers": ["Item", "8-ft spacing", "6-ft spacing", "Difference"], "rows": [["Sections", "13", "17", "+4"], ["Posts at $17.50", "14 = $245", "18 = $315", "+$70"], ["Concrete at $7.25 per bag", "28 bags = $203", "36 bags = $261", "+$58"], ["Rails (3 per section)", "39 x $6.80 = $265", "26 twelve-foot sticks at about $10.50 = $273", "+$8"], ["Extra hole labor", "Baseline", "4 more holes at about $35 each", "+$140"], ["Total difference", "Baseline", "About +$276", "About $2.76/LF"]] },
+    { "type": "p", "text": "On the $38.50/LF cedar privacy benchmark, that is a 7% premium. It will be larger on rock, where each extra hole adds about 25%, or on clay, where each hole adds about 12%." },
+    { "type": "h2", "text": "What Spacing Actually Changes" },
+    { "type": "p", "text": "Most people say wide spacing causes sag. Run the numbers on an on-edge 2x4: the moment of inertia is about 5.4 in. to the fourth, and a section of 6-ft cedar pickets weighs roughly 70 lb. Spread across three rails, the vertical deflection at 8 ft is well under 0.1 in. The sag you see on old fences comes from rails installed flat, undersized fasteners, rotted post tops, and leaning posts, not from picket weight alone." },
+    { "type": "p", "text": "Wind is the real driver. At 8 ft, each post carries a tributary area of 6 ft by 8 ft, or 48 sq ft. At 6 ft, it is 36 sq ft. That is a 25% cut in load per post, with proportionally less overturning force at the footing and less rail flex in a gust. For fences rated around 75 mph, that margin can decide whether a fence survives a storm. For a 130 mph molded system, manufacturers often specify 6-ft spacing for that reason." },
+    { "type": "callout", "variant": "benchmark", "title": "Rule of thumb by fence type", "text": "Standard 6-ft cedar privacy: 8 ft is acceptable with 2 bags per post and 3 rails. Board-on-board: use 6 ft, or switch to 6x6 line posts, because the added weight and wind area is about a third higher. 4-ft pickets: 8 ft is fine. Anything 8 ft tall: 6 ft spacing is the safer default." },
+    { "type": "h2", "text": "Gates, Slopes and Layout Tricks" },
+    { "type": "p", "text": "Spacing rarely lands perfectly. Divide your run into equal bays rather than leaving one short at the end. A 100 LF run can be 13 equal bays of 7.7 ft, which keeps every panel identical and avoids a ripped picket at the end. Always set gate posts first, since gate widths are fixed, then divide the rest." },
+    { "type": "p", "text": "On slopes, shorter spans follow grade better. A moderate slope adds about 14% to labor and material for racked panels, and a steep slope adds about 28% for stepped panels. At 6-ft spacing, each step is smaller, which looks cleaner on a stepped fence, though you will have more posts to set." },
+    { "type": "ul", "items": ["Set corners, ends, and gate posts first, then divide the remaining distance evenly.", "Keep the bottom rail at least 2 in. above grade to avoid constant wetting.", "Use hidden saddle brackets on racked sections to keep rails on edge.", "Hold the top rail within 1 in. of the picket tops so the cap or trim sits flush.", "Check every post for plumb on two faces before the concrete sets."] },
+    { "type": "h2", "text": "Maintenance Costs Do Not Change Much" },
+    { "type": "p", "text": "Surface area is the same at either spacing, so staining costs are identical. A 100 LF, 6-ft fence has 600 sq ft per side. At about 150 sq ft per gallon, a side needs 4 gallons. A pump sprayer with oil-compatible seals handles 2 to 3 gallons per fill, an airless sprayer pulls from the pail, and a wood cleaner and brightener prepares gray or glazed cedar so the stain soaks in. Our cedar benchmark of $2.75/LF every 3 years applies either way. Closer posts create a few more inside corners to back-brush, but that adds minutes, not dollars." },
+    { "type": "steps", "items": [{ "name": "Measure your total run", "text": "Include every straight section and corner, and subtract gate openings." }, { "name": "Divide into equal bays", "text": "Round the section count up so each bay is 8 ft or less, or 6 ft or less." }, { "name": "Compare post and rail cost", "text": "Use $17.50 per post, 2 bags at $7.25, and $6.80 per 8-ft rail." }, { "name": "Check wind exposure", "text": "Move to 6 ft if the fence is board-on-board, 7 ft or taller, or sits in an open lot." }] },
+    { "type": "cta", "text": "Open the Fence Cost Calculator, enter your linear feet, slope, and soil type, and compare 6-ft and 8-ft post layouts on your exact fence line." }
+  ],
+  "faqs": [
+    { "q": "What is the maximum post spacing for a wood privacy fence?", "a": "Most building departments and manufacturers cap spacing at 8 ft center to center for 6-ft privacy fences. HOAs and local wind-load rules can require 6 ft. Check with your local building department and the manufacturer instructions before setting posts." },
+    { "q": "How many posts do I need for 100 feet of fence?", "a": "At 8-ft spacing, 14 posts. At 6-ft spacing, 18 posts. Add extra posts at corners and gates, since each gate needs two heavy posts and each corner can need one more than the formula." },
+    { "q": "Will 6-ft spacing prevent a sagging gate?", "a": "No. Gate sag comes from the gate post leaning, not from the span of the fence. Use a 6x6 gate post set 42 in. deep in concrete and add a diagonal brace or a steel gate frame." },
+    { "q": "Does closer spacing help on a slope?", "a": "Yes. Shorter panels follow the grade more closely when racked, and steps between panels are smaller when stepped. Racked panels cost about 14% more at moderate slope, while stepped panels cost about 28% more at a steep slope." }
+  ],
+  "amazonProductIds": ["graco-magnum-x5-airless-fence-sprayer", "chapin-2gal-viton-fence-deck-pump-sprayer", "oxygenated-wood-fence-cleaner-brightener"],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/how-long-does-white-vinyl-fence-last/",
+    "/fence-material-comparisons-and-lifespan/how-long-does-chain-link-fence-last/",
+    "/gate-hardware-latches-hinges-and-openers/best-heavy-cane-bolts-for-asphalt-and-pavers/"
+  ]
+}

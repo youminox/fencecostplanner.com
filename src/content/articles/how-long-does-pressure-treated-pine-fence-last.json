@@ -1,0 +1,75 @@
+{
+  "slug": "how-long-does-pressure-treated-pine-fence-last",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/how-long-does-pressure-treated-pine-fence-last/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long does a pressure treated pine fence last",
+  "title": "How Long Does a Pressure-Treated Pine Fence Last? Ground-Contact & Stain Math",
+  "seoTitle": "How Long Does a Pressure-Treated Pine Fence Last? 15-Yr Math",
+  "metaDescription": "A pressure-treated pine fence lasts about 15 years at $24-$38/LF installed. See rot points, stain cost every 3 years and 20-year math, then run the calculator.",
+  "excerpt": "Treated pine lasts about 15 years on average, but posts rot at the ground line long before pickets fail. You will see the 20-year cost per linear foot with and without maintenance and the hardware that pushes life past 20 years.",
+  "quickAnswer": "A pressure-treated pine privacy fence lasts about 15 years, ranging from 10 years in wet, termite-heavy climates to 20 or more in arid regions. At $24 to $38/LF installed ($31/LF for a 6-ft example) and stain every 3 years at about $2.60/LF, 100 LF costs roughly $293 per year of life. Posts at the ground line fail first, so ground-contact-rated lumber, gravel drainage and steel standoff bases decide whether you get 10 or 20 years.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up at ground level of a weathered pressure-treated pine fence post and gray pickets in a US backyard, green-tinted wood showing early rot at the soil line beside a new post on a galvanized base, soft overcast light, no text, no logos, no watermarks",
+    "alt": "Weathered pressure-treated pine fence post showing rot at the soil line next to a new post on a galvanized base"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The 15-Year Baseline and Why It Varies" },
+    { "type": "p", "text": "Pressure-treated southern yellow pine is the default budget wood fence in America, and the realistic planning life is 15 years. That number is an average of very different outcomes. In the dry Mountain West, a properly built treated pine fence can reach 20 years. In the humid Southeast, with termites and 50-plus inches of annual rain, 10 to 12 years is common. Gulf Coast and Pacific Northwest yards often see posts fail around year 10 to 13 because the soil never dries." },
+    { "type": "p", "text": "The wood does not fail uniformly. Pickets and rails above ground in UC3B-treated lumber usually outlast the posts. Posts need UC4A ground-contact lumber, with higher preservative retention, and even that rots at the soil line where moisture, oxygen and fungi meet. A 4x4 that looks sound at the top can be half its width at 2 inches below grade." },
+    { "type": "h2", "text": "What Kills Treated Pine Fences" },
+    { "type": "ul", "items": [
+      "Ground-line decay: constant wet soil and oxygen produce soft rot, the most common failure around years 10 to 15.",
+      "Cut ends: sawing a post exposes untreated heartwood. Without a brush-on copper naphthenate coat, rot starts at every cut.",
+      "Checking and cupping: wet lumber shrinks as it dries, opening cracks that hold water. Wait before sealing, per the drying guidance in our staining wait-time guide.",
+      "Termites and carpenter ants: treatment resists them, but buried untreated cuts and mulch contact invite attack.",
+      "UV and moisture cycles: unsealed pickets gray in 6 to 12 months and gradually erode.",
+      "Wind: loose concrete footings and sagging gates cause racking that fatigues connections."
+    ] },
+    { "type": "h2", "text": "The Math: What Treated Pine Costs for 100 LF" },
+    { "type": "p", "text": "Treated pine privacy at 6 ft costs about $14.00/LF in materials and $17.00/LF in labor, for $31/LF installed, within the typical $24 to $38/LF range. The 4-ft version is $23.50/LF and the 8-ft version is $41.00/LF. A walk gate adds about $320 and a double drive gate about $820. A 100-LF, 6-ft fence therefore costs about $3,100 before gates." },
+    { "type": "p", "text": "On 8-ft post spacing you need 14 posts, and at 2.0 bags of 80-lb concrete per post that is 28 bags, or $203 at $7.25 per bag. Concrete is inside the installed price, but it is a good checkpoint: if your contractor quote assumes fewer than two bags per post on a 36-inch hole, they are cutting a corner that shortens fence life." },
+    { "type": "table", "caption": "20-year cost for 100 LF of 6-ft treated pine privacy", "headers": ["Scenario", "Install", "Stain events", "Replacement and tear-out", "20-year total", "Per year"], "rows": [
+      ["Stained every 3 years, replaced at year 15", "$3,100", "5 x $260 = $1,300", "$3,100 + $450 tear-out", "$7,950", "$398"],
+      ["Never stained, replaced at year 11", "$3,100", "$0", "$3,100 + $450", "$6,650", "$333"],
+      ["Stained and steel-footed posts, replaced at year 22", "$3,100 + $350 hardware", "6 x $260 = $1,560", "$0 inside 20 years", "$5,010", "$251"],
+      ["Chain-link alternative (25-year life)", "$2,200", "$25 x 1", "$0", "$2,225", "$111"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Cost per year of service", "text": "Treated pine at $31/LF over 15 years is $2.07/LF per year, plus $2.60 every 3 years of maintenance, which is $0.87/LF per year. The total is about $2.93/LF per year, or $293 per year on 100 LF." },
+    { "type": "h2", "text": "How to Push Treated Pine Past 15 Years" },
+    { "type": "p", "text": "The biggest lever is keeping posts out of standing water. Dig 10-inch holes to 36 inches or below the frost line, put 4 inches of gravel at the bottom, and crown the concrete above grade so it sheds water. Use UC4A-rated posts, not cheaper above-ground lumber, and brush every cut end with copper naphthenate. A 1-quart can covers roughly 25 to 40 sq ft, plenty for a full fence line of cuts." },
+    { "type": "p", "text": "For gate posts, which carry the most load, a 6x6 on a 1-inch elevated steel standoff base bolted to a concrete pier removes end-grain contact with soil entirely. Where a fence runs along a retaining wall or concrete slab, use 3/8-inch by 3-3/4-inch 304 stainless wedge anchors with a standoff base, drilled at least 2 inches into sound concrete, rather than burying a post in a pocket. If a section transitions to chain-link for a dog run, use the matching carriage-bolt tension and brace band kit on 2-3/8-inch terminal posts so wire tension does not twist wood posts." },
+    { "type": "h2", "text": "Stain Timing and Maintenance Cost" },
+    { "type": "p", "text": "Freshly treated lumber is saturated. In most climates, wait 4 to 12 weeks, or until a splash test absorbs water in under 10 minutes, before staining. After that, re-coat every 3 years. Coverage on rough fence surface is about 150 sq ft per gallon. A 100-LF, 6-ft fence has 1,200 sq ft counting both faces, so each coat takes about 8 gallons. At $2.60/LF that is $260 per coat, labor included for a DIYer buying product only." },
+    { "type": "steps", "items": [
+      { "name": "Buy UC4A posts and rated rails", "text": "Check the end tag for ground-contact (UC4A) on posts and UC3B or better on rails and pickets." },
+      { "name": "Set posts correctly", "text": "Use a 10-inch hole at or below the frost line, 4 inches of gravel, two 80-lb bags per line post and four per gate post." },
+      { "name": "Seal every cut", "text": "Brush copper naphthenate on cut ends and bottom picket edges before assembly." },
+      { "name": "Let the wood dry, then stain", "text": "Wait until the splash test shows absorption, then apply a penetrating stain at about 150 sq ft per gallon." },
+      { "name": "Inspect yearly", "text": "Probe posts 2 inches below grade with a screwdriver each spring and replace any soft post before it takes panels with it." }
+    ] },
+    { "type": "cta", "text": "Open the 20-Year Lifespan Calculator, enter your fence length and height, and compare treated pine's lifetime cost against cedar, vinyl, aluminum and chain-link for your climate." }
+  ],
+  "faqs": [
+    { "q": "What part of a pressure-treated pine fence fails first?", "a": "The posts at the ground line, typically between years 10 and 15. Soft rot develops where soil moisture and oxygen overlap, often 2 inches below grade. Pickets and rails above ground in UC3B lumber normally last longer if sealed." },
+    { "q": "How long should I wait before staining treated pine?", "a": "Usually 4 to 12 weeks, depending on humidity and sun. Sprinkle water on the boards; if it soaks in within about 10 minutes, the wood is dry enough to stain. Staining too early traps moisture and causes peeling." },
+    { "q": "Does using more concrete make a treated post last longer?", "a": "Not by itself. Two 80-lb bags give stability against wind and frost, but wet concrete can trap moisture. Crown the top, put gravel underneath, and use UC4A-rated posts. Steel standoff bases on gate posts remove soil contact entirely." },
+    { "q": "Is treated pine cheaper than cedar over 20 years?", "a": "Upfront yes: $31/LF versus about $38.50/LF for 6-ft cedar. Over 20 years the gap narrows because pine needs replacing around year 15, while cedar can last 20 years. Run both in the 20-year calculator with your local pricing." }
+  ],
+  "amazonProductIds": [
+    "chain-link-tension-brace-bands-hardware-kit",
+    "stainless-steel-concrete-wedge-anchors-38",
+    "heavy-duty-6x6-post-base-standoff-anchor"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/kiln-dried-after-treatment-kdat-lumber-fence/",
+    "/fence-material-comparisons-and-lifespan/termite-resistance-cedar-pine-vinyl-metal/",
+    "/gate-hardware-latches-hinges-and-openers/best-corrugated-metal-gate-frame-kits/"
+  ]
+}

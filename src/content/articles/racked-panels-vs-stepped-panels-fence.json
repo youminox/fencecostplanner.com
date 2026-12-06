@@ -1,0 +1,76 @@
+{
+  "slug": "racked-panels-vs-stepped-panels-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/racked-panels-vs-stepped-panels-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "racked panels vs stepped panels fence",
+  "title": "Racked vs. Stepped Fence Installation on Slopes: Gaps & Labor Cost",
+  "seoTitle": "Racked vs Stepped Fence Panels on a Slope: Gap & Labor Cost",
+  "metaDescription": "Racked panels add about 14% and stepped panels about 28% to labor on slopes. See the gap math, grade limits and $/LF, then use the fence cost calculator.",
+  "excerpt": "Learn how slope percentage decides whether racked or stepped panels are the right call, and how much each adds to your $/LF. You will also see the gap geometry that causes dog escapes and the staining math that follows.",
+  "quickAnswer": "Racking follows the grade with angled panels and adds about 14 percent to installed cost on moderate slopes, while stepping uses level panels in stair-step fashion and adds about 28 percent on steep slopes. On a $38/LF wood privacy baseline, 100 LF costs about $3,800 on flat ground, $4,332 racked and $4,864 stepped. Rack up to roughly a 12 to 15 percent grade; step beyond that.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-view of a cedar privacy fence running down a grassy suburban hillside in late afternoon sun, left half stepped in level panels with triangular gaps beneath, right half racked following the slope, level and string line visible, no text, no logos, no watermarks",
+    "alt": "Cedar privacy fence on a suburban hill with stepped level panels on one side and racked panels on the other"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two Ways to Fence a Hill" },
+    { "type": "p", "text": "A fence on a slope forces a choice between two geometries. Racking tilts each panel so its top and bottom rails run parallel to the ground, which keeps the ground gap uniform and the picket tops sloping. Stepping keeps every panel level and drops the next panel to a lower post height, which produces a staircase profile with a triangular gap beneath each panel on the downhill side." },
+    { "type": "p", "text": "Neither is wrong. The right answer depends on grade, product, and what the fence has to contain. A prefabricated vinyl or wood panel only racks a limited amount before the rails bind in the posts. A board-by-board site-built fence can follow nearly any grade, but it costs more labor per linear foot. The pricing model we use for the calculators adds 14 percent for moderate slope or racked work and 28 percent for steep slope or stepped work." },
+    { "type": "h2", "text": "Grade Math: When Racking Stops Working" },
+    { "type": "p", "text": "Grade is rise over run. An 8-ft panel is 96 inches long, so a 12-inch rise across one panel is a 12.5 percent grade. Most prefab wood panels can rack roughly 6 to 12 inches per 8-ft section before the pickets and rails stop fitting the bracket or pocket, and many vinyl manufacturers allow far less, so read the panel spec before ordering." },
+    { "type": "p", "text": "Step height equals grade times panel length. At 20 percent grade an 8-ft panel needs a 19.2-inch step between posts. Across 100 LF you have 12.5 panels, and the fence climbs 20 vertical feet. Each step means a post that is taller by that amount, since a post for a 6-ft fence on a stepped run must be cut or ordered long enough to cover both the fence height and the exposed step. A 10-ft 4x4 at $17.50 can easily become a 12-ft post on a steep run." },
+    { "type": "table", "caption": "Slope, method and cost for 100 LF of 6-ft wood privacy (baseline $38/LF flat)", "headers": ["Grade", "Method", "Step or rack per 8-ft panel", "Cost multiplier", "Installed cost per 100 LF"], "rows": [
+      ["0-4%", "Level panels", "0-4 in", "1.00", "$3,800"],
+      ["5-12%", "Racked", "5-12 in", "1.14", "$4,332"],
+      ["13-20%", "Racked custom or stepped", "12-19 in", "1.14-1.28", "$4,332-$4,864"],
+      ["20%+", "Stepped, retaining base", "19+ in", "1.28", "$4,864 and up"]
+    ] },
+    { "type": "h2", "text": "Gap Geometry and Why It Matters" },
+    { "type": "p", "text": "Stepped fences leave a wedge under each level panel. If you set the panel bottom 2 inches above the ground at the low end, the high-end gap equals 2 inches plus the full step height, so on a 19-inch step the opening reaches 21 inches. That is large enough for a beagle, a Jack Russell, or a determined toddler. You close it with a kickboard, a gravel board, or soil grading, and each of those adds material and labor." },
+    { "type": "p", "text": "Racked fences keep the bottom gap roughly constant, typically 1 to 2 inches, because the rail follows the ground. That is why dog owners and pool owners lean toward racking. IRC pool barrier rules cap the clearance under the barrier at 2 inches for firm ground and 4 inches over loose surfaces, so a stepped fence that surrounds a pool needs a continuous kickboard or fill dirt, and racked panels are often the cleaner path to compliance. Pool barriers must also be at least 48 inches tall measured on the outside." },
+    { "type": "callout", "variant": "compliance", "title": "Pool barrier gap limits", "text": "Under the IRC pool barrier provisions, the bottom clearance cannot exceed 2 inches above firm ground, and openings cannot pass a 4-inch sphere. A stepped fence with 10 to 20-inch wedges fails unless you fill them with a bottom rail, board, or grade work." },
+    { "type": "h2", "text": "Labor, Posts and Concrete on a Slope" },
+    { "type": "ul", "items": [
+      "Racked runs keep every post the same length, so posts are cheaper and faster to set. Rails need pre-cut angles or adjustable brackets.",
+      "Stepped runs need posts of varied length. Each post is plumb and set with a laser or string level to hit the correct step.",
+      "Concrete per post stays at two 80-lb bags, about $14.50 per post, but a stepped post on a steep grade needs deeper holes uphill to keep the same 36-inch burial relative to grade.",
+      "Retaining soil on the uphill side of a stepped fence may need a pressure-treated gravel board plus landscape fabric to stop erosion under panels.",
+      "Cedar pickets at $3.45 each add up on custom racked boards, since each picket is cut at an angle and waste rises from about 5 percent to 10 percent."
+    ] },
+    { "type": "h2", "text": "Finish Work: Staining a Racked or Stepped Fence" },
+    { "type": "p", "text": "Slope changes finishing cost too. A stepped fence has more exposed end grain at the panel edges and more raw edges at the gravel boards. A 100-LF, 6-ft privacy fence has 1,200 sq ft of surface counting both faces, which at 150 sq ft per gallon takes 8 gallons of stain. Uphill and downhill work is harder on a ladder, so an airless sprayer that draws from a 5-gallon pail saves a great deal of time on long hills, while a 2- or 3-gallon pump sprayer with Viton seals suits smaller yards and oil-based products." },
+    { "type": "p", "text": "Before staining, a sodium percarbonate cleaner and brightener removes mill glaze, algae and gray oxidation, which are especially bad on the shaded uphill side of a hill. Rinse well and let the wood dry for 48 hours." },
+    { "type": "h2", "text": "Decision Checklist" },
+    { "type": "steps", "items": [
+      { "name": "Measure the grade", "text": "Stretch a string level between post locations and measure the drop over one 8-ft section to calculate percent grade." },
+      { "name": "Check the panel spec", "text": "Confirm the maximum rack in inches per section for your wood or vinyl panel so you do not bind the rails." },
+      { "name": "Decide on gaps", "text": "If dogs, kids or a pool are involved, favor racking or add a continuous kickboard to a stepped run." },
+      { "name": "Price both options", "text": "Apply 1.14 for racking and 1.28 for stepping to your flat per-LF quote and compare." },
+      { "name": "Plan posts and finish", "text": "Order longer posts for steps, count two bags of concrete per post, and size your stain by 150 sq ft per gallon." }
+    ] },
+    { "type": "cta", "text": "Run your actual slope, soil type and fence height through the Fence Cost Calculator to see how the 14 percent racked and 28 percent stepped factors change your total." }
+  ],
+  "faqs": [
+    { "q": "At what slope should I switch from racking to stepping?", "a": "Racking generally works up to about a 12 to 15 percent grade, meaning a 12 to 15 inch rise across a 96-inch panel, but your panel's maximum rack spec controls. Past that, stepped panels or site-built board-by-board work is more practical." },
+    { "q": "Do stepped fences cost more than racked fences?", "a": "In our model stepped or steep-slope work adds about 28 percent while moderate racked work adds 14 percent. On a $38/LF wood baseline, 100 LF is $4,864 stepped versus $4,332 racked, a difference of about $532." },
+    { "q": "How do I stop dogs from escaping under a stepped fence?", "a": "Add a pressure-treated 2x8 or 2x10 kickboard, bury hardware cloth about 6 inches deep, or grade soil to close the wedge. Under pool codes, the clearance beneath the barrier cannot exceed 2 inches on firm ground." },
+    { "q": "Does the slope change how deep I set posts?", "a": "Measure burial from the lowest adjacent grade and still go below the local frost line, often 36 inches or more in northern states. On a step, uphill posts are set deeper so every post gets the same embedment relative to its own grade, still at about two 80-lb bags each." }
+  ],
+  "amazonProductIds": [
+    "graco-magnum-x5-airless-fence-sprayer",
+    "chapin-2gal-viton-fence-deck-pump-sprayer",
+    "oxygenated-wood-fence-cleaner-brightener"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/how-often-to-stain-cedar-fence-cost-impact/",
+    "/fence-material-comparisons-and-lifespan/vinyl-fence-yellowing-chalking-and-brittleness/",
+    "/gate-hardware-latches-hinges-and-openers/best-wireless-intercom-call-boxes-for-gates/"
+  ]
+}

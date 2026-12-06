@@ -1,0 +1,285 @@
+{
+  "slug": "160-linear-foot-fence-cost",
+  "pillar": "fence-cost-by-yard-and-lot-size",
+  "path": "/fence-cost-by-yard-and-lot-size/160-linear-foot-fence-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "160 foot fence cost",
+  "title": "160-Foot Fence Cost: Pine, Cedar, Vinyl, Aluminum & Chain-Link Totals",
+  "seoTitle": "160-Foot Fence Cost (2026): Privacy, Metal & Wire Totals",
+  "metaDescription": "160-foot fence cost runs $2,800–$10,000 installed with 1 gate ($1,332–$6,388 DIY). Compare privacy vs. wire rolls, dig guards, concrete & our calculator.",
+  "excerpt": "Break down 2026 installed and DIY costs for 160 linear feet—an exact 20-bay grid ideal for a 50-by-60-foot backyard wrap or 40-by-40-foot pet and garden compound. Includes hog-wire hybrid math, 50-foot wire roll pairing, and buried dig-guard specs.",
+  "quickAnswer": "A 160-foot fence costs $2,800 to $10,000 installed with one walk gate ($2,560–$9,440 without gates), or $1,332 to $6,388 in DIY materials. Because 160 LF splits cleanly into twenty 8-foot bays or sixteen 10-foot bays, it minimizes cut waste and pairs cleanly with 50-foot wire rolls, saving $1,468 to $3,612 on DIY builds.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic afternoon view of a 160-foot hog-wire framed Western Red Cedar and black vinyl-coated welded wire fence surrounding a lush suburban American garden yard with one wood-framed gate, neat mowed turf, natural daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "160-foot hog-wire cedar and black welded wire backyard garden fence"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2026 Cost Matrix for a 160-Foot Residential Fence"
+    },
+    {
+      "type": "p",
+      "text": "One hundred sixty linear feet works cleanly for two common American yard layouts: a three-sided `50 + 60 + 50 LF` suburban backyard enclosure, or a freestanding `40 x 40 ft` detached dog compound or raised-bed deer garden. Structurally, 160 LF divides with zero remainder into **twenty 8-foot wood/vinyl bays** (`160 ÷ 8 = 20`) and **sixteen 10-foot chain-link bays** (`160 ÷ 10 = 16`). At 2026 US averages, **6-foot pressure-treated pine** costs **$4,960** base or **$5,280** with one walk gate (**$2,416 DIY**), while **6-foot Western Red Cedar** runs **$6,160** bare or **$6,540** gated (**$3,489 DIY**)."
+    },
+    {
+      "type": "p",
+      "text": "In low-maintenance materials, **6-foot white vinyl** totals **$6,480** base or **$6,930** gated (**$3,928 DIY**), **4-foot black aluminum ornamental** runs **$5,440** base or **$5,900** gated (**$7,740** at 6 feet), and **4-foot galvanized chain-link** stays budget-friendly at **$2,560** bare or **$2,800** gated (**$1,332 DIY**). Homeowners wanting open sightlines often pick a **hog-wire framed cedar fence** (`$30–$46/LF` installed, averaging **$6,320** bare or **$6,710** gated at 6 feet and **$4,800** bare at 4 feet)."
+    },
+    {
+      "type": "table",
+      "caption": "160 Linear Foot Fence Installed vs. DIY Cost Matrix (2026 USD)",
+      "headers": [
+        "Material & Height",
+        "Unit Rate (/LF)",
+        "Installed (No Gate)",
+        "Installed (+1 Walk Gate)",
+        "Installed (+Walk & Double Gate)",
+        "DIY Materials (+1 Walk Gate)"
+      ],
+      "rows": [
+        [
+          "4ft Galvanized Chain-Link",
+          "$7.50 mat + $8.50 lab",
+          "$2,560",
+          "$2,800",
+          "$3,420",
+          "$1,332"
+        ],
+        [
+          "4ft Black Vinyl Chain-Link",
+          "$10.00 mat + $9.50 lab",
+          "$3,120",
+          "$3,410",
+          "$4,150",
+          "$1,760"
+        ],
+        [
+          "6ft Galvanized Chain-Link",
+          "$11.00 mat + $11.00 lab",
+          "$3,520",
+          "$3,760",
+          "$4,380",
+          "$1,892"
+        ],
+        [
+          "6ft Pressure-Treated Pine",
+          "$14.00 mat + $17.00 lab",
+          "$4,960",
+          "$5,280",
+          "$6,100",
+          "$2,416"
+        ],
+        [
+          "4ft Black Aluminum Ornamental",
+          "$20.00 mat + $14.00 lab",
+          "$5,440",
+          "$5,900",
+          "$7,220",
+          "$3,453"
+        ],
+        [
+          "6ft Hog-Wire Framed Cedar",
+          "$20.50 mat + $19.00 lab",
+          "$6,320",
+          "$6,710",
+          "$7,700",
+          "$3,495"
+        ],
+        [
+          "6ft Western Red Cedar Privacy",
+          "$20.50 mat + $18.00 lab",
+          "$6,160",
+          "$6,540",
+          "$7,490",
+          "$3,489"
+        ],
+        [
+          "6ft White Vinyl Privacy (PVC)",
+          "$23.00 mat + $17.50 lab",
+          "$6,480",
+          "$6,930",
+          "$8,080",
+          "$3,928"
+        ],
+        [
+          "6ft Board-on-Board Cedar",
+          "$25.00 mat + $21.00 lab",
+          "$7,360",
+          "$7,780",
+          "$8,830",
+          "$4,231"
+        ],
+        [
+          "6ft Composite Privacy (Trex Style)",
+          "$38.00 mat + $21.00 lab",
+          "$9,440",
+          "$10,000",
+          "$11,450",
+          "$6,388"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "20-Bay Material Takeoff, Concrete & Stain Math for 160 LF"
+    },
+    {
+      "type": "p",
+      "text": "A 160-foot wood privacy run with 8-foot post spacing and one walk gate requires **23 posts** (19 line posts, 2 terminal posts, and 2 gate posts), **62 rails** (`2x4x8`), and **352 standard 5.5-inch cedar pickets** (or **490 pickets** for 1.5-inch board-on-board). For 6-foot-spaced ornamental aluminum, post count moves up to **28 to 29 posts**, whereas 10-foot-spaced chain-link drops to **17 to 18 posts**."
+    },
+    {
+      "type": "table",
+      "caption": "160 LF Post, Concrete & Site Risk Schedule (6ft Fence, 1 Walk Gate)",
+      "headers": [
+        "Takeoff / Site Modifier",
+        "Mild Frost (30 in Hole)",
+        "Northern Frost (42 in Hole)",
+        "Cost & Spec Details"
+      ],
+      "rows": [
+        [
+          "Wood / Vinyl Posts (8 ft bays)",
+          "22–23 posts",
+          "22–23 posts",
+          "$17.50 per 4x4 PT post ($385–$403)"
+        ],
+        [
+          "80-lb Concrete Bags (Pine / Cedar / Vinyl)",
+          "44–46 bags",
+          "60–62 bags",
+          "$319–$450 at $7.25/bag (1.8–2.5 tons)"
+        ],
+        [
+          "80-lb Concrete Bags (Aluminum 6 ft bays)",
+          "58 bags",
+          "79 bags",
+          "$421–$573 (or 29–44 foam pouches)"
+        ],
+        [
+          "80-lb Concrete Bags (Chain-Link 10 ft bays)",
+          "27 bags",
+          "37 bags",
+          "$196–$268 for 18 posts"
+        ],
+        [
+          "Cedar Pickets & Exterior Stain",
+          "352 std / 490 BoB",
+          "352 std / 490 BoB",
+          "13 gal stain both sides (150 sq ft/gal)"
+        ],
+        [
+          "Moderate / Steep Slope (+14% / +28%)",
+          "1.14x / 1.28x labor",
+          "1.14x / 1.28x labor",
+          "+$381–$941 labor (+6% mat if stepped)"
+        ],
+        [
+          "Dense Clay (+12%) / Limestone Rock (+25%)",
+          "1.12x / 1.25x labor",
+          "1.12x / 1.25x labor",
+          "+$326–$840 pro excavation surcharge"
+        ],
+        [
+          "Old Fence Tear-Out + Survey + Permit",
+          "$4.50/LF + $775",
+          "$4.50/LF + $775",
+          "$720 tear-out + $650 survey + $125 permit"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 160 LF Pairs Cleanly With 50-Foot Wire Rolls & Dig Guards"
+    },
+    {
+      "type": "p",
+      "text": "If you are enclosing a pet run, vegetable garden, or wooded HOA boundary where solid privacy walls feel boxy or restrict airflow (`125 mph` wind rating for hog-wire vs. `75 mph` for solid cedar), 160 feet pairs neatly with standard **50-foot wire and hardware-cloth rolls**—three 50-foot rolls plus minimal overlap or four rolls for full corner wrap:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hog-Wire Wood-Framed Panels**: Stapling or clamping **14-Gauge Black Vinyl-Coated Welded Wire Rolls** (`4 ft x 50 ft` or `100 ft`, `2\"x4\"` mesh, 14G galvanized core with black PVC coating) inside a cedar 2x4 frame creates a crisp architectural barrier rated to `125 mph` wind gusts with tin snips and fence staples.",
+        "**Perimeter Dog & Burrowing Pest Trenching**: Dogs and rabbits target fence bottoms on uneven grass. Burying **19-Gauge 1/2-Inch Galvanized Hardware Cloth Rolls** (`24\"` or `36\" x 50 ft`, hot-dip galvanized) in a shallow `10\"` L-shaped outward or inward trench locks down diggers without pouring a concrete mow curb.",
+        "**Solar Deterrent Wire for Wildlife or Escape-Artist Dogs**: Mounting a **Solar Low-Impedance Electric Fence Energizer** (`0.15–1.5` joule output, weatherproof solar unit on a T-post with ground rod and polywire) along the top or bottom inner wire keeps deer out of gardens and stops determined jumpers."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Code & HOA Rule: Hog-Wire Is Not Pool-Code Compliant",
+      "text": "While hog-wire wood frames rate well for HOA sightlines and 125 mph wind exposure, 2x4-inch welded mesh and horizontal climbable rails violate IRC swimming pool barrier codes. If your 160-foot run encloses a pool, choose 48-to-60-inch vertical-picket ornamental aluminum, solid vinyl, or tight-mesh chain-link instead."
+    },
+    {
+      "type": "h2",
+      "text": "Uneven Grass Gates & Long-Term Maintenance Math"
+    },
+    {
+      "type": "p",
+      "text": "Across 160 linear feet, adding a wide mower or tractor double-drive gate (`+$620` to `+$1,450`) demands heavy hinge posts and **spring-loaded pneumatic or solid-rubber gate wheels** if the swing path crosses bumpy turf. Over 20 years, wood privacy builds require roughly **13 gallons of stain** every 3 years (or **$360–$440** per cycle), whereas hog-wire wood frames drop staining surface area by roughly **40%** (`$1.60/LF` maintenance vs. `$2.75/LF` for solid cedar). Run full break-even curves in our [20-Year Wood vs. Vinyl Lifespan Calculator](/wood-vs-vinyl-fence-lifespan-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 160-Foot Wire & Privacy Planning Sequence"
+    },
+    {
+      "steps": [
+        {
+          "name": "Match Roll & Bay Multiples Before Ordering",
+          "text": "Lay out 20 bays at 8 feet on center (or subtract one 4-foot gate and shorten four corner bays slightly) and order 50-foot wire rolls in 4-roll bundles for continuous overlaps."
+        },
+        {
+          "name": "Call 811 & Cut Shallow 10-Inch L-Trenches",
+          "text": "After utility lines are flagged, cut a shallow 10-inch trench along the inner perimeter to pin 19-gauge galvanized hardware cloth cleanly against bottom rails."
+        },
+        {
+          "name": "Set 22–29 Posts Below Frost Line",
+          "text": "Pour 44 to 79 bags of 80-lb concrete depending on material and northern frost depth, using 6x6 posts on double-drive gates."
+        },
+        {
+          "name": "Tension Wire Mesh or Fasten Pickets",
+          "text": "Pull black PVC welded wire taut between cedar framing boards with heavy fence staples, or run a solar hot-wire offset for deer and livestock protection."
+        }
+      ],
+      "type": "steps"
+    },
+    {
+      "type": "cta",
+      "text": "Compare 160-foot hog-wire, cedar, vinyl, and chain-link totals with your exact state labor rate and concrete count in our Fence Cost Calculator and Material Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 160-foot hog-wire fence cost compared to solid cedar?",
+      "a": "At 6 feet tall with one walk gate, hog-wire framed cedar runs about $6,710 installed ($3,495 DIY) versus $6,540 installed ($3,489 DIY) for solid Western Red Cedar privacy. Over 20 years, hog-wire cuts staining costs by roughly 40% and resists 125 mph wind gusts compared to 75 mph for solid panels."
+    },
+    {
+      "q": "How many 50-foot rolls of wire or hardware cloth do I need for 160 feet?",
+      "a": "Four 50-foot rolls give you 200 linear feet—enough to cover a 160-foot run cleanly with zero strained splices and room to wrap gate frames or overlap corners."
+    },
+    {
+      "q": "How many posts and bags of concrete does a 160-foot wood fence take?",
+      "a": "On 8-foot centers with one walk gate, a 160-foot wood or vinyl fence uses 22 to 23 posts and 44 to 46 bags of 80-lb concrete in 30-inch mild-frost holes—increasing to 60 to 62 bags in 42-inch northern frost zones."
+    },
+    {
+      "q": "How deep should I bury hardware cloth to stop dogs from digging under a 160-foot fence?",
+      "a": "Digging an L-shaped trench 10 to 12 inches deep (or laying an 18-inch flat apron inward under turf pinned with landscape staples) stops nearly all residential dogs without needing deep trench excavation."
+    }
+  ],
+  "amazonProductIds": [
+    "black-vinyl-coated-welded-wire-roll-4x50",
+    "galvanized-hardware-cloth-1-2in-dig-guard",
+    "solar-electric-fence-energizer-charger"
+  ],
+  "related": [
+    "/fence-cost-by-yard-and-lot-size/",
+    "/fence-cost-calculator/",
+    "/fence-cost-by-yard-and-lot-size/300-foot-vinyl-privacy-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/150-foot-chain-link-fence-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-gate-wheels-for-grass-and-uneven-yards/"
+  ]
+}

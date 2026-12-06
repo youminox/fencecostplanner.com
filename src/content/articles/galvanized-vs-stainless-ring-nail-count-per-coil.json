@@ -1,0 +1,181 @@
+{
+  "slug": "galvanized-vs-stainless-ring-nail-count-per-coil",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/galvanized-vs-stainless-ring-nail-count-per-coil/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many fence nails per 100 ft",
+  "title": "Coil Nail Box Math: How Many Pickets One 1,200-Count Coil Covers",
+  "seoTitle": "How Many Fence Nails Per 100 Ft: Coil Count & Stainless Math",
+  "metaDescription": "Calculate how many fence nails per 100 ft for 3-rail cedar vs board-on-board fences. Compare 1,200-count coil coverage and 304/316 stainless vs hot-dip galv.",
+  "excerpt": "Running out of siding coil nails mid-afternoon stalls a whole fence crew, while buying cheap electro-galvanized nails leaves black tannin streaks down brand-new Western Red Cedar. Here is the exact nail-per-100-LF math for 3-rail, board-on-board, and stainless fasteners.",
+  "quickAnswer": "At 6 nails per 5.5-inch cedar picket (2 nails across 3 horizontal rails), 100 LF of standard side-by-side privacy fence uses 218 pickets and 1,308 nails—just over one 1,200-count coil box. Board-on-board fences with a 1.5-inch overlap jump to 300 pickets and 1,800 nails per 100 LF, requiring 1.5 boxes per 100 ft.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up workbench photograph of a 15-degree wire-collated coil of stainless steel ring-shank fence nails next to Western Red Cedar dog-ear pickets and a pneumatic siding nailer in natural outdoor daylight, photorealistic, no text, no logos, no watermarks.",
+    "alt": "Coil of stainless steel ring-shank fence nails beside cedar fence pickets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Nail-Per-100-LF Formula for Privacy Fences"
+    },
+    {
+      "type": "p",
+      "text": "Fastener math starts with picket width and rail count. Standard US cedar or pressure-treated pine dog-ear pickets are 5.5 inches wide (nominal 1x6). For a side-by-side privacy fence, 100 linear feet (1,200 inches) divided by 5.5 inches equals 218.2 pickets—round up to 219 pickets per 100 LF."
+    },
+    {
+      "type": "p",
+      "text": "Every 6-ft privacy fence should be built with 3 horizontal 2x4 rails (top, middle, bottom) to stop pickets from cupping, and each picket gets 2 ring-shank nails per rail (6 nails total per picket). Multiply 219 pickets × 6 nails = 1,314 nails per 100 LF. Because most 15-degree wire-collated siding nail boxes hold 1,200 nails (4 coils of 300) or 3,600 nails (12 coils of 300), a single 1,200-count box falls roughly 114 nails short on a 100-LF 3-rail run."
+    },
+    {
+      "type": "h2",
+      "text": "Fence Nail & Picket Takeoff Table (Per 100 LF & 200 LF)"
+    },
+    {
+      "type": "p",
+      "text": "The table below uses our standard takeoff constants (5.5-inch picket width, 1.5-inch overlap for board-on-board, 6 nails per picket on 3 rails) and adds a realistic 5% waste factor for misfires and bent nails."
+    },
+    {
+      "type": "table",
+      "caption": "Picket & Ring-Shank Nail Count by Fence Style (3-Rail 6-Ft Build)",
+      "headers": [
+        "Fence Style",
+        "Effective Picket Coverage",
+        "Pickets / 100 LF",
+        "Nails / 100 LF (+5% Waste)",
+        "1,200-Ct Boxes / 100 LF",
+        "Nails / 200 LF (+5% Waste)"
+      ],
+      "rows": [
+        [
+          "Side-by-Side (5.5\" Picket)",
+          "5.50 in",
+          "219 pickets",
+          "1,380 nails",
+          "2 boxes (or 1x 3,600)",
+          "2,760 nails"
+        ],
+        [
+          "Spaced Picket (1\" Gap)",
+          "6.50 in",
+          "185 pickets",
+          "1,165 nails",
+          "1 box",
+          "2,330 nails"
+        ],
+        [
+          "Shadowbox (1\" Offset Gap)",
+          "3.25 in net",
+          "370 pickets",
+          "2,330 nails",
+          "2 boxes",
+          "4,660 nails"
+        ],
+        [
+          "Board-on-Board (1.5\" Overlap)",
+          "4.00 in net",
+          "300 pickets",
+          "1,890 nails",
+          "2 boxes",
+          "3,780 nails"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Shoot Electro-Galvanized Nails Into Cedar or Redwood",
+      "text": "Western Red Cedar and Redwood contain natural acidic tannins that eat thin electro-galvanized zinc coatings in 12 to 24 months, leaving ugly black vertical tear-streaks under every nail head. Always specify 304 Stainless Steel (316 near saltwater) for cedar/redwood, or true ASTM A153 Hot-Dipped Galvanized for treated pine."
+    },
+    {
+      "type": "h2",
+      "text": "Ring-Shank vs. Smooth-Shank & Nail Length Rules"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always use ring-shank (annular thread) nails: Smooth-shank nails back out within two summers as green pickets dry and shrink. Ring-shank grooves lock into the 2x4 rail fibers.",
+        "Standard picket nail size: Use 1-3/4\" × 0.090\" or 2\" × 0.092\" 15-degree wire-collated ring-shank siding nails for 5/8\" to 3/4\" pickets onto 1.5\"-thick 2x4 rails. For overlapping board-on-board outer pickets, step up to 2-1/4\" or 2-3/8\" nails so the shank still penetrates at least 1 inch into the 2x4 rail.",
+        "Don't forget framing fasteners: Picket nails do NOT hold 2x4 rails to 4x4 posts. Budget separately for 3-inch #10 structural exterior screws ($38/box) or 3-1/4\" framing nails at 2 to 3 fasteners per rail end."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Fastener Ordering Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate Net Picket Count",
+          "text": "Divide total fence inches (LF × 12) by effective picket coverage (5.5\" for solid, 4.0\" for 1.5\" overlap board-on-board) and add 5% for culled boards."
+        },
+        {
+          "name": "Multiply by 6 Nails Per Picket",
+          "text": "Use 6 nails per picket for 3-rail 6-ft fences, or 8 nails per picket for 4-rail 8-ft fences, then add 5% for gun misfires."
+        },
+        {
+          "name": "Match Alloy to Lumber Species",
+          "text": "Order 304 stainless steel for Western Red Cedar or Redwood, 316 stainless within 5 miles of the ocean, and hot-dipped galvanized for ACQ/MCA pressure-treated pine."
+        },
+        {
+          "name": "Buy 3,600-Count Master Boxes for 200+ LF",
+          "text": "Buying a 3,600-count master box instead of three 1,200-count boxes typically saves 15% to 25% per thousand nails."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Essential Digging Gear Before You Hang a Single Picket"
+    },
+    {
+      "type": "p",
+      "text": "Before you load a coil nailer, your posts must be set plumb below the frost line and clear of buried utility lines. These manual and auger-extension tools handle deep northern holes and 811-marked utility zones safely."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "18-Inch to 24-Inch Steel Earth Auger Shaft Extension Rod: Universal pin-lock extension tube with heavy clevis pin that extends standard 30-inch auger bits down to 48–54 inches for frost-line compliance.",
+        "Heavy-Duty Fiberglass Clamshell Post Hole Digger: Non-conductive fiberglass handles with depth markings and 6.5\" sharpened steel blades for hand-digging safely near marked 811 utility lines.",
+        "69-Inch Forged Steel San Angelo Digging & Concrete Tamping Bar: 17-lb forged carbon steel bar with chisel point for breaking roots/rock and flat head for tamping backfill."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want your exact picket count, 2x4 rail count, and fastener box totals calculated automatically? Enter your linear feet and fence style in our Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many fence nails do I need per 100 feet of 6-ft privacy fence?",
+      "a": "For a standard 3-rail 6-ft fence with 5.5-inch side-by-side pickets (2 nails per rail = 6 nails per picket), 100 LF takes 219 pickets and roughly 1,314 nails—or 1,380 nails with a 5% waste allowance."
+    },
+    {
+      "q": "Can I use drywall or interior framing nails on a cedar fence?",
+      "a": "No. Uncoated or electro-galvanized interior nails rust rapidly in outdoor moisture and react with cedar tannins to stain the wood black. Always use 304/316 stainless steel or ASTM A153 hot-dipped galvanized ring-shank siding nails."
+    },
+    {
+      "q": "Are screws better than ring-shank nails for fence pickets?",
+      "a": "Exterior structural screws ($38/box) offer slightly higher pull-out resistance and allow easy single-picket replacement, but take 3× longer to drive than a pneumatic coil nailer. Ring-shank stainless coil nails are the US contractor standard for speed and holding power."
+    },
+    {
+      "q": "What size coil nailer shoots fence picket nails?",
+      "a": "A 15-degree wire-collated pneumatic coil siding nailer (shooting 1-3/4\" to 2-1/2\" nails with 0.090\"–0.099\" shanks) is the standard tool for hanging cedar and pine pickets."
+    }
+  ],
+  "amazonProductIds": [
+    "auger-extension-rod-18in-24in",
+    "fiskars-fiberglass-clamshell-post-hole-digger",
+    "san-angelo-69in-digging-tamping-bar"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/fence-gate-width-framing-and-clearance-math/",
+    "/fence-post-concrete-and-takeoff-math/diagonal-brace-compression-vs-tension-angle/",
+    "/gate-hardware-latches-hinges-and-openers/best-budget-gate-hardware-packs-under-40/"
+  ]
+}

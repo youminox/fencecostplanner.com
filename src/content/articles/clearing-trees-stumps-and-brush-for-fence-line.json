@@ -1,0 +1,139 @@
+{
+  "slug": "clearing-trees-stumps-and-brush-for-fence-line",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/clearing-trees-stumps-and-brush-for-fence-line/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "brush clearing cost for fence line",
+  "title": "Fence-Line Brush, Vine & Stump Clearing Cost Per Linear Foot Before Digging",
+  "seoTitle": "Fence-Line Brush & Stump Clearing Cost Per LF Before Digging",
+  "metaDescription": "Fence-line brush clearing costs $3 to $14 per LF, and stump grinding adds $120 to $350 per stump before post digging. Price your site prep in our calculator.",
+  "excerpt": "Overgrown honeysuckle, briars, saplings, and old stumps along a property boundary must be cleared 3 to 4 feet wide before fence crews can string a layout line or run an auger. Here is the realistic per-linear-foot and per-stump pricing for US yards.",
+  "quickAnswer": "Fence-line brush clearing costs $3 to $6 per linear foot for light weeds and vines, and $7 to $14 per linear foot for dense saplings, bamboo, or blackberry thickets (assuming a 4-foot-wide work corridor). Stump grinding adds $120 to $350 per stump, while removing mature trees along the boundary runs $450 to $1,500+ each depending on height and power-line proximity.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic shot of a freshly cleared 4-foot-wide dirt corridor along a suburban property line ready for fence installation, brush and saplings cut back cleanly, wood chips around a ground-out tree stump, orange utility locate flags and string line stretched along stakes, natural morning light, no text or watermarks",
+    "alt": "Cleared four-foot fence line corridor with string layout line and freshly ground stump before post digging"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Much Width Does a Fence Crew Need Cleared?"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners often trim only a 12-inch strip along the property line, only to get hit with a site-prep delay or surcharge on installation day. A fence crew needs a clean 3-foot to 4-foot-wide corridor centered on the string line so two workers can maneuver a gas or hydraulic auger, plumb 4x4 posts, swing framing hammers, and screw pickets onto the outside face."
+    },
+    {
+      "type": "p",
+      "text": "If you have an old dilapidated fence tangled in English ivy, trumpet vine, or poison oak, expect both the $4.50/LF standard tear-out fee and an additional $4 to $9/LF brush-clearing charge. Clearing the corridor yourself the weekend before installation is one of the highest-return DIY tasks on a fence project."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Fence-Line Site Clearing & Stump Removal Cost Benchmarks",
+      "headers": ["Clearing Scope", "Unit Pricing", "150 LF Example Cost", "Includes Haul-Away?", "Recommended Equipment"],
+      "rows": [
+        ["Light Brush, Tall Grass & Vines (4-ft strip)", "$3.00 – $6.00 / LF", "$450 – $900", "Usually extra ($150–$300)", "Brush cutter, loppers, hedge trimmer"],
+        ["Heavy Thicket, Briars & 1\"–3\" Saplings", "$7.00 – $14.00 / LF", "$1,050 – $2,100", "Chipper or trailer haul", "Chainsaw, forestry mulcher, skid-steer"],
+        ["Old Fence Tear-Out + Tangled Vine Strip", "$7.50 – $12.50 / LF", "$1,125 – $1,875", "Dumpster or dump trailer", "Reciprocating saw, post puller"],
+        ["Stump Grinding (12\"–24\" Diameter)", "$120 – $350 / stump", "$240 – $700 (2 stumps)", "Chips left in hole unless specified", "Self-propelled stump grinder"],
+        ["Full Tree Removal (6\"–18\" Trunk)", "$450 – $1,500 / tree", "Varies by tree count", "Usually included", "Licensed arborist / bucket truck"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Stump Grinding vs. Full Stump Excavation on a Post Line"
+    },
+    {
+      "type": "p",
+      "text": "Standard stump grinding chews wood down 6 to 8 inches below grade—great for planting grass, but useless if a 4x4 fence post needs to go 30 inches deep right on that spot. If a stump sits directly on a proposed 8-foot post center, tell the stump grinder operator to chase the root crown 18 to 24 inches deep, or adjust your bay spacing by 12 inches to straddle the old root ball."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Flush-cut vs. deep grind: Leaving a stump flush-cut at grade guarantees regrowth (especially mulberry, Bradford pear, and sweetgum) that will heave your fence rails within two springs.",
+        "Grinder width check: If you are clearing a backyard through an existing side yard, make sure your walk gate is at least 36 to 48 inches wide. Upgrading a tight gate with heavy-duty 12-inch strap hinges, a self-latching gravity latch, or stainless vinyl gate hardware makes future yard equipment access effortless.",
+        "Wood chip removal: Never backfill a fence post hole with stump-grindings; decomposing wood chips settle and rot adjacent lumber. Haul chips away and backfill with crushed stone or concrete."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Property Line Ownership Rules for Boundary Trees",
+      "text": "Before cutting any tree or thick hedge straddling the lot line, check your plat survey ($650 allowance if missing). In most US states, a tree whose trunk crosses the boundary line is 'common property'—removing it without your neighbor's written consent can trigger treble-damage timber lawsuits."
+    },
+    {
+      "type": "h2",
+      "text": "Soil Factor Impact: Residual Roots After Brush Clearing"
+    },
+    {
+      "type": "p",
+      "text": "Even after brush and saplings are cut flush and hauled off, subterranean roots remain. Fence estimators apply a +12% soil factor for dense clay and tree roots because augers snag on 2-inch to 4-inch lateral roots, forcing crews to switch to reciprocating saws, digging bars, and hand post-hole diggers."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate Property Pins and Utility Flags",
+          "text": "Call 811 for utility locates and stretch a bright mason's string between corner survey stakes so you only clear the required 4-foot corridor."
+        },
+        {
+          "name": "Cut Overhead Vines and Saplings First",
+          "text": "Clear branches up to 7 feet high so workers and post-hole augers have full vertical clearance, then grub out surface roots with a mattock."
+        },
+        {
+          "name": "Deep-Grind Conflict Stumps",
+          "text": "Have any stump within 18 inches of a planned post mark ground to at least 18 inches deep, or shift the post spacing slightly to bridge around it."
+        },
+        {
+          "name": "Rake Chips and Stage Materials",
+          "text": "Remove loose brush piles and wood chips from the 4-foot path so concrete mixers, 80-lb bags ($7.25 each), and fence panels can be staged cleanly."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DIY Brush Clearing vs. Hiring a Land-Clearing Crew"
+    },
+    {
+      "type": "p",
+      "text": "For 150 LF of light brush and vines, a homeowner can clear the line in a Saturday using a rented brush cutter ($65/day) and a 10-yard dumpster or Bagster haul-away. For heavy saplings, poison ivy, or multiple 18-inch stumps, hiring a skid-steer forestry mulcher or fence-prep crew for $1,000 to $1,800 saves days of brutal labor and keeps your fence installation schedule on track."
+    },
+    {
+      "type": "cta",
+      "text": "Combine your tear-out ($4.50/LF), root-heavy soil (+12%), and new fence footage in our Fence Cost Calculator to see your complete pre-build and installation budget."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do fence companies clear trees and brush before installing a fence?",
+      "a": "Most fence contractors expect the fence line to be cleared 3 to 4 feet wide before arrival, or they charge $3 to $14 per linear foot as a site-prep add-on. Few fence crews carry bucket trucks or stump grinders for full tree removals."
+    },
+    {
+      "q": "How close to a tree stump can you put a fence post?",
+      "a": "Keep new fence posts at least 18 to 24 inches away from an unground stump or major buttress root. If the post must go closer, deep-grind the stump first or bridge the gap with a longer rail span."
+    },
+    {
+      "q": "What is the cheapest way to dispose of cleared fence-line brush?",
+      "a": "Renting a wood chipper ($150 to $250/day) to mulch branches for garden beds or bundling brush for municipal yard-waste pickup is cheapest. For mixed old-fence lumber and vines, a 10-yard roll-off dumpster ($325 to $450) handles both."
+    },
+    {
+      "q": "Should I treat cut sapling stumps before building the fence?",
+      "a": "Yes. Painting fresh-cut invasive sapling stumps (like buckthorn, privet, or tree-of-heaven) immediately with a triclopyr stump killer prevents suckers from sprouting under your new fence rails."
+    }
+  ],
+  "amazonProductIds": [
+    "heavy-duty-strap-hinges-12in-black-pair",
+    "gravity-self-latching-fence-gate-latch",
+    "vinyl-fence-gate-hardware-kit-stainless"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/adding-kickboard-to-prevent-mower-damage/",
+    "/gate-grading-removal-and-add-on-costs/custom-tiered-stepped-fence-on-brick-wall/",
+    "/gate-hardware-latches-hinges-and-openers/best-double-driveway-chain-link-gate-latches/"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "cost-to-replace-one-rotted-fence-post",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/cost-to-replace-one-rotted-fence-post/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to replace a broken fence post",
+  "title": "Cost to Replace One Rotted Fence Post: DIY Steel Mender vs. Full Dig-Out",
+  "seoTitle": "Replace One Rotted Fence Post: $42 DIY Dig-Out vs Steel Mender Stake",
+  "metaDescription": "Cost to replace a broken fence post: about $42 DIY with 2 bags of 80-lb concrete, $175-$400 pro, or a steel mender stake. Price your whole fence in the calculator.",
+  "excerpt": "One rotted post does not mean a new fence. Compare the real cost of a full dig-out, a steel mender stake, and a sistered splice so you pick the repair that fits the rot.",
+  "quickAnswer": "A DIY dig-out replacement of one 4x4 post costs about $42 in materials: a $17.50 post, 2 bags of 80-lb concrete at $7.25 each, screws, and a 2x4 rail. A pro typically charges $175 to $400 per post, and a driven steel mender stake can save the dig-out when the footing is still solid.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a freshly dug 10-inch post hole beside a cedar privacy fence, a new 4x4 treated post standing plumb in the hole with a level on its face, bags of concrete mix and a digging bar nearby, soft overcast daylight, three-quarter angle, no text, no logos, no watermarks",
+    "alt": "Replacing one rotted wood fence post with a new 4x4 set plumb in a fresh hole beside concrete bags and a level"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What one post replacement really costs"
+    },
+    {
+      "type": "p",
+      "text": "A single failed post is the most common fence repair in the country, and the price spread is wide because the quoted job is not always the same job. A homeowner with a post-hole digger and a free Saturday spends about $42. A contractor who has to drive to your address, bring tools, and dig out the old footing quotes $175 to $400 for the same post, with the low end for fences where the old concrete comes out cleanly and the high end for clay, roots, or a gate post."
+    },
+    {
+      "type": "p",
+      "text": "Start with the materials, using our benchmark prices: a 4x4 post at $17.50, 80-lb concrete at $7.25 per bag, and a 2x4 rail at $6.80 if the rail end is damaged. Two bags per post is the working figure we use across the site, though a 10-inch hole 36 inches deep actually swallows about 2.3 bags once you subtract the post's own volume, so buy 3 bags if you want to finish in one pour."
+    },
+    {
+      "type": "table",
+      "caption": "Itemized DIY cost to replace one 4x4 wood post with a full dig-out",
+      "headers": ["Item", "Quantity", "Unit price", "Line cost"],
+      "rows": [
+        ["4x4 ground-contact post", "1", "$17.50", "$17.50"],
+        ["80-lb concrete", "2 bags", "$7.25", "$14.50"],
+        ["Structural screws (share of a $38 box)", "about 8%", "$38.00", "$3.00"],
+        ["2x4 replacement rail (optional)", "1", "$6.80", "$6.80"],
+        ["Gravel base, 4 inches", "0.3 cu ft", "bulk", "about $1.50"],
+        ["Total, DIY materials", "", "", "$43.30"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Round that to $42 to $45 per post. The more important cost is your time: expect 2 to 3 hours for one post, including breaking out the old concrete plug, which is the hardest part. Rent a gas auger only if you are doing more than five posts; for one, a clamshell digger and a digging bar are enough."
+    },
+    {
+      "type": "h2",
+      "text": "Three repair methods, compared"
+    },
+    {
+      "type": "table",
+      "caption": "Single-post repair options for a 6-ft wood privacy fence",
+      "headers": ["Method", "Best when", "DIY cost", "Pro cost", "Time", "Added life"],
+      "rows": [
+        ["Full dig-out and reset", "Rot extends below the soil line or the footing has broken", "$42 to $45", "$175 to $400", "2 to 3 hr", "12 to 15 years"],
+        ["Driven steel mender stake", "Footing is solid and rot is limited to a 12-inch band at grade", "Stake kit plus screws, less than a dig-out", "$100 to $200", "30 to 45 min", "5 to 10 years"],
+        ["Sistered splice (new 4x4 stub bolted alongside)", "Post rotted at grade but the upper section is sound", "$25 to $35", "$125 to $250", "1 to 1.5 hr", "5 to 8 years"],
+        ["Replace the whole panel run", "Three or more adjacent posts failing", "See calculator", "$31 to $38.50/LF", "1 to 2 days", "15 to 20 years"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Test the footing before you pick the method",
+      "text": "Push the post sideways. If the post rocks inside a solid concrete collar, the footing is fine and a steel mender stake can work. If the whole plug moves in the soil, the concrete is a tombstone with no grip and the entire thing needs to come out. Stakes cannot fix a loose footing."
+    },
+    {
+      "type": "h2",
+      "text": "Steel mender stake vs. full dig-out"
+    },
+    {
+      "type": "p",
+      "text": "A 12-gauge galvanized repair stake is driven into the ground next to the rotted post and then fastened to the post above the damaged zone. The best use is a line post on an 8-ft panel where wood has rotted at the soil line but the concrete collar is intact. It saves you from breaking out the plug, which also protects the neighboring panels from being racked while you work."
+    },
+    {
+      "type": "p",
+      "text": "The honest limits: stakes do not suit corner posts, end posts, gate posts, or any post that carries a heavy gate, because those carry lateral loads the stake was not designed for. They also cannot save a post whose rot extends more than about 12 inches above grade, since there is not enough sound wood above the damage to anchor to. Check the product's stated post fit, steel gauge, and installation type against your actual post size before buying; a stake sized for a nominal 4x4 (3.5 by 3.5 inches) will not clamp a 5x5 or a 6x6."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-step: the full dig-out"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 and inspect the line",
+          "text": "Request a free locate at least 2 business days ahead. Mark the bad post, and check the posts on both sides for lean or soft wood before you commit to one repair."
+        },
+        {
+          "name": "Support the panels and cut the rails free",
+          "text": "Clamp a 2x4 across the neighbors to hold the rails, then cut the screws or nails at the bad post. Lay a canvas drop cloth beside the hole so the spoil does not bury your lawn or flower beds."
+        },
+        {
+          "name": "Extract the old post and plug",
+          "text": "Dig around the concrete collar, pry it loose with a digging bar, and lift it out. If the plug is larger than 12 inches wide, you will want a second person for the lift."
+        },
+        {
+          "name": "Dig below frost depth",
+          "text": "Use one-third of the post's length as the minimum, and go to the local frost line if that is deeper: roughly 30 inches in the Mid-South, 42 inches in the Mid-Atlantic, and 48 inches or more in northern states. Bell the bottom slightly wider than the top."
+        },
+        {
+          "name": "Set, plumb, and pour",
+          "text": "Add 4 inches of gravel, set the post, check plumb on two adjacent faces, and brace it. Mix 2 to 3 bags of 80-lb concrete, pour to 2 inches below grade, then crown it away from the post so water sheds."
+        },
+        {
+          "name": "Reattach rails and seal the post",
+          "text": "Wait 24 hours before reloading the post. Fasten rails with structural screws, and seal the cut ends and the exposed post with a penetrating oil stain."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gear and finishing that keep the new post from rotting again"
+    },
+    {
+      "type": "p",
+      "text": "Ground-line rot is a moisture problem, not a lumber problem. The post you pull out was likely treated to ground-contact standards and still failed because water sat against it. Crown the concrete, keep mulch and soil two inches below your pickets, and never wrap the base in a collar of concrete that holds water against the wood."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Seal the above-grade length of the new post with a penetrating oil stain such as a 5-gallon natural cedar oil-based formula that covers about 125 to 150 sq ft per gallon, so one pail finishes roughly 600 to 700 sq ft of fence face.",
+        "Use heavy canvas drop cloths when you stain beside a patio, AC condenser, or garden bed; a 9-ft by 12-ft cloth covers 108 sq ft.",
+        "Wear a half-facepiece respirator with organic vapor and P95 cartridges when cutting treated lumber and when spraying oil-based stain, plus splash goggles for overhead work.",
+        "Cut ends of pressure-treated posts should get a brush coat of copper naphthenate before they go in the ground."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do not skip the 811 call for a single post",
+      "text": "Enlarging an old hole or moving a post even 12 inches can hit buried gas, irrigation, or low-voltage lines, and in most states the homeowner is liable for repair costs if you dig without a locate ticket. The call is free and takes a few minutes."
+    },
+    {
+      "type": "cta",
+      "text": "If more than one post on your line is failing, run your total linear feet through the Fence Cost Calculator and the Material & Post Takeoff Calculator to see whether a full rebuild or a repair of each post is cheaper."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long should a replacement post last in the ground?",
+      "a": "A ground-contact rated pressure-treated 4x4 set in crowned concrete below the frost line typically lasts 12 to 15 years. Failure usually comes from water ponding at the surface rather than from insects or decay deeper down. Using a post sealed at grade and keeping soil away from the pickets can add several years."
+    },
+    {
+      "q": "Can I set the new post in the same hole without more digging?",
+      "a": "Only if the old concrete came out in one piece and the hole walls are intact. Fill the bottom with 4 inches of gravel, check that the hole is at least 10 inches wide and one-third of the post length deep, and add fresh concrete. If the hole is shallower than frost depth, dig deeper; frost heave will lift a post set above the line."
+    },
+    {
+      "q": "Is a fast-setting foam pouch cheaper than concrete bags?",
+      "a": "Not by cost. A two-part foam pouch costs around $19.50 versus $14.50 for two bags of 80-lb concrete, but it sets in minutes instead of hours and needs no mixing, which helps when you are working alone. Foam works well for 4x4 line posts in narrow holes; use concrete for gate and corner posts."
+    },
+    {
+      "q": "Should I replace a gate post differently than a line post?",
+      "a": "Yes. Use a 6x6 post set at least 42 inches deep with 3 or more bags of 80-lb concrete, or a post base on an existing slab. A gate post carries the hinge load of a swinging gate, so a 4x4 with a mender stake will sag again within a season."
+    }
+  ],
+  "amazonProductIds": [
+    "canvas-drop-cloths-9x12-2pk-spraying",
+    "3m-organic-vapor-respirator-goggles-kit",
+    "ready-seal-5gal-wood-fence-stain-cedar"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/board-on-board-vs-stockade-dog-ear-fence/",
+    "/fence-material-comparisons-and-lifespan/horizontal-cedar-vs-vertical-cedar-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-spring-loaded-gate-caster-wheels/"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "4x4-posts-vs-6x6-posts-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/4x4-posts-vs-6x6-posts-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "4x4 posts vs 6x6 posts fence",
+  "title": "4x4 vs. 6x6 Wood Fence Posts: Cost Difference, Concrete & Gate Strength",
+  "seoTitle": "4x4 vs 6x6 Fence Posts: Cost, Concrete Bags & Gate Strength",
+  "metaDescription": "4x4 vs 6x6 fence posts on board-on-board cedar: 3.9x bending strength, 2 vs 4 concrete bags per hole, $/LF impact. Check your gate posts in the calculator.",
+  "excerpt": "A 6x6 post is about four times stiffer in bending than a 4x4, but it also needs a bigger hole and more concrete. This guide runs the cost, concrete bags, and gate-post math on a board-on-board cedar fence so you know where the extra money belongs.",
+  "quickAnswer": "A 4x4 post (3.5 in. actual) has about 7.2 cubic in. of section modulus versus about 27.7 for a 6x6 (5.5 in. actual), so the 6x6 is roughly 3.9 times stronger in bending and 6 times stiffer. On a 100 LF board-on-board cedar fence at $46/LF installed, using 6x6 posts everywhere adds about $430 in lumber plus 1 to 2 extra bags of concrete per hole, so most builders use 4x4 line posts and 6x6 for gates, corners, and tall runs. Never hang a drive gate from a 4x4.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic backyard post hole scene showing a 4x4 pressure-treated post and a much thicker 6x6 gate post standing braced and plumb in freshly dug holes beside a board-on-board cedar fence, bags of concrete mix nearby, low angle, bright morning natural light, no people, no text, no logos, no watermarks",
+    "alt": "A 4x4 line post and a thicker 6x6 gate post braced plumb in post holes beside a board-on-board cedar fence"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why Post Size Is a Structural Decision" },
+    { "type": "p", "text": "Every wood fence is a row of cantilevers. Wind pushes on a solid wall of pickets, the force travels into the posts, and the posts transfer it into the ground. A 4x4 can carry a standard 6-ft cedar fence in moderate wind, but a board-on-board fence has two layers of pickets, weighs about a third more, and catches more wind. Gates are worse: a gate hangs its full weight off one post and swings it every day. That is where 4x4 posts fail first." },
+    { "type": "p", "text": "Nominal sizes mislead. A 4x4 is 3.5 by 3.5 in. actual, and a 6x6 is 5.5 by 5.5 in. actual. The section modulus, which governs bending strength, is b times d squared divided by 6. For a 4x4 that is 3.5 cubed divided by 6, or about 7.15 cubic in. For a 6x6 it is 5.5 cubed divided by 6, or about 27.7 cubic in. The 6x6 is about 3.9 times stronger in bending. Stiffness, which resists sag and twist, scales with the moment of inertia: 12.5 versus 76.3 in. to the fourth, a factor of about 6." },
+    { "type": "h2", "text": "Cost per Post and per Linear Foot" },
+    { "type": "p", "text": "Our board-on-board cedar benchmark for a 6-ft fence is $25 per LF in material and $21 per LF in labor, so $46/LF installed, inside a $38-$56/LF range. At 8-ft spacing, 100 LF has 14 posts. The shared takeoff price for a 4x4 post is $17.50. A 10-ft 6x6 treated post typically runs about $48 in our planning figures, which varies by region and grade." },
+    { "type": "table", "caption": "Post and concrete cost for 100 LF of 6-ft board-on-board cedar fence, 14 posts", "headers": ["Setup", "Posts", "Hole size", "Concrete bags per post", "Posts plus concrete"], "rows": [["All 4x4 posts", "14 at $17.50 = $245", "10 in. x 30 in.", "2.5", "$245 + 35 bags at $7.25 = $499"], ["4x4 line, 6x6 at 2 gates and 2 corners (4 posts)", "10 at $17.50 + 4 at $48 = $367", "10 in. line, 12 in. x 42 in. at heavy posts", "2.5 line, 4 heavy", "$367 + 41 bags at $7.25 = $664"], ["All 6x6 posts", "14 at $48 = $672", "12 in. x 36 in.", "3", "$672 + 42 bags at $7.25 = $977"], ["Premium of all-6x6 over all-4x4", "+$427 lumber", "Bigger hole, more digging", "+0.5 bag", "+$478 total, about $4.78/LF"]] },
+    { "type": "p", "text": "The hybrid approach costs about $165 more than all 4x4, or $1.65/LF, and puts the extra strength exactly where gates and corners load the fence. Going all-6x6 raises the installed cost about 10% on a $46/LF fence. That can be worth it in a 90 mph wind zone, on a slope, or when the fence will be tall and exposed." },
+    { "type": "h2", "text": "Concrete Math for Each Hole" },
+    { "type": "p", "text": "Concrete is where hidden cost lives. A 10 in. hole 30 in. deep holds about 1.4 cubic ft. Subtract the 4x4 post volume of 0.2 cubic ft and you need about 1.2 cubic ft, or 2 bags at 0.6 cubic ft per 80-lb bag. A 12 in. hole 42 in. deep holds about 2.75 cubic ft. Subtract a 6x6 post at about 0.75 cubic ft and you need about 2 cubic ft, which is 3.4 bags, so plan on 4. Gate posts therefore cost about $29 in concrete versus $14.50 for a standard line post." },
+    { "type": "callout", "variant": "benchmark", "title": "Gate post rule of thumb", "text": "Use a 6x6 for any walk gate wider than 4 ft and for every drive gate. Set it at least 42 in. deep (or 6 in. below frost depth in cold states), with a 12 in. minimum diameter and 4 bags of 80-lb mix. Brace for 48 hours before hanging the gate." },
+    { "type": "h2", "text": "Where 4x4 Posts Still Make Sense" },
+    { "type": "p", "text": "A 4x4 is the right call for 4-ft picket fences, shadow-box sections under 6 ft, and any run protected from the wind. It is cheaper, easier to dig for, and fits standard rail brackets and post caps. A 4x4 also gives you a thinner profile, which looks better on a cedar fence where the posts are visible." },
+    { "type": "ul", "items": ["Use 4x4 line posts at 6-ft spacing instead of 8-ft if you want more stiffness without paying for 6x6.", "Reserve 6x6 for gates, corners, ends, and any post that carries a rail transition or a heavy lattice topper.", "On rocky soil where each hole costs about 25% more to dig, hybrid layouts hold costs down.", "In clay with high moisture, add 4 in. of gravel below every post for drainage.", "Always bury at least one-third of the post length, and deeper below the frost line."] },
+    { "type": "h2", "text": "Hardware That Makes the Difference" },
+    { "type": "p", "text": "On concrete patios, steps, or retaining walls where you cannot dig, a 6x6 galvanized standoff base with a 1-in. airgap keeps the wood off the slab and uses a 5/8 in. concrete anchor bolt. That is a good way to carry a gate post across a pad. If you are building with vinyl rather than wood, hollow 5x5 gate posts need an internal galvanized steel insert that runs the full 8-ft length, otherwise latches fall out of alignment within a season." },
+    { "type": "p", "text": "Already have a 4x4 that rotted at the ground line? A hammer-in 12-gauge galvanized repair stake can be driven alongside the post into the existing concrete without digging out the footing. It is a fast fix for line posts, but it is not a substitute for a larger post at a gate." },
+    { "type": "steps", "items": [{ "name": "Mark every gate and corner", "text": "These locations get 6x6 posts. Everything else starts as 4x4." }, { "name": "Dig to 1/3 of post length or frost depth", "text": "Make the hole 10 in. for 4x4 posts and 12 in. for 6x6 posts." }, { "name": "Add 4 in. of gravel", "text": "Tamp it level so water drains away from the post butt." }, { "name": "Pour concrete and crown it", "text": "Use 2 to 2.5 bags for line posts and 4 bags for heavy posts, then slope the top away from the wood." }, { "name": "Brace and wait", "text": "Hold posts plumb with two braces at 90 degrees for 24 to 48 hours." }] },
+    { "type": "cta", "text": "Use the Material & Post Takeoff Calculator to enter your post count, gate locations, and soil type and see the exact concrete bags and lumber for a 4x4, 6x6, or hybrid layout." }
+  ],
+  "faqs": [
+    { "q": "Is a 6x6 post worth it for a 6-ft privacy fence?", "a": "For line posts in low-wind areas, usually not. For gates, corners, and exposed lots with 90 mph or higher design wind, yes. A hybrid layout with 6x6 at heavy points adds about $1.65/LF and captures most of the benefit." },
+    { "q": "How much concrete does a 6x6 gate post need?", "a": "A 12 in. diameter hole 42 in. deep takes about 4 bags of 80-lb mix after you subtract the post volume. That is roughly $29 at $7.25 per bag. In frost country, make the hole 6 in. deeper than the local frost line." },
+    { "q": "Can I put 4x4 posts at 6-ft spacing instead of using 6x6s?", "a": "Yes, and it is a common compromise. Reducing the span from 8 to 6 ft cuts the wind area per post by 25%, though you add about 4 posts per 100 LF. It does not fix a drive gate, which still needs a 6x6." },
+    { "q": "Do pool-barrier gates need bigger posts?", "a": "IRC pool barrier rules require a self-closing, self-latching gate that opens outward from the pool. A sagging 4x4 gate post defeats the latch, so use a 6x6 or a steel-reinforced post and check alignment each season." }
+  ],
+  "amazonProductIds": ["heavy-duty-6x6-post-base-standoff-anchor", "vinyl-fence-post-internal-steel-insert-stiffener", "simpson-ez-mender-post-repair-plate"],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/electric-swing-opener-vs-solar-swing-opener-fence/",
+    "/fence-material-comparisons-and-lifespan/how-long-does-western-red-cedar-fence-last/",
+    "/gate-hardware-latches-hinges-and-openers/best-vehicle-exit-sensor-wands-for-gates/"
+  ]
+}

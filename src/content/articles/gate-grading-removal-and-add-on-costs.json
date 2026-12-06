@@ -1,0 +1,292 @@
+{
+  "slug": "gate-grading-removal-and-add-on-costs",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "gates, grading, tear-out & add-on costs guide",
+  "title": "Fence Gates, Yard Grading, Tear-Out & Hidden Add-On Costs: Complete US Pricing Guide",
+  "seoTitle": "Gates, Grading, Tear-Out & Add-On Fence Costs: US Multiplier Math",
+  "metaDescription": "Sloped yards add +14% to +28% labor, rocky soil adds +25%, tear-out runs $4.50/LF, and double gates add $580–$1,650. Price your yard in our calculator.",
+  "excerpt": "Uncover the hidden multipliers that inflate residential fence bids by 25% to 55%: walk and double driveway gates, racked vs. stepped slopes, clay and rock excavation, rot boards, and old fence tear-out.",
+  "quickAnswer": "Base per-linear-foot fence quotes rarely include site multipliers: walk gates add $240 to $580, double driveway gates add $620 to $1,650, racking a moderate slope adds +14% labor, stepping a steep slope adds +28% labor plus +6% material waste, rocky or caliche digging adds +25% labor (plus $35–$85/hole), and old fence tear-out averages $4.50/LF ($900 per 200 LF).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic diagonal wide shot of a stepped 6-foot Western red cedar privacy fence descending a grassy sloped US suburban backyard alongside a newly framed double driveway gate with black steel hinges, fresh earth around post footings, and hand-digging clamshell and tamping bar tools nearby, natural afternoon light, zero text or logos.",
+    "alt": "Stepped 6-foot cedar privacy fence running down a sloped backyard beside a framed double gate and post-hole digging tools"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Walk Gates, Double Driveway Gates, and Cantilever Slider Pricing"
+    },
+    {
+      "type": "p",
+      "text": "Gates are the hardest-working moving assembly on any fence line—and the #1 line item where base $/LF estimates fall short. Every gate requires oversized terminal hinge and latch posts (typically **6x6 treated timber** or **Schedule 40 2-7/8-inch steel** set 36 to 42 inches deep), welded or diagonal steel anti-sag bracing, self-closing or heavy strap hinges, and center drop-rods on double spans."
+    },
+    {
+      "type": "p",
+      "text": "Across standard US contractor bids, a 36- to 48-inch **walk gate adds $240 to $580**, while a 10- to 12-foot **double driveway swing gate adds $620 to $1,650**. When a short driveway lacks swing clearance, upgrading to a structural **cantilever rolling slider gate** (12- to 20-foot clear span on enclosed aluminum or steel track rollers) typically adds **$1,800 to $4,500+** installed before electric gate opener wiring."
+    },
+    {
+      "type": "table",
+      "caption": "Gate Add-On Pricing by Fence Material (Pro Installed vs. DIY Hardware Kit Baseline)",
+      "headers": [
+        "Fence Material",
+        "Pro Walk Gate Add-On",
+        "Pro Double Drive Gate Add-On",
+        "Primary Driver of Gate Cost"
+      ],
+      "rows": [
+        [
+          "Galvanized Chain-Link",
+          "+$240",
+          "+$620",
+          "Tubular galvanized frame, fork latch, drop-rod"
+        ],
+        [
+          "Pressure-Treated Pine Privacy",
+          "+$320",
+          "+$820",
+          "6x6 king posts, lag hinges, cane bolt"
+        ],
+        [
+          "Western Red Cedar Privacy",
+          "+$380",
+          "+$950",
+          "Steel frame insert or diagonal brace + cedar trim"
+        ],
+        [
+          "Board-on-Board Cedar Privacy",
+          "+$420",
+          "+$1,050",
+          "Extra overlap weight requires heavy strap hinges"
+        ],
+        [
+          "White Vinyl Privacy (PVC)",
+          "+$450",
+          "+$1,150",
+          "Internal aluminum stiffener posts + welded frame"
+        ],
+        [
+          "Black Aluminum Ornamental",
+          "+$460",
+          "+$1,320",
+          "Welded rackable/arched leaf + self-closing hinges"
+        ],
+        [
+          "Composite Privacy (Trex Style)",
+          "+$560",
+          "+$1,450",
+          "Heavy composite panels need steel-core gate frame"
+        ],
+        [
+          "Wrought Iron & Welded Steel",
+          "+$580",
+          "+$1,650",
+          "Shop-welded pickets, heavy barrel hinges, lockbox"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For DIY builders fabricating wood gates on site, a baseline hardware kit runs roughly **$75 for a walk gate** and **$165 for a double drive gate**, though adding a tensioned steel anti-sag truss—see our [anti-sag gate cable and turnbuckle kit guide](/gate-hardware-latches-hinges-and-openers/best-anti-sag-gate-cable-turnbuckle-kits/)—is essential on any wood gate leaf wider than 42 inches."
+    },
+    {
+      "type": "h2",
+      "text": "Sloped Yard Grading: Racking (+14%) vs. Stepping (+28%) Explained"
+    },
+    {
+      "type": "p",
+      "text": "Grade changes dictate both structural method and crew hours. On a **flat yard (0% to 4% grade)**, standard 8-foot rails run level with minimal ground gap. On a **moderate slope (5% to 12% grade)**, builders **rack** the fence—angling top and bottom rails parallel to the turf so the bottom stays tight for dogs. Racking stick-built wood or rackable aluminum adds **+14% labor** because every rail cut and picket step requires individual beveling or scribing."
+    },
+    {
+      "type": "p",
+      "text": "Once slope exceeds **12%**, rigid vinyl panels and steep wood runs must be **stepped** like stair treads. Stepping adds **+28% labor** and **+6% material cost** because downhill posts require 9- or 10-foot lengths and installers often trim triangular wedges or add rot boards beneath the steps. Review specific grade strategies in our [cost to fence a sloped or hilly yard guide](/gate-grading-removal-and-add-on-costs/cost-to-fence-a-sloped-or-hilly-yard/)."
+    },
+    {
+      "type": "table",
+      "caption": "Combined Slope & Soil Multiplier Impact on a 200-LF, 6-Ft Cedar Privacy Fence (1 Walk Gate = $380)",
+      "headers": [
+        "Site Grade & Method",
+        "Soil Condition",
+        "Materials Cost",
+        "Labor Cost",
+        "Total Installed (incl. Gate)",
+        "Effective $/LF"
+      ],
+      "rows": [
+        [
+          "Flat (0%–4% Grade)",
+          "Standard Loam (+0%)",
+          "$4,100",
+          "$3,600",
+          "$8,080",
+          "$40.40/LF"
+        ],
+        [
+          "Flat (0%–4% Grade)",
+          "Dense Clay / Roots (+12%)",
+          "$4,100",
+          "$4,032",
+          "$8,512",
+          "$42.56/LF"
+        ],
+        [
+          "Flat (0%–4% Grade)",
+          "Rock / Caliche (+25%)",
+          "$4,100",
+          "$4,500",
+          "$8,980",
+          "$44.90/LF"
+        ],
+        [
+          "Moderate Slope / Racked (+14%)",
+          "Standard Loam (+0%)",
+          "$4,100",
+          "$4,104",
+          "$8,584",
+          "$42.92/LF"
+        ],
+        [
+          "Moderate Slope / Racked (+14%)",
+          "Dense Clay / Roots (+12%)",
+          "$4,100",
+          "$4,596",
+          "$9,076",
+          "$45.38/LF"
+        ],
+        [
+          "Steep Slope / Stepped (+28%)",
+          "Standard Loam (+0%)",
+          "$4,346 (+6%)",
+          "$4,608",
+          "$9,334",
+          "$46.67/LF"
+        ],
+        [
+          "Steep Slope / Stepped (+28%)",
+          "Rock / Caliche (+25%)",
+          "$4,346 (+6%)",
+          "$5,760",
+          "$10,486",
+          "$52.43/LF"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Clay, Tree Roots, and Limestone/Caliche Excavation Multipliers"
+    },
+    {
+      "type": "p",
+      "text": "Underground obstructions turn a one-day post-dig into a three-day trench battle. Dense clay and mature perimeter tree roots raise installation labor by **+12%**, while fractured limestone, granite, or cemented desert caliche raises baseline labor by **+25%**—and contractors in Central Texas or Hill Country markets routinely tack on **$35 to $85 per hole** when an auger hits solid shelf rock and requires a pneumatic breaker."
+    },
+    {
+      "type": "p",
+      "text": "When digging around mature trees or near marked 811 utilities, powered augers risk girdling structural roots or nicking shallow conduit. Keep a **Heavy-Duty Fiberglass Clamshell Post Hole Digger** with non-conductive fiberglass handles and depth markings for precision hand-excavation inside marked tolerance zones. When hitting limestone seams or compacted caliche, use a **69-Inch Forged Steel San Angelo Digging & Concrete Tamping Bar** (17-lb forged hex shaft with chisel point and flat tamping head) to fracture rock layers, and thread an **18-Inch to 24-Inch Steel Earth Auger Shaft Extension Rod** with a heavy clevis pin onto your auger to reach 48- to 54-inch depths on stepped slopes or northern frost lines. For tree-adjacent runs, see our [building a fence over tree roots guide](/gate-grading-removal-and-add-on-costs/building-fence-over-tree-roots-without-killing-tree/)."
+    },
+    {
+      "type": "h2",
+      "text": "Old Fence Tear-Out, Concrete Slug Removal, and Landfill Disposal Costs"
+    },
+    {
+      "type": "p",
+      "text": "Demolishing and hauling away a failing fence averages **$4.50/LF** (**$900** on a 200-LF yard). That baseline covers dismantling rotted wood panels or rolling up chain-link mesh, snapping or pulling standard post footings, loading debris, and paying municipal transfer station tipping fees—covered line-by-line in our [old fence removal and disposal cost guide](/gate-grading-removal-and-add-on-costs/old-fence-removal-and-disposal-cost/)."
+    },
+    {
+      "type": "p",
+      "text": "Two conditions push tear-out above $4.50/LF: deep, intact **150-lb concrete post slugs** that must be jacked vertically out of clay, and **overgrown vines** woven through old chain-link fabric. Where the new fence can sit on the exact same property line, crews often save **$300 to $500** in extraction labor by shifting the new post layout **12 to 18 inches** sideways along the line and cutting old posts 4 inches below turf level—except at fixed corners and gate openings where old concrete must come out."
+    },
+    {
+      "type": "h2",
+      "text": "Rot Boards, Steel Post Upgrades, and Retaining Wall Tie-Ins"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners also encounter structural add-ons that rarely show up in entry-level $/LF flyers but dramatically extend fence lifespan:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**2x6 or 2x8 pressure-treated rot boards:** Mounted horizontally along the bottom to elevate cedar pickets 2 inches off damp turf and block weed-trimmer damage—typically adds **$2.00 to $3.50/LF**.",
+        "**Schedule 40 galvanized steel posts inside wood privacy:** Replacing 4x4 wood posts with 2-3/8-inch steel posts (wrapped or bracketed in cedar) eliminates ground-line rot in blackland clay—adds **$3.50 to $6.00/LF**.",
+        "**Top-cap, trim fascia, and dog-proof mow strips:** Decorative 2x6 cap rails add **$2.50 to $4.00/LF**, while poured concrete mow strips or buried dig-guard mesh beneath panels add **$4.00 to $8.00/LF**.",
+        "**Core-drilling masonry or retaining walls:** Anchoring ornamental steel or aluminum flanges directly into an existing concrete retaining wall adds **$45 to $95 per post** for diamond core drilling and epoxy anchors."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Always Put Your Gate on the Flattest 10-Foot Span",
+      "text": "Installing a swing gate across a steep grade creates an awkward wedge gap underneath—or forces the uphill edge to scrape grass mid-swing. Shifting a walk or double gate just 8 to 12 feet onto level ground avoids custom tapered gate framing and prevents premature hinge binding."
+    },
+    {
+      "type": "h2",
+      "text": "How to Audit a Contractor Bid for Grading and Add-On Surprises"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify whether slope work is racked or stepped",
+          "text": "Require the bid to state racked vs. stepped construction in writing, along with post lengths on the low side of any drop exceeding 18 inches per 8-foot bay."
+        },
+        {
+          "name": "Confirm old concrete extraction vs. abandonment",
+          "text": "Clarify if the $4.50/LF tear-out allowance includes pulling every old concrete footing or offsetting new holes around buried corner slugs."
+        },
+        {
+          "name": "Lock down rock-drilling unit rates upfront",
+          "text": "Get a fixed per-hole cap (for example, $35–$85/hole only after hitting refusal below 12 inches) so soil conditions cannot become an open-ended hourly billing charge."
+        },
+        {
+          "name": "Specify gate post size and bracing hardware",
+          "text": "Confirm 6x6 timber or 2-7/8-inch steel gate posts, diagonal steel frames, and drop-rods on double gates before signing."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for Uncapped Rock-Clause Language",
+      "text": "Contracts stating 'additional rock digging billed at time and materials' without a per-hole rate or depth trigger give crews blank-check leverage once holes are half-dug. Always negotiate a clear per-hole ceiling."
+    },
+    {
+      "type": "cta",
+      "text": "Want to see exactly how walk gates, double driveway gates, racking, stepping, rocky soil, and tear-out shift your budget? Toggle every site multiplier inside the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I rack or step my fence on a sloped backyard?",
+      "a": "Rack the fence on moderate slopes (5% to 12% grade) if you want zero bottom gaps to contain pets—stick-built wood and rackable aluminum follow the ground contour smoothly for about +14% labor. Step the fence on steep grades above 12% or when installing rigid prefabricated vinyl panels, budgeting +28% labor and +6% material for taller downhill posts."
+    },
+    {
+      "q": "How much does old fence removal and disposal cost?",
+      "a": "Professional tear-out and landfill haul-away averages $4.50 per linear foot—or $900 for a 200-foot fence. Costs rise if crews must jack out massive concrete footings at every post, clear heavy vines from chain-link, or hand-carry debris up steep stairs without trailer access."
+    },
+    {
+      "q": "Why do double driveway gates cost more than double a walk gate?",
+      "a": "A 10- to 12-foot double gate carries massive cantilever leverage on two 5- to 6-foot leaves, requiring oversized 6x6 or heavy-wall steel king posts buried 36 to 42 inches deep, welded or steel-truss frames to stop sag, heavy-duty strap hinges, and a center cane bolt/drop rod—pushing pro add-on pricing to $620–$1,650."
+    },
+    {
+      "q": "Are rot boards worth the extra $2.00 to $3.50 per linear foot?",
+      "a": "Yes on damp clay lots, irrigated lawns, or sloped yards. A ground-contact treated 2x6 rot board takes the brunt of sprinkler moisture, mulch buildup, and string trimmers so your vertical cedar pickets stay dry and last 4 to 7 years longer without bottom-edge decay."
+    }
+  ],
+  "amazonProductIds": [
+    "auger-extension-rod-18in-24in",
+    "fiskars-fiberglass-clamshell-post-hole-digger",
+    "san-angelo-69in-digging-tamping-bar"
+  ],
+  "related": [
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/old-fence-removal-and-disposal-cost/",
+    "/gate-grading-removal-and-add-on-costs/cost-to-fence-a-sloped-or-hilly-yard/",
+    "/gate-grading-removal-and-add-on-costs/building-fence-over-tree-roots-without-killing-tree/",
+    "/gate-hardware-latches-hinges-and-openers/best-anti-sag-gate-cable-turnbuckle-kits/"
+  ]
+}

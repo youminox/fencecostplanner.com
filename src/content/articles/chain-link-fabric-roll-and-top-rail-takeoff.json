@@ -1,0 +1,178 @@
+{
+  "slug": "chain-link-fabric-roll-and-top-rail-takeoff",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/chain-link-fabric-roll-and-top-rail-takeoff/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chain link fence material list calculator",
+  "title": "Chain-Link Takeoff List: Terminal Posts, Line Posts, Top Rail & Tension Bars",
+  "seoTitle": "Chain-Link Fence Material List Calculator: Rolls, Posts & Rails",
+  "metaDescription": "Build an exact chain-link fence material list: 50-ft fabric rolls, 2-3/8\" terminal posts, 1-5/8\" line posts at 10-ft O.C., and 1-3/8\" top rails. Run our tool.",
+  "excerpt": "Chain-link fencing is sold in 50-foot fabric rolls and 10.5-foot or 21-foot swaged top rails, and forgetting one terminal post or tension bar forces a second trip to the supply yard. Here is the complete US residential chain-link takeoff formula from 100 to 300 linear feet.",
+  "quickAnswer": "To build a chain-link fence material list for 100 linear feet (with two corners and one 4-ft walk gate): order two 50-ft fabric rolls (100 LF), 5 terminal posts (2-3/8\" OD for 2 ends, 2 corners, and 2 gate posts minus shared end), 9 line posts (1-5/8\" OD at 10-ft max spacing), five 21-ft swaged top rails (1-3/8\" OD = 105 LF), and 6 tension bars—one for every terminal post connection.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide view of a newly installed 4-foot galvanized chain-link residential fence framing a flat suburban yard, clearly showing 2-3/8 inch terminal corner post, 1-3/8 inch horizontal top rail, 1-5/8 inch line posts, and tight diamond wire mesh in bright afternoon sunlight, zero text or logos",
+    "alt": "Galvanized residential chain-link fence showing terminal corner post, top rail, and line posts"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 5 Core Components of Every Chain-Link Material List"
+    },
+    {
+      "type": "p",
+      "text": "Unlike wood fences where 4x4 posts handle both corners and straight runs, chain-link separates structural load into heavy 2-3/8-inch OD terminal posts (ends, corners, and gate jambs) and lighter 1-5/8-inch OD line posts spaced up to 10 feet on center. Every stretch of chain-link fabric begins and ends at a terminal post, pulled tight by a flat steel tension bar."
+    },
+    {
+      "type": "p",
+      "text": "Residential chain-link fabric comes in standard 50-foot rolls (and occasionally 25-foot rolls) in 4-foot, 5-foot, or 6-foot heights, typically 11.5-gauge for budget yards or heavier 9-gauge for dogs and pool enclosures. Because rolls weave together seamlessly with a single corkscrew wire strand, you never waste offcuts—just uncoil the next roll and weave the ends together."
+    },
+    {
+      "type": "table",
+      "caption": "Complete Chain-Link Material Takeoff (100 LF, 200 LF & 300 LF with 2 Corners + 1 Walk Gate)",
+      "headers": [
+        "Material Item",
+        "100 LF Run",
+        "200 LF Run",
+        "300 LF Run",
+        "Sizing / Spec Rule"
+      ],
+      "rows": [
+        [
+          "50-Ft Fabric Rolls",
+          "2 rolls (100 LF)",
+          "4 rolls (200 LF)",
+          "6 rolls (300 LF)",
+          "Subtract gate width if tight"
+        ],
+        [
+          "2-3/8\" Terminal Posts",
+          "6 posts",
+          "6 posts",
+          "6 posts",
+          "2 ends + 2 corners + 2 gate jambs"
+        ],
+        [
+          "1-5/8\" Line Posts (10-ft O.C.)",
+          "8–9 posts",
+          "18–19 posts",
+          "28–29 posts",
+          "1 per 10 ft between terminals"
+        ],
+        [
+          "1-3/8\" Top Rail (21-ft swaged)",
+          "5 lengths (105 LF)",
+          "10 lengths (210 LF)",
+          "15 lengths (315 LF)",
+          "Divide net LF by 21, round up"
+        ],
+        [
+          "Flat Tension Bars",
+          "8 bars",
+          "8 bars",
+          "8 bars",
+          "1/end, 1/gate post, 2/corner"
+        ],
+        [
+          "80-lb Concrete Bags ($7.25)",
+          "24–28 bags",
+          "44–48 bags",
+          "64–68 bags",
+          "2/terminal, 1.5/line post"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Top Rail Math: 10.5-Ft Sleeved vs. 21-Ft Swaged Lengths"
+    },
+    {
+      "type": "p",
+      "text": "Big-box home centers stock 10.5-foot swaged top rails (1-3/8\" OD) for easy pickup-truck transport, while commercial fence supply yards stock 21-foot swaged lengths that cut joint sleeves in half. Divide your total linear footage (minus gate opening width) by 21 (or 10.5) and round up. If you buy non-swaged plain-end rails, add one 1-3/8-inch rail sleeve coupling per joint."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "IRC Swimming Pool Code for Chain-Link Mesh",
+      "text": "If your chain-link fence encloses a residential pool, standard 2-inch or 2-1/4-inch diamond mesh fails IRC barrier codes unless fitted with privacy slats or upgraded to 1-1/4-inch mini-mesh (which prevents child footholds)."
+    },
+    {
+      "type": "h2",
+      "text": "Post Lengths, Concrete Footings, and Driving Line Posts"
+    },
+    {
+      "type": "p",
+      "text": "Order terminal posts 24 to 36 inches taller than your fabric height (e.g., 6-ft or 7-ft posts for a 4-ft fence; 8-ft or 9-ft posts for a 6-ft fence). Terminal posts always get set in full 10-inch concrete footings (2 bags of 80-lb concrete = $14.50/post) because they carry the entire stretch tension of the fabric. On acreage or long straight runs, 1-5/8-inch or 2-inch line posts can be driven 24–30 inches deep with a gas pile driver—skipping concrete on intermediate line posts—or extracted cleanly during tear-out ($4.50/LF benchmark) with a lever puller jack."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Gas-Powered Handheld T-Post & Round Pipe Pile Driver (32cc–52cc): Percussive 2-stroke driver with 45mm–80mm adapter sleeves built to drive 150+ line posts per day.",
+        "Heavy-Duty Lever-Action Fence Post & Concrete Slug Puller Jack: Mechanical chain-and-lever jack rated up to 3,000 lbs for pulling old posts and concrete balls.",
+        "SDS-Max Clay Spade Chisel Bit: Forged 4.5\" x 17\" alloy steel spade for breaking hardpan clay and caliche when digging terminal post footings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Chain-Link Takeoff & Layout Sequence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Count every terminal post first",
+          "text": "Mark every end, corner, slope-break, and gate jamb on a yard sketch; each needs a 2-3/8\" post, dome cap, and full concrete footing."
+        },
+        {
+          "name": "Divide straight runs by 10 feet max",
+          "text": "Measure between terminal posts and space 1-5/8\" line posts evenly at 8 to 10 feet on center (never exceed 10 feet)."
+        },
+        {
+          "name": "Add rail ends and loop caps",
+          "text": "Order one loop cap per line post, one dome cap per terminal post, and one rail end + brace band for every top rail termination."
+        },
+        {
+          "name": "Budget 80-lb concrete bags",
+          "text": "Count 2 bags per terminal post and 1.5 bags per concrete-set line post, plus a 10% buffer for flared holes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your yard perimeter and gate count in our Material & Post Takeoff Calculator to generate a complete chain-link fabric, post, rail, and concrete order."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far apart should chain-link line posts be spaced?",
+      "a": "Space 1-5/8-inch line posts a maximum of 10 feet on center. Tightening spacing to 8 feet on center adds rigidity for 6-foot tall fences or yards with large dogs."
+    },
+    {
+      "q": "How many tension bars do I need for a chain-link fence?",
+      "a": "You need 1 tension bar at each end post, 1 at each gate post, and 2 at each corner post (unless you wrap the fabric continuously around the corner, though cutting and using 2 bars pulls tighter)."
+    },
+    {
+      "q": "Should I buy 11.5-gauge or 9-gauge chain-link fabric?",
+      "a": "11.5-gauge is standard for budget residential yards, while heavier 9-gauge wire is roughly 40% thicker and strongly recommended for large dogs, 6-foot heights, or commercial durability."
+    },
+    {
+      "q": "Can I drive chain-link line posts instead of pouring concrete?",
+      "a": "Yes, in firm loam or clay soil, 1-5/8-inch or 2-inch galvanized line posts can be driven 24–30 inches with a pipe driver. Always set 2-3/8-inch terminal, corner, and gate posts in concrete."
+    }
+  ],
+  "amazonProductIds": [
+    "gas-powered-t-post-pile-driver",
+    "lever-action-fence-post-puller-jack",
+    "cordless-sds-max-rotary-hammer-clay-spade"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-deep-for-8ft-fence-posts/",
+    "/fence-post-concrete-and-takeoff-math/how-many-bags-of-concrete-per-fence-post/",
+    "/gate-hardware-latches-hinges-and-openers/best-vehicle-exit-sensor-wands-for-gates/"
+  ]
+}

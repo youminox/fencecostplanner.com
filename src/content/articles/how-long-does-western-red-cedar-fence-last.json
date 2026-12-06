@@ -1,0 +1,75 @@
+{
+  "slug": "how-long-does-western-red-cedar-fence-last",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/how-long-does-western-red-cedar-fence-last/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long does a cedar fence last",
+  "title": "How Long Does a Western Red Cedar Fence Last With & Without Sealing?",
+  "seoTitle": "How Long Does a Cedar Fence Last? Sealed vs Unsealed 20-Yr Math",
+  "metaDescription": "A western red cedar fence lasts about 20 years sealed and 12-15 unsealed at $32-$48/LF installed. See the sealing cost and 20-year math, then use the calculator.",
+  "excerpt": "Cedar can reach 20 years, but only with sealed pickets and rot-proof posts. This guide gives you the 20-year cost per linear foot, the stain coverage math and the safety gear for spraying oil finishes.",
+  "quickAnswer": "A western red cedar privacy fence lasts about 20 years when sealed every 3 years at roughly $2.75/LF, and 12 to 15 years when left to gray. Installed cost is $32 to $48/LF, with a 6-ft run at about $38.50/LF or $3,850 per 100 LF. Over 20 years a sealed cedar fence costs about $5,500 per 100 LF, or $275 per year, and cedar pickets on treated posts outlast cedar posts in the ground.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon shot of a six-foot western red cedar privacy fence in a US backyard, half freshly stained warm honey brown and half weathered silver-gray, wide-angle low camera angle, a wet-edge brush and cedar boards visible, no text, no logos, no watermarks",
+    "alt": "Western red cedar privacy fence with one half freshly stained honey brown and the other weathered silver-gray"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Cedar's Real Lifespan: Heartwood, Not Marketing" },
+    { "type": "p", "text": "Western red cedar contains natural thujaplicins and other extractives that resist fungi and insects, and that is why a cedar privacy fence is planned at 20 years, five years longer than treated pine. But the extractives live in the heartwood. Sapwood boards, usually the pale streaks at the edge of cheaper grades, rot nearly as fast as untreated pine. Clear and select tight-knot grades have mostly heartwood and perform best, while common grades with sapwood and large knots fail earlier, particularly at the bottom pickets." },
+    { "type": "p", "text": "Cedar also loses its protective extractives near the surface as UV and rain wash them out. Unsealed pickets turn silver-gray in 6 to 12 months. That graying is cosmetic at first, but in a wet climate it leads to surface checking, algae and cupping. An unsealed cedar fence in the Southeast or Northwest often needs replacement in 12 to 15 years, while the same fence sealed on a 3-year schedule can reach 20 and sometimes 25 years." },
+    { "type": "h2", "text": "Cost Math: Installed Price and 20-Year Total" },
+    { "type": "p", "text": "A 6-ft cedar privacy fence runs about $20.50/LF in materials and $18.00/LF in labor, or $38.50/LF installed, within the typical $32 to $48/LF range. A 4-ft version is $29/LF and an 8-ft version is $51/LF. A walk gate adds about $380 and a double drive gate about $950. For 100 LF of 6-ft cedar, installed cost is $3,850." },
+    { "type": "p", "text": "Sealing every 3 years costs about $2.75/LF, or $275 per 100 LF. Rough-sawn cedar takes about 125 to 150 sq ft per gallon, so a 100-LF, 6-ft fence with 1,200 sq ft of two-sided surface needs 8 to 10 gallons, or about two 5-gallon pails." },
+    { "type": "table", "caption": "20-year cost for 100 LF of 6-ft western red cedar privacy", "headers": ["Scenario", "Install", "Sealing", "Replacement", "20-year total", "Per year"], "rows": [
+      ["Sealed every 3 years (years 3-18)", "$3,850", "6 x $275 = $1,650", "None", "$5,500", "$275"],
+      ["Never sealed, replaced at year 13", "$3,850", "$0", "$3,850 + $450 tear-out", "$8,150", "$408"],
+      ["Sealed every 3 years, pine posts swapped at 15", "$3,850", "$1,650", "$14 posts x $17.50 = $245 + labor", "About $5,900", "$295"],
+      ["Treated pine, stained, 15-year life", "$3,100", "$1,300", "$3,550 at year 15", "$7,950", "$398"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Why cedar can beat pine over 20 years", "text": "Cedar costs $7.50/LF more upfront than pine at 6 ft, which is $750 per 100 LF. But a sealed cedar fence skips a $3,550 replacement cycle inside 20 years, so it saves about $2,450 in this model." },
+    { "type": "h2", "text": "Posts: The Hidden Weak Point" },
+    { "type": "p", "text": "Most cedar fences are only cedar from the rails up. Installers set pressure-treated 4x4 posts in concrete because cedar posts at ground contact fail faster than UC4A treated pine posts. That is the right call, but it means your 20-year fence is only as good as the treated post. Use two 80-lb bags per hole, about $14.50 per post, with 8-ft spacing, and dig to 36 inches or the frost line. Brush copper naphthenate on every cut end. A cedar picket that touches soil or mulch rots from the bottom up, so keep a 2-inch gap above grade and avoid sprinklers hitting the base." },
+    { "type": "p", "text": "In high-wind regions a 6-ft cedar privacy fence carries a rated 75 mph wind exposure on standard posts. On exposed lots add a third rail, use 6x6 corner and gate posts, and never skimp on concrete." },
+    { "type": "h2", "text": "Sealing Cedar the Right Way" },
+    { "type": "ul", "items": [
+      "Let new cedar weather for 2 to 4 weeks, since it needs surface moisture to drop below about 15 percent before oil penetrates evenly.",
+      "Use a penetrating oil stain at 125 to 150 sq ft per gallon on rough-sawn boards, applied with a sprayer and back-brushed into the grain.",
+      "Mask and protect surroundings: lay 9-ft by 12-ft canvas drop cloths and cardboard shields over patio concrete, AC units and flower beds before spraying.",
+      "Wear a half-facepiece respirator with organic-vapor cartridges and splash goggles when spraying oil stain, since the mist and cedar dust are real respiratory irritants.",
+      "Recoat every 3 years, or when water stops beading on the surface."
+    ] },
+    { "type": "p", "text": "A self-leveling paraffinic oil finish needs no primer and does not require back-brushing as much as film-forming stains, and it leaves no lap marks on dry cedar. The tradeoff is that oil finishes need reapplication rather than stripping, which makes year-three maintenance a 2-day job on 100 LF, not a weekend of sanding." },
+    { "type": "h2", "text": "Climate Adjustments" },
+    { "type": "p", "text": "In arid regions such as Colorado and Arizona, sealed cedar reaches 20 to 25 years, but UV exposure is intense, so go to every-2-years recoat on the south face. In the humid Southeast, expect 15 to 18 years and fight algae with a cleaner every spring. In freeze-thaw zones, check for heaved posts each April." },
+    { "type": "steps", "items": [
+      { "name": "Choose grade and posts", "text": "Specify select tight-knot or clear cedar pickets on UC4A treated posts and a treated bottom rail." },
+      { "name": "Set posts in concrete", "text": "Auger 36 inches or to frost depth, add 4 inches of gravel, and pour two 80-lb bags per post." },
+      { "name": "Seal cuts and let it weather", "text": "Brush cut ends, then wait 2 to 4 weeks before the first coat." },
+      { "name": "Spray and back-brush", "text": "Apply oil stain at about 150 sq ft per gallon with proper PPE and drop cloths in place." },
+      { "name": "Recoat every 3 years", "text": "Budget about $275 per 100 LF and inspect the bottom 6 inches of pickets for softness each spring." }
+    ] },
+    { "type": "cta", "text": "Use the 20-Year Lifespan Calculator to model sealed versus unsealed cedar for your exact footage, then check your total in the Fence Cost Calculator." }
+  ],
+  "faqs": [
+    { "q": "How long does a cedar fence last if I never seal it?", "a": "Typically 12 to 15 years, depending on climate and grade. Unsealed cedar grays in 6 to 12 months, then checks and develops algae. In a dry climate it may reach 15 to 18 years; in a humid one, closer to 10 to 12." },
+    { "q": "How often should I seal a western red cedar fence?", "a": "About every 3 years with a penetrating oil stain, or every 2 years on a south-facing sun-baked face. Recoat when water no longer beads. Budget roughly $2.75/LF, or about $275 per 100 LF." },
+    { "q": "Should I use cedar posts or treated posts with a cedar fence?", "a": "Use UC4A pressure-treated 4x4 posts set in two 80-lb bags of concrete. Cedar posts in ground contact generally rot sooner unless they are all heartwood. Pair treated posts with cedar rails and pickets and use copper naphthenate on cuts." },
+    { "q": "How many gallons of stain does a cedar fence need?", "a": "At 125 to 150 sq ft per gallon on rough-sawn cedar, a 100-LF, 6-ft fence with two faces (1,200 sq ft) takes 8 to 10 gallons, which is about two 5-gallon pails. Smooth boards can cover farther, so check the product label." }
+  ],
+  "amazonProductIds": [
+    "canvas-drop-cloths-9x12-2pk-spraying",
+    "3m-organic-vapor-respirator-goggles-kit",
+    "ready-seal-5gal-wood-fence-stain-cedar"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/western-red-cedar-grades-select-tight-knot/",
+    "/fence-material-comparisons-and-lifespan/fire-resistant-fence-materials-wui-zones/",
+    "/gate-hardware-latches-hinges-and-openers/best-split-rail-wooden-gate-hardware-kits/"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "currency": "USD",
+  "slopeFactors": {
+    "flat": {
+      "label": "Flat Yard (0%\u20134% Grade)",
+      "multiplier": 1.0,
+      "extraPct": 0
+    },
+    "moderate": {
+      "label": "Moderate Slope / Racked (+14%)",
+      "multiplier": 1.14,
+      "extraPct": 14
+    },
+    "steep": {
+      "label": "Steep Slope / Stepped Panels (+28%)",
+      "multiplier": 1.28,
+      "extraPct": 28
+    }
+  },
+  "soilFactors": {
+    "loam": {
+      "label": "Standard Loam / Dirt",
+      "multiplier": 1.0,
+      "extraPct": 0
+    },
+    "clay": {
+      "label": "Dense Clay / Tree Roots (+12%)",
+      "multiplier": 1.12,
+      "extraPct": 12
+    },
+    "rock": {
+      "label": "Rocky / Limestone / Caliche (+25%)",
+      "multiplier": 1.25,
+      "extraPct": 25
+    }
+  },
+  "addOns": {
+    "tearOutPerLf": 4.5,
+    "permitAllowance": 125,
+    "surveyAllowance": 650,
+    "walkGateHardwareKit": 75,
+    "driveGateHardwareKit": 165
+  },
+  "takeoffConstants": {
+    "picketWidthInches": 5.5,
+    "boardOnBoardOverlapInches": 1.5,
+    "stainSqFtPerGallon": 150,
+    "concrete80lbPriceUsd": 7.25,
+    "postFoamPouchPriceUsd": 19.5,
+    "post4x4PriceUsd": 17.5,
+    "rail2x4PriceUsd": 6.8,
+    "cedarPicketPriceUsd": 3.45,
+    "screwBoxPriceUsd": 38.0
+  }
+}

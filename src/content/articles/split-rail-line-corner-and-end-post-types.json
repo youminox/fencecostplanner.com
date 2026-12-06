@@ -1,0 +1,182 @@
+{
+  "slug": "split-rail-line-corner-and-end-post-types",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/split-rail-line-corner-and-end-post-types/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "split rail fence post holes mortise",
+  "title": "Split-Rail Takeoff: Counting 1-Way End, 2-Way Line & 90° Corner Posts",
+  "seoTitle": "Split Rail Fence Post Holes Mortise: 1-Way End, 2-Way Line & Corner Math",
+  "metaDescription": "Master split rail fence post holes mortise takeoffs: count 1-way end, 2-way line, and 90-degree corner posts for 10-ft or 11-ft rails plus concrete.",
+  "excerpt": "Split-rail fences use mortised posts with factory-bored pockets—meaning every end, straight line, and 90-degree corner requires a different post configuration. This takeoff guide shows how to count rail bays, mortised post types, and welded-wire pet mesh.",
+  "quickAnswer": "A split-rail takeoff divides each straight run by your rail span (typically 10 feet for 11-ft cedar/locust rails or 8 feet for vinyl split rail) to count bays, then assigns 1-way mortised end posts at terminations, 2-way straight mortised line posts between bays, and 90-degree corner posts at turns. Set end and corner posts in 1 to 2 bags of 80-lb concrete ($7.25/bag), while line posts are commonly tamped in crushed stone or soil.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter angle photograph of a rustic 3-rail western red cedar split-rail fence meeting at a 90-degree mortised corner post along a grassy US suburban acreage border, morning sunlight highlighting natural wood grain and mortise pockets, zero text or logos",
+    "alt": "Three-rail cedar split-rail fence meeting at a 90-degree mortised corner post"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Mortised Split-Rail Post Pockets Work"
+    },
+    {
+      "type": "p",
+      "text": "Traditional wood split-rail fences (western red cedar or black locust) and ranch-style vinyl split-rail fences do not use nails or brackets to hold horizontal rails. Instead, each post is factory-mortised with 2 or 3 rectangular or diamond-shaped pockets that receive the tapered ends of the rails."
+    },
+    {
+      "type": "p",
+      "text": "Because rails overlap inside a line post—or dead-end inside an end or corner post—you cannot substitute one post type for another without chiseling new mortises by hand. And pay close attention to rail length vs. post spacing: standard 11-foot wood split rails overlap inside the mortise, yielding roughly 10-foot center-to-center post spacing (whereas 10-foot rails yield 9-foot spacing, and vinyl split rails typically span 8 feet)."
+    },
+    {
+      "type": "h2",
+      "text": "200-LF 3-Rail Split-Rail Fence Takeoff (2 Corners, 2 Ends, 10-Ft Bays)"
+    },
+    {
+      "type": "p",
+      "text": "Suppose you are enclosing a 200-linear-foot U-shaped front or side yard (two 50-foot returns and one 100-foot front line, with no gates) using a 3-rail cedar split-rail system with 11-foot rails set at 10 feet on center."
+    },
+    {
+      "type": "table",
+      "caption": "200-LF 3-Rail Cedar Split-Rail Takeoff (10-Ft Post Spacing, 2 Corners, 2 Ends)",
+      "headers": [
+        "Takeoff Item",
+        "Quantity",
+        "Counting Rule",
+        "Estimator Notes"
+      ],
+      "rows": [
+        [
+          "11-Ft Tapered Split Rails",
+          "60 Rails",
+          "20 bays x 3 rails/bay = 60 rails",
+          "Order 2–3 extra for splits/knots"
+        ],
+        [
+          "1-Way Mortised End Posts",
+          "2 Posts",
+          "1 at each open termination",
+          "Pockets cut on 1 side only"
+        ],
+        [
+          "90-Deg Mortised Corner Posts",
+          "2 Posts",
+          "1 at each 90-degree turn",
+          "Adjacent faces mortised at 90°"
+        ],
+        [
+          "2-Way Mortised Line Posts",
+          "17 Posts",
+          "(4 on 50' + 9 on 100' + 4 on 50')",
+          "Through-mortised straight line"
+        ],
+        [
+          "Total Posts",
+          "21 Posts",
+          "20 bays + 1 = 21 posts total",
+          "Standard 6.5'–7' posts (24\"–30\" deep)"
+        ],
+        [
+          "80-lb Concrete Bags ($7.25/bag)",
+          "8 Bags ($58)",
+          "2 bags x 4 corner/end posts",
+          "Tamp line posts in #57 stone/soil"
+        ],
+        [
+          "Optional: 48\" Welded Wire Pet Mesh",
+          "200 LF (2x 100' rolls)",
+          "Staple inside rails with 1.5\" staples",
+          "Essential if keeping dogs inside"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Post Configuration Rules & Odd-Angle Turns"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "End Posts (1-Way): Mortised 3 to 4 inches deep on one face only. Used where a run stops at a driveway, house, or gate opening.",
+        "Line Posts (2-Way): Through-mortised from front to back so two tapered rail ends overlap side-by-side inside the center of the post.",
+        "Corner Posts (90-Degree): Mortised on two adjacent faces, often staggered vertically by 1 to 2 inches so intersecting rail ends do not collide inside the post core.",
+        "Obtuse or 45-degree turns: You cannot bend a standard 2-way line post more than 10 degrees without splitting the mortise cheeks. For 30-to-60-degree bends, set two 1-way end posts side-by-side (a 'double-end' corner) or order custom-mortised angle posts."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Do Split-Rail Line Posts Need Concrete?",
+      "text": "Most rural and suburban builders set only end, corner, and gate posts in concrete (2 bags of 80-lb concrete per hole) while tamping straight line posts in compacted native soil or #57 crushed gravel. Because split-rail fences have almost zero wind load, gravel-tamped line posts drain faster and last years longer than concrete-encased cedar."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Split-Rail Assembly (Why You Assemble as You Dig)"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mark 10-Foot Centers With a Rail Laydown",
+          "text": "Never dig all 21 holes before setting a single post. Because split rails vary slightly in length and taper, lay your first 11-foot rail on the ground to mark the exact center of the next hole."
+        },
+        {
+          "name": "Bore 8-Inch Holes 24 to 30 Inches Deep",
+          "text": "Dig 24 to 30 inches deep (or to frost depth in northern zones) using an 8-inch auger bit. Leave the hole slightly loose until the rails are inserted."
+        },
+        {
+          "name": "Insert All 3 Rails Before Backfilling Each Post",
+          "text": "Slide the tapered ends of the bottom, middle, and top rails into the mortises of the previous post, then slip the next post onto the opposite rail ends before tamping gravel or pouring concrete."
+        },
+        {
+          "name": "Trim Odd End Bays and Staple Optional Pet Mesh",
+          "text": "Cut the final bay's rails to length with a circular saw and taper the cut ends with a hatchet or oscillating tool to fit the final 1-way end post. If adding 14-gauge black welded wire for dogs, staple it to the inside face of the posts and rails."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best Earth Augers for 20+ Split-Rail Post Holes"
+    },
+    {
+      "type": "p",
+      "text": "Because split-rail fences often span 200 to 600+ linear feet across larger lots, hand-digging 25 to 60 holes wears out a crew fast. For quiet suburban backyards with 15 to 40 holes, a brushless cordless 8-inch earth auger with an anti-kickback clutch handles loam cleanly; for 30 to 60+ holes in compacted clay, a 52cc–63cc gas auger powers through quickly; and for deep northern frost-line corners, a two-person gas auger keeps 10-inch holes plumb."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to count every post, rail, and bag of concrete for your property? Run your linear feet and corner count in our Material & Post Takeoff Calculator or price total costs in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How far apart are split-rail fence posts spaced?",
+      "a": "Most wood split-rail fences using 11-foot rails are spaced 10 feet center-to-center (accounting for 6 inches of rail overlap inside each mortised post). Vinyl split-rail systems typically use 8-foot spacing."
+    },
+    {
+      "q": "2-rail vs. 3-rail split-rail: which should I choose?",
+      "a": "2-rail fences (roughly 36 to 40 inches tall) are purely decorative property borders, while 3-rail fences (48 inches tall) meet typical residential containment heights when paired with 48-inch black welded-wire pet mesh."
+    },
+    {
+      "q": "Can I build a split-rail fence on a sloped yard?",
+      "a": "Yes. Mortise pockets naturally allow 10 to 15 degrees of vertical play, letting rails follow gentle slopes smoothly. On steeper hills, trim the top edge of the tapered rail end slightly so it angles cleanly inside the pocket."
+    },
+    {
+      "q": "How long do cedar vs. black locust split-rail posts last?",
+      "a": "Western red cedar split-rail posts typically last 15 to 20 years when set in well-drained gravel or sloped concrete collars, while dense black locust posts regularly last 25 to 35+ years in ground contact."
+    }
+  ],
+  "amazonProductIds": [
+    "ego-40v-60v-cordless-earth-auger-8in",
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/board-on-board-picket-overlap-takeoff-math/",
+    "/fence-post-concrete-and-takeoff-math/horizontal-fence-board-takeoff-1x6-vs-1x4/",
+    "/gate-hardware-latches-hinges-and-openers/best-heavy-t-hinges-8in-10in-black-steel/"
+  ]
+}

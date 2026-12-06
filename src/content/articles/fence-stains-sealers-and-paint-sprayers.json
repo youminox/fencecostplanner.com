@@ -1,0 +1,234 @@
+{
+  "slug": "fence-stains-sealers-and-paint-sprayers",
+  "pillar": "fence-stains-sealers-and-paint-sprayers",
+  "path": "/fence-stains-sealers-and-paint-sprayers/",
+  "isPillar": true,
+  "isTransactional": true,
+  "primaryKeyword": "fence stains, sealers & paint sprayers guide",
+  "title": "Fence Stains, Sealers & Paint Sprayers: Complete US Pricing, Math & Planning Hub",
+  "seoTitle": "Fence Stains, Sealers & Sprayers: Gallon Math & 20-Year Costs",
+  "metaDescription": "Calculate stain gallons at 150 sq ft/gal, compare penetrating oils vs. acrylics, HVLP vs. airless vs. Viton sprayers, and model 20-year cedar maintenance.",
+  "excerpt": "Calculate exact stain gallonage for 160-LF and 200-LF wood fences, compare deep-penetrating oil stains against acrylic sealers, and choose between Viton pump sprayers, HVLP rigs, and airless paint sprayers. Protect Western Red Cedar, pine, and redwood while controlling 20-year upkeep.",
+  "quickAnswer": "At our standard takeoff coverage of 150 sq ft per gallon, staining both sides of a 6-foot wood fence (12 sq ft/LF plus ~10% for rails and posts) requires 13 to 14 gallons for 160 LF and 16 to 18 gallons for 200 LF. Re-sealing cedar every 3 years averages $2.75/LF per cycle (~$2,640 over 20 years on a 160-LF yard), making prep with an oxygenated wood brightener, a 2,000–2,300 PSI electric pressure washer, and a Viton pump or airless sprayer essential for long-term ROI.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-angle shot of a US homeowner applying warm cedar penetrating oil wood stain onto a 6-foot vertical cedar backyard fence using a brass fan nozzle pump sprayer with canvas drop cloths protecting lawn grass underneath, crisp late afternoon sunlight highlighting fresh wood grain contrast, zero text or logos or watermarks",
+    "alt": "Applying warm penetrating oil stain to a 6-foot cedar privacy fence over canvas drop cloths"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Stain Gallon Takeoff Math for 160-LF & 200-LF Fences"
+    },
+    {
+      "type": "p",
+      "text": "Most DIY homeowners underestimate stain volume by 30% to 50% because rough-sawn fence pickets drink far more product than planed interior trim. Every linear foot of a **6-foot privacy fence covers 6 sq ft per side—or 12 sq ft per linear foot for both sides**, rising to roughly **13.2 sq ft/LF** once you include 2x4 rails, 4x4 posts, and board-on-board picket overlaps. Using our estimator baseline of **150 sq ft per gallon**, dry rough-sawn Western Red Cedar easily drinks **13 to 14 gallons on a 160-LF yard** and **16 to 18 gallons on a 200-LF yard** when sealing inside and out."
+    },
+    {
+      "type": "table",
+      "caption": "US Fence Stain Coverage, Gallon Takeoffs & 20-Year Maintenance Benchmarks",
+      "headers": [
+        "Stain or Coating Chemistry",
+        "Real Coverage Rate",
+        "Gallons (160 LF, Both Sides)",
+        "Gallons (200 LF, Both Sides)",
+        "Recoat Cycle & Peeling Risk"
+      ],
+      "rows": [
+        [
+          "Deep-Penetrating Oil Stain (Rough Cedar/Pine)",
+          "125–150 sq ft/gal",
+          "14–16 gal (3x 5-gal pails)",
+          "18–21 gal (4x 5-gal pails)",
+          "Every 3 yrs; zero peeling or sanding needed"
+        ],
+        [
+          "Semi-Transparent Waterproofing Resin",
+          "150–250 sq ft/gal",
+          "9–14 gal (2–3x 5-gal pails)",
+          "11–17 gal (3–4x 5-gal pails)",
+          "Every 2–3 yrs; rain-ready in 24 hrs"
+        ],
+        [
+          "100% Acrylic Solid-Color Stain",
+          "250–350 sq ft/gal",
+          "6–9 gal (2x 5-gal pails)",
+          "8–11 gal (2–3x 5-gal pails)",
+          "Every 4–6 yrs; film-forming, can peel on damp wood"
+        ],
+        [
+          "Copper Naphthenate End-Cut Preservative",
+          "100–150 sq ft/gal",
+          "1–2 qt (cuts & post tops)",
+          "1 gal (cuts & post tops)",
+          "One-time brush coat on all field cuts & post bottoms"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "20-Year Maintenance Math: Wood Upkeep vs. Vinyl & Metal"
+    },
+    {
+      "type": "p",
+      "text": "Staining isn't just cosmetic—it directly shapes your 20-year total cost of ownership. In our US material lifecycle data, **Western Red Cedar** (installed at **$32–$48/LF**, **20-year lifespan**) needs re-sealing every **3 years at roughly $2.75/LF**—totaling **$440 per cycle or ~$2,640 over 20 years** on a 160-LF backyard across six maintenance cycles. **Pressure-treated pine** runs **$2.60/LF every 3 years** (15-year lifespan), **California redwood** runs **$2.90/LF** (22-year lifespan), and **board-on-board cedar** runs **$3.20/LF** because extra picket edges soak up more oil."
+    },
+    {
+      "type": "p",
+      "text": "Compare that to **white vinyl PVC** (**$0.40/LF** every 10 years for simple washdowns) or **black ornamental aluminum** (**$0.30/LF** every 12 years), while **wrought iron** requires **$1.75/LF every 5 years** for rust-inhibitive enamel touch-ups. Skipping wood sealer stretches a few hundred dollars of savings today into warped pickets and premature replacement in year 9 instead of year 20."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Cost Benchmark: Buy 5-Gallon Pails & Save 15%–25% Over Single Gallons",
+      "text": "On any fence above 100 LF (both sides), buying **5-gallon pails** instead of individual 1-gallon jugs trims material costs by roughly 15% to 25% and keeps tint tone uniform across long runs—just stir thoroughly from bottom to top before filling your sprayer."
+    },
+    {
+      "type": "h2",
+      "text": "Penetrating Oils vs. Waterproofing Sealers vs. Acrylics"
+    },
+    {
+      "type": "p",
+      "text": "Choosing the wrong stain chemistry creates peeling headaches down the road. Select your coating around wood age, sun exposure, and whether you want visible grain or solid HOA color:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Deep-Penetrating Paraffinic Oil Stains (Best for Cedar, Redwood & Pine):** Soak straight into wood fibers with zero surface film, meaning they never blister, crack, or require stripping before recoats—and non-filming formulas apply evenly without frantic back-brushing lap marks.",
+        "**Semi-Transparent UV Waterproofing Sealants (Best for Balanced Color + Grain):** Combine water-repelling resins with iron-oxide UV pigments to slow graying in high-UV states like Texas, California, and Arizona.",
+        "**100% Acrylic Solid-Color Stains (Best for Weathered Mixed-Lumber Repairs):** Hide mismatched replacement pickets and dark gray weathering under an opaque, breathable coat—just avoid applying over damp, unseasoned pressure-treated pine.",
+        "**Copper Naphthenate End-Cut Preservative (Mandatory on Field Cuts):** Brush onto every trimmed rail end, picket bottom near soil, and post top to stop ground-contact rot."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wood Prep: Pressure Washers & Oxygenated Brighteners"
+    },
+    {
+      "type": "p",
+      "text": "Stain longevity is 70% preparation. Brand-new **pressure-treated pine** arrives saturated with kiln-and-chemical moisture; wait **4 to 12 weeks** until a flicked drop of water absorbs into the wood within 60 seconds instead of beading up. Fresh kiln-dried Western Red Cedar often has hard **mill glaze** that blocks oil absorption, while older fences carry gray UV dead fibers and green algae."
+    },
+    {
+      "type": "p",
+      "text": "Skip harsh chlorine bleach—which strips natural lignin and corrodes galvanized nails—and wash with a **sodium percarbonate oxygenated wood cleaner and brightener** (concentrate makes 5 to 10 gallons for a quick 15-minute scrub and rinse). Rinse with a **2,000 to 2,300 PSI electric pressure washer (1.2–1.7 GPM)** fitted with **25-degree or 40-degree fan tips**, keeping the wand 10 to 12 inches off the wood so you never gouge soft cedar grain. Let wood dry 48 sunny hours (under 15% moisture content) before spraying."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out: High-Pressure 0°/15° Tips & Cheap Rubber Sprayer Seals",
+      "text": "Never blast wood fences with a 0-degree or 15-degree pressure washer tip or a 3,500+ PSI gas rig up close—it raises splinters that drink twice as much stain. Likewise, never pour oil-based stain into a standard garden weed sprayer; petroleum solvents swell rubber gaskets within 20 minutes. Always use a **Viton-seal pump sprayer**."
+    },
+    {
+      "type": "h2",
+      "text": "Sprayer Comparison: Viton Pump vs. HVLP vs. Airless"
+    },
+    {
+      "type": "p",
+      "text": "Brushing 2,000 square feet of vertical pickets by hand takes an entire exhausting weekend. Picking the right sprayer cuts application time by 70% while keeping overspray off neighbor cars and vinyl siding:"
+    },
+    {
+      "type": "table",
+      "caption": "Fence Stain & Paint Sprayer Comparison for US Residential Builds",
+      "headers": [
+        "Sprayer Type",
+        "Key Verified Spec",
+        "Best Stain Viscosity",
+        "Overspray & Speed Profile"
+      ],
+      "rows": [
+        [
+          "Viton-Seal Pump Sprayer (2–3 Gal)",
+          "Chemical-resistant Viton seals + brass fan nozzle",
+          "Thin penetrating oils, clear sealers, wood cleaners",
+          "Lowest overspray; quiet; budget-friendly for 100–200 LF"
+        ],
+        [
+          "HVLP Handheld Sprayer",
+          "Up to 8.5 gal/hr, 1.5-qt + detail cups, adjustable flow",
+          "Semi-transparent stains, thin oil & latex stains",
+          "Controlled fan pattern; ideal for tight side yards & gates"
+        ],
+        [
+          "3,000 PSI Airless Paint Sprayer",
+          "Draws straight from 5-gal pail via 25-ft hose",
+          "Unthinned solid acrylics, heavy sealants & oils",
+          "Fastest coverage (200+ LF in hours); needs drop cloths & shields"
+        ],
+        [
+          "5-Inch Pole Brush + Stain Pad Kit",
+          "4\"–7\" natural/synthetic blend head, threaded pole",
+          "Back-brushing any sprayed stain or cutting edges",
+          "Zero overspray; works pigment deep into rough picket grooves"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Guide: Prepping & Spraying a Fence Without Overspray"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Clean Brighten and Dry to Under 15% Moisture",
+          "text": "Apply **sodium percarbonate oxygenated wood cleaner**, wait 15 minutes, and rinse gently with a **2,000–2,300 PSI electric pressure washer** using a **25-degree or 40-degree fan tip**. Allow 48 dry hours before staining."
+        },
+        {
+          "name": "Mask Plants, Concrete & Neighbor Property",
+          "text": "Lay **9ft x 12ft 8–10 oz cotton duck canvas drop cloths** along turf and patio edges, wet down nearby shrubs, and hold a **cardboard overspray shield** behind open picket gaps if wind exceeds 5 mph."
+        },
+        {
+          "name": "Wear Proper Respirator & Splash Protection",
+          "text": "Put on a **half-facepiece OV/P95 organic vapor respirator and chemical splash goggles** whenever atomizing oil-based stains or brighteners, especially inside enclosed courtyards."
+        },
+        {
+          "name": "Spray Vertically and Back-Brush While Wet",
+          "text": "Apply stain from a **Viton pump sprayer**, **HVLP handheld**, or **5-gallon airless rig** in smooth vertical passes, and immediately follow with a **5-inch pole-mounted stain brush/pad** on semi-transparent or acrylic coats to eliminate drips and lap streaks."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For species-specific chemical picks, read our tested buyer guides on [end-cut wood preservative sealers](/fence-stains-sealers-and-paint-sprayers/best-end-cut-wood-preservative-sealers/), [clear waterproofing sealers for new cedar](/fence-stains-sealers-and-paint-sprayers/best-clear-waterproofing-sealer-for-new-cedar/), and [transparent UV oil stains for redwood fences](/fence-stains-sealers-and-paint-sprayers/best-transparent-uv-oil-for-redwood-fences/)."
+    },
+    {
+      "type": "cta",
+      "text": "Model exact stain gallon quantities for your yard perimeter and compare 20-year wood maintenance costs against vinyl and aluminum inside our Fence Cost Calculator and 20-Year Lifespan Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons of stain do I need for a 150-foot or 200-foot 6-foot privacy fence?",
+      "a": "At our rough-wood coverage benchmark of 150 sq ft per gallon, staining both sides of a 6-foot privacy fence (roughly 13.2 sq ft per linear foot including rails and posts) takes about 13 gallons for 150 LF and 17 to 18 gallons for 200 LF. If you are only staining your inward-facing yard side, divide those totals in half (7 to 9 gallons)."
+    },
+    {
+      "q": "How long should I wait to stain a brand-new pressure-treated pine or cedar fence?",
+      "a": "Wait 4 to 12 weeks for wet pressure-treated pine until a few drops of water splashed on the pickets soak in within 60 seconds rather than beading up. Kiln-dried Western Red Cedar is often dry enough within 1 to 2 weeks, though scrubbing with an oxygenated wood brightener first strips mill glaze so oil stain penetrates evenly."
+    },
+    {
+      "q": "Can I spray oil-based fence stain with a regular garden pump sprayer?",
+      "a": "No. Standard lawn and garden weed sprayers use Buna or rubber gaskets that swell, crack, and leak when exposed to petroleum oil stains or brighteners. Always choose a pump sprayer built specifically with chemical-resistant Viton seals (such as a 2-gallon or 3-gallon Chapin Viton sprayer)."
+    },
+    {
+      "q": "Is an HVLP sprayer or an airless paint sprayer better for wood fences?",
+      "a": "Choose an HVLP sprayer or Viton pump sprayer for thin penetrating oil stains on 100 to 200 LF suburban lots where low overspray near neighbor cars and siding matters most. Choose a 3,000 PSI airless sprayer that draws straight from a 5-gallon pail if you are applying thicker solid-color acrylic stains or tackling 250+ LF of rough-sawn fence."
+    }
+  ],
+  "amazonProductIds": [
+    "chapin-2gal-viton-fence-deck-pump-sprayer",
+    "oxygenated-wood-fence-cleaner-brightener",
+    "electric-pressure-washer-2100psi-fence-prep",
+    "5in-stain-brush-extension-pole-pad-kit",
+    "ready-seal-5gal-wood-fence-stain-cedar",
+    "graco-magnum-x5-airless-fence-sprayer"
+  ],
+  "related": [
+    "/fence-cost-calculator/",
+    "/fence-stains-sealers-and-paint-sprayers/best-end-cut-wood-preservative-sealers/",
+    "/fence-stains-sealers-and-paint-sprayers/best-clear-waterproofing-sealer-for-new-cedar/",
+    "/fence-stains-sealers-and-paint-sprayers/best-transparent-uv-oil-for-redwood-fences/",
+    "/fence-cost-by-material-and-style/wrought-iron-ornamental-fence-cost-per-linear-foot/"
+  ]
+}

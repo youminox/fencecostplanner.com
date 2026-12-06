@@ -1,0 +1,178 @@
+{
+  "slug": "concrete-volume-formula-for-round-post-holes",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/concrete-volume-formula-for-round-post-holes/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cylinder volume concrete fence post hole",
+  "title": "Exact Cylinder Volume Formula for Post Holes (Minus Displaced 4x4 Wood)",
+  "seoTitle": "Cylinder Volume Formula for Fence Post Holes (4x4 & 80-lb Bags)",
+  "metaDescription": "Use the cylinder volume formula for fence post holes minus 4x4 wood displacement. See exact 80-lb concrete bag math ($7.25/bag) and run our fence calculator.",
+  "excerpt": "Guessing two bags of concrete per fence post leaves you short on deep frost-line holes and over-buying on shallow 4-foot builds. Here is the exact cylinder volume formula—minus the displaced 4x4 or 6x6 post—to calculate 80-lb concrete bags to the decimal.",
+  "quickAnswer": "The cylinder volume concrete fence post hole formula is V = π × r² × h (in cubic feet), minus the post displacement (0.085 cu ft per foot of buried 3.5\" x 3.5\" 4x4 wood). A standard 10-inch diameter hole dug 30 inches deep holds 1.36 cu ft total, minus 0.21 cu ft for the 4x4 post, leaving 1.15 cu ft of concrete—equal to 1.92 bags of 80-lb concrete (0.60 cu ft/bag), or $14.50 per post at $7.25/bag.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a freshly augered 10-inch round fence post hole in rich loam soil with a pressure-treated 4x4 post centered inside and wet mixed concrete poured around it, trowel and 8-inch earth auger bit resting nearby on grass, natural daylight, zero text or logos",
+    "alt": "Round 10-inch augered fence post hole with 4x4 wood post set in wet concrete"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Cylinder Volume Formula Minus Post Displacement"
+    },
+    {
+      "type": "p",
+      "text": "Every round augered post hole is a vertical cylinder: Volume = π × r² × h, where π = 3.1416, r is half the auger diameter in inches, and h is the concrete pour depth in inches (usually hole depth minus 2 to 4 inches of gravel drainage base, or full depth if poured to grade). Divide cubic inches by 1,728 to convert to cubic feet."
+    },
+    {
+      "type": "p",
+      "text": "Next, subtract the wood or steel post sitting inside the hole. An actual 3.5\" x 3.5\" 4x4 post displaces 12.25 square inches of cross-section—which equals 0.085 cubic feet per vertical foot of concrete. A 6x6 gate post (5.5\" x 5.5\") displaces 0.210 cubic feet per vertical foot, while a hollow-filled 2-3/8\" round steel post displaces roughly 0.031 cubic feet per foot. Finally, divide your net cubic feet by 0.60 cu ft (yield of one 80-lb bag) or 0.45 cu ft (yield of one 60-lb bag)."
+    },
+    {
+      "type": "table",
+      "caption": "Net Concrete Volume & 80-lb Bag Count by Hole Diameter and Depth (4x4 Post)",
+      "headers": [
+        "Hole Diameter x Depth",
+        "Gross Hole Volume",
+        "Minus 4x4 Displacement",
+        "Net Concrete Needed",
+        "80-lb Bags ($7.25/bag)"
+      ],
+      "rows": [
+        [
+          "8\" Dia x 24\" Deep",
+          "0.70 cu ft",
+          "-0.17 cu ft",
+          "0.53 cu ft",
+          "0.9 bags (1 bag)"
+        ],
+        [
+          "10\" Dia x 24\" Deep",
+          "1.09 cu ft",
+          "-0.17 cu ft",
+          "0.92 cu ft",
+          "1.5 bags (2 bags)"
+        ],
+        [
+          "10\" Dia x 30\" Deep",
+          "1.36 cu ft",
+          "-0.21 cu ft",
+          "1.15 cu ft",
+          "1.9 bags (2 bags)"
+        ],
+        [
+          "10\" Dia x 36\" Deep",
+          "1.64 cu ft",
+          "-0.26 cu ft",
+          "1.38 cu ft",
+          "2.3 bags (2.5 bags)"
+        ],
+        [
+          "12\" Dia x 36\" Deep",
+          "2.36 cu ft",
+          "-0.26 cu ft",
+          "2.10 cu ft",
+          "3.5 bags (3.5 bags)"
+        ],
+        [
+          "12\" Dia x 42\" (Frost)",
+          "2.75 cu ft",
+          "-0.30 cu ft",
+          "2.45 cu ft",
+          "4.1 bags (4 bags)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Real-World Holes Use 10% More Concrete Than Paper Math"
+    },
+    {
+      "type": "p",
+      "text": "In loose loam or sandy soil, an 8-inch or 10-inch auger bit wobbles slightly as it bites, flaring the top 6 inches of the hole into a funnel. In rocky or caliche soil (+25% soil factor), prying out a baseball-sized limestone cobble leaves a side pocket that swallows an extra third of a bag. Always add a 10% waste buffer to your calculated bag count—and remember that gravel at the bottom reduces concrete depth by 3 to 4 inches."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "80-lb Concrete vs. Expanding Post Foam Cost Check",
+      "text": "At $7.25 per 80-lb bag, a 10\" x 30\" hole costs $14.50 in concrete. Expanding polyurethane post foam ($19.50 per pouch) replaces two bags and sets in 15–30 minutes—making it $5.00/post pricier on flat runs but a huge labor saver on remote hilltops or tight utility corridors."
+    },
+    {
+      "type": "h2",
+      "text": "Choosing the Right Earth Auger for Your Hole Count and Depth"
+    },
+    {
+      "type": "p",
+      "text": "Your auger bit diameter dictates both your concrete bill and your digging speed. Jumping from a 10-inch bit to a 12-inch bit increases hole volume by 44%—adding an entire extra 80-lb bag per post at 36 inches deep. For 15 to 40 backyard holes in loam or clay, a brushless battery auger with an 8-inch or 10-inch bit avoids gas fumes and anti-kickback wrist sprains; for 40+ holes or 42-inch northern frost-line footings, a gas or two-person auger powers through without battery swaps."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Brushless Cordless Post Hole Auger (8-Inch Bit): 56V–80V battery torque with electronic anti-kickback clutch, reaching 36 inches deep with an extension for 15–40 backyard holes.",
+        "52cc–63cc 2-Stroke Gas Earth Auger (6\" & 8\" Bits): High-RPM gas powerhead with centrifugal clutch built to bore 30–60+ holes in compacted clay.",
+        "Heavy-Duty Two-Person Gas Post Hole Auger (10\" & 12\" Ready): 71cc–99cc dual-operator frame engineered for 48-inch+ northern frost-line holes and 6x6 gate footings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Concrete Takeoff & Pouring Sequence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify local frost depth and 811 marks",
+          "text": "Call 811 at least 48–72 hours prior, then confirm municipal frost depth (24\" in the South, 36\"–48\" in northern states)."
+        },
+        {
+          "name": "Calculate net cubic feet per hole",
+          "text": "Multiply π × r² × concrete depth in inches, divide by 1,728, subtract post displacement, and divide by 0.60 for 80-lb bags."
+        },
+        {
+          "name": "Add 4 inches of crushed gravel at the base",
+          "text": "Pour 3/4-inch crushed stone at the bottom of the hole before setting the wood post so groundwater drains away from the end grain."
+        },
+        {
+          "name": "Crown the concrete above grade",
+          "text": "Trowel the top 1 inch of wet concrete into a dome sloping away from the post to prevent standing puddles at the wood-concrete joint."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Skip the manual cylinder math—run your exact post count, auger diameter, and burial depth through our Fence Material & Post Calculator for an exact 80-lb bag order."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many cubic feet are in an 80-lb bag of concrete?",
+      "a": "One 80-lb bag of pre-blended concrete (such as Quikrete or Sakrete) yields 0.60 cubic feet when mixed with water. A 60-lb bag yields 0.45 cubic feet, and a 50-lb fast-setting bag yields 0.375 cubic feet."
+    },
+    {
+      "q": "Do I really need to subtract the 4x4 post volume from my concrete math?",
+      "a": "Yes. A 4x4 post buried 30 inches deep displaces 0.21 cubic feet—more than a third of an 80-lb bag per post. Across 25 posts, ignoring displacement causes you to over-buy by 8 to 9 bags."
+    },
+    {
+      "q": "How much concrete do I need for a 12-inch hole 36 inches deep?",
+      "a": "A 12-inch by 36-inch cylinder holds 2.36 cubic feet. Subtracting 0.26 cu ft for a 4x4 post leaves 2.10 cu ft, which requires 3.5 bags of 80-lb concrete ($25.38 at $7.25/bag)."
+    },
+    {
+      "q": "Can I dry-pour concrete into fence post holes instead of mixing?",
+      "a": "Dry-pouring fast-setting mix works in damp loam for 4-foot or 6-foot line posts, but wet-mixing in a tub or wheelbarrow produces higher PSI strength and is strongly recommended for gate posts, corners, and dry clay or sandy soils."
+    }
+  ],
+  "amazonProductIds": [
+    "ego-40v-60v-cordless-earth-auger-8in",
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-many-fence-posts-do-i-need-calculator-math/",
+    "/fence-post-concrete-and-takeoff-math/how-deep-for-4ft-fence-posts/",
+    "/gate-hardware-latches-hinges-and-openers/best-wrought-iron-weld-on-barrel-hinges/"
+  ]
+}

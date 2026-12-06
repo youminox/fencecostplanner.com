@@ -1,0 +1,144 @@
+{
+  "slug": "concrete-bags-for-4x4-post-at-24-30-36-inches",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/concrete-bags-for-4x4-post-at-24-30-36-inches/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "concrete bags for 4x4 fence post",
+  "title": "Exact Concrete Bags for a 4x4 Post at 24\", 30\", 36\", and 42\" Hole Depths",
+  "seoTitle": "Concrete Bags for 4x4 Post at 24\", 30\", 36\" & 42\" Depths",
+  "metaDescription": "Exact 80-lb and 60-lb concrete bag math for 4x4 fence posts at 24\", 30\", 36\", and 42\" depths across 8\", 10\", and 12\" holes. Includes $7.25/bag totals.",
+  "excerpt": "Get exact, depth-by-depth concrete bag counts for standard 4x4 (3.5\" x 3.5\") fence posts at 24, 30, 36, and 42 inches deep. Compare 8-inch, 10-inch, and 12-inch auger diameters so you order the exact pallet count for your build.",
+  "quickAnswer": "For a standard 4x4 post in a 10-inch hole (with a 4-inch gravel base), budget 1.5 bags of 80-lb concrete at 24\" deep ($10.88/post), 2.0 bags at 30\" deep ($14.50/post), 2.5 bags at 36\" deep ($18.13/post), and 3.0 bags at 42\" deep ($21.75/post). Widening to a 12-inch hole adds roughly 1 full extra 80-lb bag at every depth.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic backyard fence construction scene showing a row of 4x4 pressure-treated posts set in fresh concrete footings along a string line, a cordless battery earth auger with an 8-inch bit resting nearby on the grass, warm morning light, zero text.",
+    "alt": "Row of 4x4 fence posts set in fresh concrete footings beside a cordless earth auger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "4x4 Post Displacement: Why Nominal vs. Actual Dimensions Matter"
+    },
+    {
+      "type": "p",
+      "text": "When calculating concrete for a 4x4 post, using 4\" × 4\" (16 sq. in.) instead of the actual dressed dimension of 3.5\" × 3.5\" (12.25 sq. in.) underestimates your concrete volume by 23% of the post's cross-section. Across a 36-inch concrete collar, a real 4x4 displaces 0.255 cubic feet of concrete—just under half an 80-lb bag."
+    },
+    {
+      "type": "p",
+      "text": "Every number in the table below uses the true 3.5\" × 3.5\" post footprint, assumes 4 inches of compacted 3/4-inch crushed gravel at the bottom of the hole for drainage, and brings the concrete collar up to 1 inch above grade."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gravel Base Saves Concrete & Stops End-Grain Rot",
+      "text": "Putting 4 inches of crushed gravel at the bottom of a 36-inch hole reduces your concrete pour depth to 32 inches—saving roughly 0.20 bags per post ($36 across 25 posts) while giving groundwater a sump to drain into."
+    },
+    {
+      "type": "h2",
+      "text": "4x4 Concrete Matrix: 24\", 30\", 36\", and 42\" Depths (8\", 10\" & 12\" Holes)"
+    },
+    {
+      "type": "p",
+      "text": "Find your target depth and auger bit width below. For a 25-post backyard fence, multiply the per-post bag number by 25 and add 10% for root/rock flare."
+    },
+    {
+      "type": "table",
+      "caption": "80-lb & 60-lb Concrete Bags Per 4x4 Post (True 3.5\"×3.5\" Post, 4\" Gravel Base)",
+      "headers": [
+        "Hole Depth",
+        "8\" Diameter (80-lb / 60-lb)",
+        "10\" Diameter (80-lb / 60-lb)",
+        "12\" Diameter (80-lb / 60-lb)",
+        "25-Post 80-lb Bag Cost (10\" Hole @ $7.25)"
+      ],
+      "rows": [
+        ["24 in. (20\" pour)", "0.8 / 1.1 bags", "1.4 / 1.9 bags", "2.1 / 2.8 bags", "$253.75 (35 bags)"],
+        ["30 in. (26\" pour)", "1.1 / 1.4 bags", "1.8 / 2.4 bags", "2.8 / 3.7 bags", "$326.25 (45 bags)"],
+        ["36 in. (32\" pour)", "1.3 / 1.8 bags", "2.3 / 3.0 bags", "3.4 / 4.5 bags", "$420.50 (58 bags)"],
+        ["42 in. (38\" pour)", "1.6 / 2.1 bags", "2.7 / 3.6 bags", "4.0 / 5.4 bags", "$493.00 (68 bags)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost & Weight Reality for 25-Post Backyard Projects"
+    },
+    {
+      "type": "p",
+      "text": "Notice how depth and diameter compound quickly. Moving a 25-post fence from 24-inch × 8-inch holes (20 bags = 1,600 lbs = $145.00) up to northern 42-inch × 10-inch frost-line holes (68 bags = 5,440 lbs = $493.00) more than triples your concrete weight and cost. Knowing that exact tonnage upfront tells you whether to haul bags in two pickup trips or pay for a lumber-yard flatbed drop."
+    },
+    {
+      "type": "h2",
+      "text": "Choosing the Right Auger for 24\" to 42\" 4x4 Holes"
+    },
+    {
+      "type": "p",
+      "text": "Your hole depth and count dictate which auger keeps your crew on schedule:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Backyard 15–40 Holes (24\"–36\"): A Brushless Cordless Post Hole Auger with 8-Inch Earth Bit delivers quiet, zero-exhaust torque with an electronic anti-kickback clutch when hitting roots.",
+        "Compact Clay & Acreage (30–60+ Holes): A 52cc–63cc 2-Stroke Gas Earth Auger Post Hole Digger (6\" & 8\" Bits) powers through hard clay without waiting on battery recharges.",
+        "Deep 42\" Frost Holes & 10\"–12\" Bits: A Heavy-Duty Two-Person Gas Post Hole Auger (10\" & 12\" Bit Ready) gives two operators the leverage to pull 10-inch and 12-inch bits cleanly out of 42-inch holes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Mixing & Pouring 4x4 Footings Efficiently"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stage 2–3 bags beside each hole before opening",
+          "text": "Walk your pallet out and drop the exact bag count beside every post hole so you see immediately if you have enough mix before starting."
+        },
+        {
+          "name": "Wet-mix to a stiff peanut-butter consistency",
+          "text": "Use roughly 3 quarts of clean water per 80-lb bag—soupy concrete shrinks and loses up to 30% of its compressive strength."
+        },
+        {
+          "name": "Consolidate with a rebar rod or stick",
+          "text": "Rod the wet concrete around the 4x4 post to release trapped air pockets, then re-check plumb on two faces before moving to the next post."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need exact concrete bag totals for a mixed fence with 4x4 line posts and 6x6 gate posts? Enter your layout into our Material & Post Takeoff Calculator for a complete bag-by-bag list."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many bags of 80-lb concrete do I need for a 4x4 post at 36 inches deep?",
+      "a": "In a standard 10-inch diameter hole with 4 inches of gravel at the bottom, one 4x4 post at 36 inches deep takes 2.3 bags of 80-lb concrete—plan on 2.5 bags per post (or 58 bags for 25 posts)."
+    },
+    {
+      "q": "Can I use two 50-lb fast-setting bags instead of two 80-lb bags?",
+      "a": "No—two 50-lb bags yield 0.75 cubic feet total, whereas two 80-lb bags yield 1.20 cubic feet. You need roughly three 50-lb bags (1.125 cu. ft.) to match two 80-lb bags."
+    },
+    {
+      "q": "Should I pour concrete all the way to the top of the hole?",
+      "a": "Pour concrete up to 1 inch above grade and crown it away from the post if the collar is exposed, or stop 2–3 inches below grade if you want to cover the collar with topsoil and grass—just never leave a concave bowl that traps water against the 4x4."
+    },
+    {
+      "q": "How much does 1 bag of 80-lb concrete raise the level in a 10-inch hole?",
+      "a": "Around a 4x4 post inside a 10-inch hole, one 80-lb bag (0.60 cu. ft.) fills roughly 13.5 vertical inches of the hole."
+    }
+  ],
+  "amazonProductIds": [
+    "ego-40v-60v-cordless-earth-auger-8in",
+    "gas-52cc-earth-auger-post-hole-digger",
+    "two-man-gas-post-hole-auger-98cc"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/calculating-fence-post-wind-load-overturning/",
+    "/fence-post-concrete-and-takeoff-math/bell-shaped-footing-bottom-vs-straight-hole/",
+    "/gate-hardware-latches-hinges-and-openers/best-double-driveway-chain-link-gate-latches/"
+  ]
+}

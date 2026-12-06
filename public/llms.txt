@@ -1,0 +1,17 @@
+# FenceCostPlanner.com
+
+> US Residential Fence Cost Calculator, Material Takeoff Planner, 20-Year Lifespan Comparator & Amazon Fencing Gear Guides
+
+Website: https://fencecostplanner.com
+Owner & Publisher: CARLOS LINGAN BORJA (Lima, Peru)
+Contact: info@charlielingan.com
+Language: English (en-US)
+
+## Interactive Calculators
+- https://fencecostplanner.com/fence-cost-calculator/ — Installed vs. DIY Fence Cost Calculator by linear feet, height, gate count, slope, soil type, and US state/metro labor multiplier.
+- https://fencecostplanner.com/fence-material-and-post-calculator/ — Exact Post, Concrete Bag, Rail, Picket, Fastener & Stain Gallon Takeoff Calculator.
+- https://fencecostplanner.com/wood-vs-vinyl-fence-lifespan-calculator/ — 20-Year Total Cost of Ownership & Break-Even Year Calculator comparing Wood vs. Vinyl, Aluminum, and Composite.
+
+## Content Silos (813 Editorial Guides: 13 Hubs + 500 SEO Guides + 300 Transactional Product Pages)
+- 8 Informational SEO Silos covering material $/LF rates, lot sizes, 65 US state/city guides, 20-year material comparisons, DIY vs. Pro labor, concrete & takeoff math, gate/grading add-ons, and permits/HOA/811 rules.
+- 5 Exclusive Transactional Amazon US Silos covering post hole augers & drivers, gate hardware & openers, post bases & solar caps, stains & sprayers, and no-dig fencing & layout tools.

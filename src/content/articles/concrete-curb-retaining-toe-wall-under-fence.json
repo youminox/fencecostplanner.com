@@ -1,0 +1,167 @@
+{
+  "slug": "concrete-curb-retaining-toe-wall-under-fence",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/concrete-curb-retaining-toe-wall-under-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "concrete curb under fence cost",
+  "title": "Pouring a 6-Inch Concrete Mow Strip Under a Fence: Cubic Yards & Cost",
+  "seoTitle": "Concrete Curb Under Fence Cost: Cubic Yards & Mow Strip Math",
+  "metaDescription": "Concrete curb under fence cost & takeoff: 6-in mow strip vs. 12-in toe wall cubic yards, 80-lb bag counts ($7.25/bag), #4 rebar, and drainage weep holes.",
+  "excerpt": "Calculate exact cubic yards, 80-lb concrete bags, #4 rebar, and ready-mix vs. DIY costs for pouring a 6-inch concrete mow strip or 12-inch retaining toe wall under your fence. Includes frost-heave and drainage rules.",
+  "quickAnswer": "A 6-inch wide by 6-inch deep concrete mow strip under a fence uses 0.0093 cubic yards per linear foot (about 1 cubic yard per 108 LF), or roughly 0.42 eighty-pound bags ($3.05 in concrete per LF). DIY material cost runs $6 to $11 per LF including #4 rebar and 2x6 forms, while hired contractor pouring runs $18 to $38 per LF depending on depth, slope, and retaining height.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic residential backyard view of a freshly poured 6-inch wide concrete mow strip curb running cleanly underneath a new cedar privacy fence, broom-finished concrete edge meeting green lawn turf, 4x4 posts embedded along the centerline, natural morning daylight, no text, no logos.",
+    "alt": "Broom-finished 6-inch concrete mow strip curb poured underneath a residential wood fence"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "6-Inch Mow Strip vs. 12-Inch Retaining Toe Wall"
+    },
+    {
+      "type": "p",
+      "text": "Understanding concrete curb under fence cost starts with separating a flat mow strip from a structural retaining toe wall. A mow strip (typically 6 inches wide by 6 inches deep, sitting 2 inches proud of turf) keeps grass, string trimmers, and digging dogs away from wood pickets. Because it retains zero soil, it needs only a single #4 rebar rod and a shallow 4-inch trench."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, if your neighbor's yard sits 6 to 14 inches higher than yours, a 2x6 wood rot board will bow and rot under lateral earth pressure. You need a poured concrete retaining toe wall—typically 8 inches wide by 16 to 24 inches tall (with at least 8 inches buried below your lower grade), reinforced with two horizontal #4 rebar runs, vertical dowels, and 2-inch PVC weep holes every 6 to 8 feet so hydrostatic water doesn't push the wall over."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Pour a Continuous Curb Around Wood 4x4 Posts Without Isolation",
+      "text": "Pouring a rigid concrete curb tightly around wood 4x4 posts traps moisture at the collar and accelerates rot—and in northern freeze zones, frost heave lifts the shallow curb and snaps or jacks posts out of plumb. Either wrap wood posts in 1/2-inch asphalt expansion felt, set galvanized steel posts in the curb, or pour separate deep post footings first and isolate the curb with expansion joints."
+    },
+    {
+      "type": "h2",
+      "text": "Cubic Yards & 80-Lb Bag Takeoff per 100 Linear Feet"
+    },
+    {
+      "type": "p",
+      "text": "Concrete volume follows the simple box formula: (Width in ft × Depth in ft × Length in ft) ÷ 27 = Cubic Yards. Since one 80-lb bag of 4,000 PSI concrete yields 0.60 cubic feet (45 bags per cubic yard) at $7.25 per bag, you can immediately see when a 100-LF curb crosses the threshold from bagged mix to a ready-mix short-load truck delivery."
+    },
+    {
+      "type": "table",
+      "caption": "Concrete Curb Takeoff per 100 LF (Volume, 80-Lb Bags & Cost)",
+      "headers": [
+        "Curb Profile (W × D)",
+        "Cubic Yards / 100 LF",
+        "80-Lb Bags ($7.25 ea)",
+        "DIY Material vs. Pro Installed"
+      ],
+      "rows": [
+        [
+          "6\" W × 6\" D Mow Strip",
+          "0.93 cu yd",
+          "42 bags ($304.50)",
+          "DIY ~$6–$10/LF | Pro ~$18–$26/LF"
+        ],
+        [
+          "6\" W × 8\" D Heavy Mow Strip",
+          "1.23 cu yd",
+          "56 bags ($406.00)",
+          "DIY ~$8–$12/LF | Pro ~$22–$30/LF"
+        ],
+        [
+          "8\" W × 16\" H Toe Wall",
+          "3.29 cu yd",
+          "148 bags (Use Truck!)",
+          "DIY ~$14–$20/LF | Pro ~$32–$48/LF"
+        ],
+        [
+          "8\" W × 24\" H Retaining Curb",
+          "4.94 cu yd",
+          "223 bags (Use Truck!)",
+          "DIY ~$20–$28/LF | Pro ~$45–$65/LF"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Deep Post Footings Inside a Concrete Curb Run"
+    },
+    {
+      "type": "p",
+      "text": "A 6-inch deep mow strip cannot support a 6-foot privacy fence on its own—wind will tip the entire strip like a domino. Your fence posts must still be augered 30 to 48 inches deep (below your local frost line) using standard 10-inch or 12-inch round footings. In northern freeze zones or heavy clay (+12% soil factor), step up from a single-person auger to a Heavy-Duty Two-Person Gas Post Hole Auger (10\" & 12\" Bit Ready) paired with an 8-Inch Heavy-Duty Fishtail Earth Auger Bit with Replaceable Blades for hardpan clay and an 18-Inch to 24-Inch Steel Earth Auger Shaft Extension Rod to reach 48+ inches."
+    },
+    {
+      "type": "h2",
+      "text": "Rebar, Expansion Joints & Drainage Weep Holes"
+    },
+    {
+      "type": "p",
+      "text": "Unreinforced concrete curbs crack into jagged blocks within two winters. Run continuous #4 (1/2-inch) deformed steel rebar 2 inches off the bottom of the trench—supported on plastic rebar chairs, never laid flat on dirt—and overlap rebar splices by 18 inches tied with 16-gauge wire. Score control joints 1-1/2 inches deep every 8 to 10 feet (centered between posts) so shrinkage cracks form cleanly inside the groove."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Slope grading: On moderate (+14%) or steep (+28%) slopes, step the concrete toe wall in 8-ft or 16-ft level tiers rather than pouring a steep ramp that washes out.",
+        "Drainage weep holes: On any toe wall holding back more than 4 inches of soil, embed 2-inch Schedule 40 PVC pipes every 6 feet just above lower grade, backed by 6 inches of washed #57 gravel and landscape fabric.",
+        "Property line & permit check: Retaining walls or curbs on a shared lot line often require a boundary survey ($650 allowance) and neighbor sign-off—never pour concrete across an unverified property pin."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Mow Strip Pour Sequence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 & Excavate Post Holes + Trench",
+          "text": "Locate utilities, dig 30–48 inch post footings first, then trench a 6-inch wide by 4-inch deep path along the string line."
+        },
+        {
+          "name": "Set 2x6 Form Boards & Rebar",
+          "text": "Stake straight 2x6 form boards level (or stepped on slopes) 6 inches apart, wrap wood posts in expansion felt, and tie #4 rebar on chairs."
+        },
+        {
+          "name": "Pour, Vibrate & Screed Concrete",
+          "text": "Pour 4,000 PSI concrete (order ready-mix truck delivery if volume exceeds 1.5 cubic yards), tap forms with a hammer to release air pockets, and screed flat."
+        },
+        {
+          "name": "Edge, Broom Finish & Cut Control Joints",
+          "text": "Run a concrete edger along both form edges, broom-finish for slip resistance, and tool control joints every 8–10 feet before curing 48 hours."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Adding a concrete mow strip or toe wall to a new wood or steel fence? Estimate your full project cost—including post footings, lumber, and concrete—in our Fence Cost Calculator or Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is it cheaper to order a concrete truck instead of 80-lb bags?",
+      "a": "Once your curb or post footings exceed 1.0 to 1.5 cubic yards (45 to 68 eighty-pound bags), a ready-mix concrete truck—even with a short-load fee—usually costs about the same as bagged concrete while saving hours of backbreaking mixing."
+    },
+    {
+      "q": "How deep should a concrete mow strip be to prevent frost heave?",
+      "a": "In warm southern states, a 6-inch deep curb over 2 inches of compacted gravel works fine. In northern freeze zones, either float the curb over a 4-inch bed of #57 crushed stone for drainage or deepen the curb/footings below the local frost line."
+    },
+    {
+      "q": "Can I set wood fence posts directly inside a 6-inch concrete curb?",
+      "a": "No—you still need 30-inch to 48-inch deep post footings underneath the curb, and you should wrap the wood post in 1/2-inch expansion joint felt where it passes through the curb so moisture doesn't pool at the concrete collar."
+    },
+    {
+      "q": "How much does a contractor charge to pour a concrete curb under a fence?",
+      "a": "Expect $18 to $26 per linear foot for a basic 6\" x 6\" mow strip alongside a new fence build, and $32 to $65 per linear foot for a reinforced 16\" to 24\" retaining toe wall with weep drains."
+    }
+  ],
+  "amazonProductIds": [
+    "two-man-gas-post-hole-auger-98cc",
+    "fishtail-8in-clay-earth-auger-bit",
+    "auger-extension-rod-18in-24in"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-many-screws-or-nails-per-fence-picket/",
+    "/fence-post-concrete-and-takeoff-math/stain-coverage-for-shadowbox-and-board-on-board/",
+    "/gate-hardware-latches-hinges-and-openers/best-lockable-pool-gate-drop-rods/"
+  ]
+}

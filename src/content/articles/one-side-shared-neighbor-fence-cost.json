@@ -1,0 +1,255 @@
+{
+  "slug": "one-side-shared-neighbor-fence-cost",
+  "pillar": "fence-cost-by-yard-and-lot-size",
+  "path": "/fence-cost-by-yard-and-lot-size/one-side-shared-neighbor-fence-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to replace one side of fence",
+  "title": "Cost to Replace One Side of a Backyard Fence (50–100 LF) With Neighbor",
+  "seoTitle": "Cost to Replace One Side of Fence (50–100 LF) With Neighbor",
+  "metaDescription": "Replacing one side of a fence (75 LF) averages $2,663–$3,788 installed w/ tear-out, or $1,332–$1,894 per neighbor on a 50/50 split. Calculate your share.",
+  "excerpt": "Replacing a single shared 50-to-100-foot property line (75 LF benchmark) runs $2,663 for treated pine up to $3,788 for board-on-board cedar installed with old fence tear-out—or $1,332 to $1,894 each when split 50/50. Compare DIY totals, Good-Neighbor laws, and pet-containment strategies during tear-out.",
+  "quickAnswer": "Replacing 75 linear feet along one shared backyard line (zero gates, including $338 tear-out at $4.50/LF) averages $2,663 ($35.51/LF) for 6-ft treated pine, $3,226 ($43.01/LF) for cedar, $3,376 ($45.01/LF) for white vinyl, $3,413 ($45.51/LF) for shadowbox wood, and $3,788 ($50.51/LF) for board-on-board cedar. A written 50/50 neighbor split cuts each household's share to $1,332–$1,894 installed, or $525–$938 each for DIY materials across 11 posts.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic perspective looking straight down a freshly replaced 75-foot shadowbox cedar shared boundary fence separating two neat American suburban backyards, finished equally on both neighbor faces with clean concrete-crowned posts, warm golden hour sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "75-foot shadowbox cedar boundary fence separating two suburban American backyards"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "50 to 100 LF Single-Side Fence Cost Matrix (Full Bill vs. 50/50 Split)"
+    },
+    {
+      "type": "p",
+      "text": "Most suburban interior side lines measure 50 to 100 linear feet (LF), with 75 LF representing a typical straight run from rear house wing to back corner pin with zero gates. Because single-side replacements almost always involve dismantling a rotted line first, estimators include $4.50/LF tear-out and haul-away ($338 on 75 LF) alongside raw fence pricing."
+    },
+    {
+      "type": "p",
+      "text": "Note that small 50-to-75-LF jobs may incur $200–$450 contractor minimum-job mobilization surcharges during peak spring demand. The matrix below models 75 LF on flat loam (30-inch depth, 1.0x US labor, zero gates) showing full installed cost, 50/50 neighbor split, and DIY material totals."
+    },
+    {
+      "type": "table",
+      "caption": "75-LF One-Side Shared Fence Cost Matrix (Incl. $338 Tear-Out, 0 Gates, Flat Loam)",
+      "headers": [
+        "Material (6-Ft Standard)",
+        "Raw Fence (Mat + Lab)",
+        "Total w/ $338 Tear-Out",
+        "50/50 Neighbor Share",
+        "DIY Materials Total",
+        "Posts / 80-lb Bags"
+      ],
+      "rows": [
+        [
+          "Pressure-Treated Pine Privacy",
+          "$2,325 ($31.00/LF)",
+          "$2,663 ($35.51/LF)",
+          "$1,332 each",
+          "$1,050 ($525 each)",
+          "11 posts / 22 bags"
+        ],
+        [
+          "Western Red Cedar Privacy",
+          "$2,888 ($38.50/LF)",
+          "$3,226 ($43.01/LF)",
+          "$1,613 each",
+          "$1,538 ($769 each)",
+          "11 posts / 22 bags"
+        ],
+        [
+          "White Vinyl Privacy (PVC)",
+          "$3,038 ($40.50/LF)",
+          "$3,376 ($45.01/LF)",
+          "$1,688 each",
+          "$1,725 ($863 each)",
+          "11 posts / 22 bags"
+        ],
+        [
+          "Hog-Wire Framed Cedar",
+          "$2,963 ($39.50/LF)",
+          "$3,301 ($44.01/LF)",
+          "$1,651 each",
+          "$1,538 ($769 each)",
+          "11 posts / 22 bags"
+        ],
+        [
+          "Shadowbox Good-Neighbor Wood",
+          "$3,075 ($41.00/LF)",
+          "$3,413 ($45.51/LF)",
+          "$1,707 each",
+          "$1,650 ($825 each)",
+          "11 posts / 22 bags"
+        ],
+        [
+          "Board-on-Board Cedar Privacy",
+          "$3,450 ($46.00/LF)",
+          "$3,788 ($50.51/LF)",
+          "$1,894 each",
+          "$1,875 ($938 each)",
+          "11 posts / 28 bags"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Shadowbox & White Vinyl Prevent Neighbor Disputes",
+      "text": "Standard dog-ear fences leave 2x4 rails and galvanized post hardware exposed on one yard. Upgrading from flat cedar ($3,226) to **Shadowbox Good-Neighbor Wood ($3,413)** or **White Vinyl ($3,376)** adds only **$75 to $94 per neighbor** on a 50/50 split while giving both homeowners an identical finished face."
+    },
+    {
+      "type": "h2",
+      "text": "50-LF vs. 100-LF Scaling & Written Neighbor Split Agreements"
+    },
+    {
+      "type": "p",
+      "text": "Before tearing down an old boundary line, confirm state and local fence law. California Civil Code §841 establishes a presumption of equal 50/50 benefit for shared residential boundary fences after 30-day written notice, and several Midwest agricultural codes regulate partition fences—yet in most US states, a neighbor has zero legal obligation to contribute unless they sign a written cost-sharing agreement beforehand."
+    },
+    {
+      "type": "p",
+      "text": "If your neighbor declines to split costs, keep 100% of your new posts 2 to 6 inches inside your own surveyed property line so you retain sole ownership—and never nail your new rails onto a neighbor's corner post without written permission."
+    },
+    {
+      "type": "table",
+      "caption": "Single-Side Replacement Scaling (50 LF vs. 100 LF) & Site Add-Ons",
+      "headers": [
+        "Length / Condition Factor",
+        "50-LF Line (8 Posts)",
+        "75-LF Line (11 Posts)",
+        "100-LF Line (14 Posts)"
+      ],
+      "rows": [
+        [
+          "6-Ft Treated Pine (w/ Tear-Out)",
+          "$1,775 ($700 DIY)",
+          "$2,663 ($1,050 DIY)",
+          "$3,550 ($1,400 DIY)"
+        ],
+        [
+          "6-Ft Western Red Cedar (w/ Tear-Out)",
+          "$2,150 ($1,025 DIY)",
+          "$3,226 ($1,538 DIY)",
+          "$4,300 ($2,050 DIY)"
+        ],
+        [
+          "6-Ft White Vinyl (w/ Tear-Out)",
+          "$2,250 ($1,150 DIY)",
+          "$3,376 ($1,725 DIY)",
+          "$4,500 ($2,300 DIY)"
+        ],
+        [
+          "Included Tear-Out Allowance ($4.50/LF)",
+          "$225",
+          "$338",
+          "$450"
+        ],
+        [
+          "42\"+ Northern Frost Concrete",
+          "22 bags (vs. 16)",
+          "30 bags (vs. 22)",
+          "38 bags (vs. 28)"
+        ],
+        [
+          "Single-Line Boundary Survey",
+          "+$450–$650 if pins lost",
+          "+$450–$650 if pins lost",
+          "+$450–$650 if pins lost"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Handling Old Concrete Footings & Terminal Corner Tie-Ins"
+    },
+    {
+      "type": "p",
+      "text": "When replacing only one side of an existing fenced yard, your old posts sit directly inline with both end corners. Rather than smashing out concrete adjacent to a neighbor's intact back fence post, shift your new post layout slightly inward by 12 to 18 inches along the line—digging clean virgin soil while setting dedicated terminal posts 2 inches clear of existing end corners."
+    },
+    {
+      "type": "h2",
+      "text": "Containing Pets & Stopping Neighbor-Dog Digging Along the Line"
+    },
+    {
+      "type": "p",
+      "text": "Tearing down 75 feet of fence opens both backyards for 2 to 3 days while concrete cures, and new side fences often trigger fence-fighting or digging between adjacent pets. These fencing barriers keep both yards secure during and after replacement:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hog-wire builds & instant temporary tear-out containment:** A **14-Gauge Black Vinyl-Coated Welded Wire Roll (4ft x 50ft / 100ft, 2\"x4\" Mesh)** staples or clamps onto cedar frames for modern open-view neighbor lines—or clips quickly to temporary T-posts to keep both households' dogs separated while new concrete cures.",
+        "**Stopping dogs from digging under the shared line:** A **19-Gauge 1/2-Inch Galvanized Hardware Cloth Roll (24\"/36\" x 50ft)** installs in a shallow 10-inch L-trench along the base of the new fence, blocking pets, rabbits, and snakes without offending your neighbor's lawn aesthetics.",
+        "**Acreage & rural boundary livestock/deer protection:** Where a shared 75-to-100-foot replacement sits on rural or semi-rural acreage bordering deer woods or neighbor livestock, a **Solar Low-Impedance Electric Fence Energizer (5–30 Mile Rating)** (0.15–1.5 Joule weatherproof solar unit on a T-post with ground rod) protects new boundary wire from leaning animals."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "4-Point Written Neighbor Agreement Checklist",
+      "text": "Before signing a contractor proposal on a shared line, write a one-page email or letter signed by both owners confirming: (1) **exact material, height, and good-side orientation**; (2) **total price and 50/50 dollar split**; (3) **who removes vegetation/sheds blocking the line**; and (4) **future staining or repair ownership**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Plan for Replacing One Side of a Shared Fence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Find property corner pins or split a $650 survey",
+          "text": "Confirm whether the old fence sits strictly on the property line or inches inside one parcel before requesting neighbor cost sharing."
+        },
+        {
+          "name": "Get two itemized quotes showing tear-out separate from build",
+          "text": "Share written contractor estimates with your neighbor showing exact per-foot rates, $4.50/LF disposal, and the 50/50 split figure."
+        },
+        {
+          "name": "Bundle neighbors or schedule off-peak to beat minimum fees",
+          "text": "Ask your contractor to quote winter installation or combine a neighbor's rear run so a 50-to-75-LF job avoids small-ticket surcharges."
+        },
+        {
+          "name": "Set up temporary wire pet fencing before demolition day",
+          "text": "String 4-ft welded wire on step-in posts across the gap so dogs stay safely contained during the 48-hour concrete cure."
+        },
+        {
+          "name": "Bury dig-guard mesh and leave corner tie-ins independent",
+          "text": "Set your own end posts 2 inches off existing rear/front fence corners so neither yard compromises the other's structural warranty."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact single-side fence cost, tear-out disposal, and 50/50 neighbor split numbers for 50 to 100 linear feet in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to replace one side of a backyard fence?",
+      "a": "Replacing a typical 75-LF shared side fence with old fence tear-out ($338) averages $2,663 installed for 6-ft treated pine ($35.51/LF), $3,226 for cedar, $3,376 for white vinyl, and $3,413 for shadowbox wood—or $1,332 to $1,707 per neighbor on a 50/50 split."
+    },
+    {
+      "q": "Does my neighbor legally have to pay half for a shared fence?",
+      "a": "In California (Civil Code §841) and select local jurisdictions, neighbors share a statutory presumption of equal benefit after proper written notice. In most other US states, neighbors have no legal duty to split costs unless they agree in writing beforehand."
+    },
+    {
+      "q": "Can I build a fence right next to my neighbor's old fence if they refuse to split?",
+      "a": "Yes, by placing your posts 2 to 6 inches inside your own surveyed property line—though leaving a narrow dead-zone between two fences traps weeds. Many owners offer to pay 100% in exchange for written permission to tear down the rotting shared fence on the line."
+    },
+    {
+      "q": "How many posts and concrete bags does one 75-foot side fence need?",
+      "a": "At 8-foot post spacing with zero gates, 75 LF requires 11 posts and 22 bags of 80-lb concrete ($160 at $7.25/bag) for 30-inch footings, or 30 bags in 42-inch northern frost zones."
+    }
+  ],
+  "amazonProductIds": [
+    "black-vinyl-coated-welded-wire-roll-4x50",
+    "galvanized-hardware-cloth-1-2in-dig-guard",
+    "solar-electric-fence-energizer-charger"
+  ],
+  "related": [
+    "/fence-cost-by-yard-and-lot-size/",
+    "/fence-cost-calculator/",
+    "/fence-cost-by-yard-and-lot-size/100-foot-wood-privacy-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/200-foot-wood-privacy-fence-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-wireless-gate-opener-keypads-wands/"
+  ]
+}

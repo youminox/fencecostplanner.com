@@ -1,0 +1,77 @@
+{
+  "slug": "semi-transparent-stain-vs-solid-color-stain-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/semi-transparent-stain-vs-solid-color-stain-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "semi transparent stain vs solid color stain fence",
+  "title": "Semi-Transparent Stain vs. Solid Color Stain on a Fence: 10-Year Recoat Cost",
+  "seoTitle": "Semi-Transparent vs Solid Color Fence Stain: 10-Year Recoat Math",
+  "metaDescription": "Semi-transparent vs solid color fence stain: 150 sq ft/gal coverage, 10-year recoat cost on 150 LF, peel risk, plus a calculator CTA.",
+  "excerpt": "You will see how semi-transparent oil stain and solid-color acrylic stain compare on coverage, recoat interval, peel risk, and ten-year cost for a typical 150 LF backyard fence. You will also learn which wood, which exposure, and which prep routine should push you toward one finish or the other.",
+  "quickAnswer": "Semi-transparent oil stain costs roughly $0.27 per sq ft of fence face per coat in materials (150 sq ft/gal at a $40/gal planning price), needs a refresh every 2-3 years, and fades instead of peeling. Solid-color acrylic runs about $0.33 per sq ft per coat at a $50/gal planning price, wants two coats up front, and lasts 5-7 years, but it forms a film that cracks on rails and end-grain. On 150 LF of 6-ft privacy fence stained on both faces (1,800 sq ft), ten-year DIY materials land near $1,920 for semi-transparent and $1,800 for solid, before any stripping bill if the solid film fails.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a six-foot cedar privacy fence in a suburban backyard, left half finished in warm semi-transparent oil stain showing wood grain, right half in opaque solid gray-brown stain, a stain-soaked brush resting on a paint tray, soft late-afternoon sunlight, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Cedar privacy fence split between semi-transparent oil stain showing grain and an opaque solid-color stain finish"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What actually differs between the two finishes" },
+    { "type": "p", "text": "Semi-transparent stain is a thin, pigmented oil or alkyd that soaks into the wood fibers and leaves almost no surface film. You still see grain and knots, the color shifts the natural tone of cedar or pine, and when it wears out it simply fades and chalks. Solid-color stain is closer to a thinned paint. It is usually a water-borne acrylic with a high pigment load that sits partly in and partly on the wood, hides grain completely, and builds a flexible film that blocks UV much longer than a translucent finish does." },
+    { "type": "p", "text": "That film is the entire trade-off. A film can protect for five to seven years, but it can also trap moisture, split at end-grain, and peel in sheets when a fence board cups or shrinks. A penetrating stain cannot peel, but pigment is the only UV protection, so a light-toned semi-transparent on a south-facing fence is often tired after two summers. Fence pickets are thin, rough, and swell and shrink with every humidity swing, which is why the finish that moves with the board usually wins on bare wood." },
+    { "type": "h2", "text": "Coverage and materials math for 150 LF of 6-ft privacy fence" },
+    { "type": "p", "text": "Use the standard takeoff constant of 150 sq ft per gallon for rough-sawn pickets. A 150 LF run at 6 ft tall is 900 sq ft per face, or 1,800 sq ft for both faces, before you add edges and rails. That works out to 12 gallons per coat. Smooth, planed lumber can stretch toward 250 sq ft per gallon, but fence pickets drink stain like a sponge, so budget conservatively and buy 5-gallon pails to avoid color differences between batches." },
+    { "type": "p", "text": "We model semi-transparent at $40 per gallon and solid acrylic at $50 per gallon as planning figures. Substitute the shelf price at your local store. The structure of the math is what matters: semi-transparent is one coat applied often, while solid is two coats applied rarely." },
+    { "type": "table", "caption": "Ten-year DIY materials cost, 150 LF of 6-ft privacy fence, both faces (1,800 sq ft)", "headers": ["Item", "Semi-transparent oil", "Solid-color acrylic"], "rows": [["Coverage assumed", "150 sq ft/gal", "150 sq ft/gal"], ["Gallons per coat (both faces)", "12 gal", "12 gal"], ["Coats at initial application", "1 coat", "2 coats"], ["Initial materials", "$480", "$1,200"], ["Typical refresh interval", "Every 3 years", "Every 6 years"], ["Applications in 10 years", "4 (years 0, 3, 6, 9)", "2 (years 0, 6)"], ["Ten-year materials total", "$1,920", "$1,800"], ["Cost per LF per year", "$1.28", "$1.20"], ["Failure mode", "Fades, chalks", "Cracks, peels at rails"], ["Added cost if finish fails", "None, just re-coat", "Strip or sand, about 1-2 extra days"]] },
+    { "type": "p", "text": "The totals are surprisingly close. Solid color wins on paper only if it survives to year six without peeling. If you have to strip a failed film from vertical pickets, you are looking at a pressure-washing day, a chemical stripper, and often a full sanding pass on rails, which wipes out the savings quickly. Semi-transparent never needs stripping, so every dollar goes into protection instead of repair." },
+    { "type": "h2", "text": "Which wood and which exposure favor each stain" },
+    { "type": "ul", "items": [
+      "New cedar, redwood, or cypress: choose semi-transparent oil. The wood is dense with natural tannins, and you want the grain visible. Wait for the surface to accept water (sprinkle test) before staining, usually 2 to 4 weeks for cedar.",
+      "New pressure-treated pine: wait 4 to 8 weeks for the preservative carrier to dry, then use semi-transparent. Solid acrylic over damp treated pine is the classic recipe for blistering.",
+      "Weathered, gray, or patched fence with mixed boards: solid color hides mismatched repairs and graying that a translucent stain would highlight.",
+      "Full sun, west or south exposure: either mid-tone semi-transparent or solid color, because pale translucent tints fade fastest here.",
+      "Shaded, damp, north-side fence: semi-transparent with a mildewcide. Film-forming finishes hold moisture against the board and invite mold under the film.",
+      "HOA with a color palette: solid color gives you exact paint-chip control, while semi-transparent shifts with the wood species."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not put solid acrylic over an old oil stain without a test patch", "text": "Acrylic film adhesion over a heavily oiled surface can fail within a season. Scrub a 2 ft by 2 ft test panel, let it dry for 48 hours, apply the new stain, cure for a week, then try the tape test. If any color lifts, strip first or stay with oil." },
+    { "type": "h2", "text": "Application, prep, and protective gear" },
+    { "type": "p", "text": "Both finishes fail early on dirty wood, so the prep is identical. Remove gray oxidation and mildew with an oxygenated wood cleaner, rinse with a fan tip held 12 to 18 inches off the board, and let the fence dry for at least 48 hours. A pin meter reading under 15 percent moisture is the target for oil. Solid acrylic is more forgiving of surface dampness but only if the board is not saturated from a recent rain." },
+    { "type": "p", "text": "Penetrating oils such as a no-primer, self-leveling paraffinic oil stain go on with a sprayer, brush, or pad, and they do not need back-brushing if you keep a wet edge. Solid acrylic needs to be back-brushed after spraying so it pushes into the grain and does not sit as a thick skin. Either way, work two to three pickets at a time, finish a full board length before stopping, and never stain in direct afternoon sun on hot boards." },
+    { "type": "p", "text": "Overspray is a neighbor-relations problem on shared fence lines. Hang canvas drop cloths over AC condensers, patio furniture, and flower beds, and add a sheet of cardboard as a shield when you spray. Oil-stain mist and sawdust call for a half-facepiece respirator with organic vapor cartridges and sealed splash goggles; a paper dust mask does not stop solvent vapor. Dispose of oil-soaked rags flat in water or in a sealed metal can, because they can heat and ignite as the oil cures." },
+    { "type": "steps", "items": [
+      { "name": "Clean and strip graying", "text": "Apply oxygenated cleaner, scrub for 15 minutes, and rinse from top to bottom with a wide fan tip." },
+      { "name": "Dry and measure moisture", "text": "Let the fence dry for 48 hours of dry weather and confirm under 15 percent moisture on a pin meter, especially on pressure-treated lumber." },
+      { "name": "Mask and protect", "text": "Cover hardware, concrete, and plants. Keep latch hardware and hinges taped so stain does not gum up moving parts." },
+      { "name": "Apply the first coat", "text": "Coat the rails and ends first, then pickets. For solid color, back-brush each section while it is wet." },
+      { "name": "Log the date", "text": "Write the product, sheen, and coat count on a gate-hinge-side inside post so your next recoat uses a matching finish." }
+    ] },
+    { "type": "h2", "text": "How the two finishes age and when to re-coat" },
+    { "type": "p", "text": "Semi-transparent oil gives you an easy warning signal: water stops beading and the surface looks dry and pale. When a splash of water soaks in within a minute, it is time to recoat, no stripping required. In wet or high-UV climates, that is every 2 to 3 years. In mild, shaded yards a dark-tinted oil can reach four years. Because you are only adding a single thin coat each time, the cost per cycle stays flat." },
+    { "type": "p", "text": "Solid acrylic ages by crazing and edge lifting. Look first at the top of pickets and the bottom 6 inches where splash-back keeps wood wet. Once you see peeling there, spot-fixing rarely works, because moisture is already moving through the board. Plan to sand, prime the bare areas, and apply a full topcoat at that point. Over 20 years the film path usually involves at least one full strip, and that labor cost is exactly what the 20-Year Lifespan Calculator helps you price." },
+    { "type": "callout", "variant": "benchmark", "title": "Budget rule of thumb", "text": "Plan on about $1.20 to $1.30 per LF per year in stain materials for a 6-ft privacy fence stained both sides at 150 sq ft/gal. Hiring a crew roughly doubles that figure, because labor, prep, and overspray protection dominate the invoice." },
+    { "type": "h2", "text": "Decision framework" },
+    { "type": "p", "text": "Choose semi-transparent if the fence is new, if you want grain visible, or if you prefer a maintenance routine you can finish in a weekend without prep. Choose solid color if the fence is gray, patched, or color-matched to a house trim, and if you will clean it correctly and apply two full coats on dry boards. Choose neither on boards that are still wet from the lumberyard. Waiting a month costs nothing; sealing in moisture costs a restain." },
+    { "type": "p", "text": "Finally, protect what stain cannot. No stain on the face of a picket will stop ground-line rot on a post sitting in wet soil, so end-cut treatment, correct post depth, and drainage are separate budget lines. Keep sprinklers off the pickets and trim plants so air moves behind the fence; that single habit adds a year to any finish." },
+    { "type": "cta", "text": "Plug your exact fence length, height, and finish into the 20-Year Lifespan Calculator to compare repeated recoats against alternatives before you buy a pail." }
+  ],
+  "faqs": [
+    { "q": "Can I use solid color stain on a brand-new pressure-treated fence?", "a": "Only after the wood dries. New pressure-treated pine often holds enough moisture to blister a film finish, so wait 4 to 8 weeks, run the sprinkle test, and confirm under 15 percent moisture. Semi-transparent oil is the safer choice for the first two years." },
+    { "q": "Does solid color stain protect fence posts at the ground line?", "a": "No. Rot at grade is driven by wet soil, oxygen, and fungus, not UV. Use ground-contact (UC4A or UC4B) posts, set them one-third of their length in the ground and at least below your local frost line, and brush copper naphthenate on any cut ends. Stain only protects the above-ground wood." },
+    { "q": "How much stain do I need for 100 LF of 6-ft fence stained both sides?", "a": "At 150 sq ft per gallon, 100 LF at 6 ft high is 1,200 sq ft across both faces, so 8 gallons per coat. Buy one extra gallon for rails, caps, and touch-ups, and buy 5-gallon pails from a single batch to avoid mismatched tint." },
+    { "q": "Will staining my fence change its HOA or pool-barrier status?", "a": "Many HOAs restrict solid color or require approved palettes, so submit a sample board first. Staining does not alter IRC pool barrier compliance, which depends on height (at least 48 inches), picket gaps under 4 inches, and self-closing, self-latching gates, though a stained gate must still latch smoothly." }
+  ],
+  "amazonProductIds": [
+    "canvas-drop-cloths-9x12-2pk-spraying",
+    "3m-organic-vapor-respirator-goggles-kit",
+    "ready-seal-5gal-wood-fence-stain-cedar"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/20-year-cost-of-wood-vs-vinyl-fence/",
+    "/fence-material-comparisons-and-lifespan/why-wood-fence-posts-rot-at-ground-line/",
+    "/gate-hardware-latches-hinges-and-openers/best-wind-resistant-latches-for-high-gust-zones/"
+  ]
+}

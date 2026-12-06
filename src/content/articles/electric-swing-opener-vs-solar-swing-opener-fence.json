@@ -1,0 +1,77 @@
+{
+  "slug": "electric-swing-opener-vs-solar-swing-opener-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/electric-swing-opener-vs-solar-swing-opener-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electric swing opener vs solar swing opener fence",
+  "title": "120V AC vs. Solar Automatic Gate Opener: Trenching Savings & Battery Life",
+  "seoTitle": "120V AC vs Solar Swing Gate Opener: Trenching & Battery Math",
+  "metaDescription": "A 150-ft trench for a 120V gate opener runs about $2,250 while solar skips it. Compare battery life, sun hours and 20-year cost, then run the calculator.",
+  "excerpt": "You will see how trenching length, panel wattage and battery amp-hours decide between a 120V AC swing opener and a solar one. The 20-year cost table shows where each option pays back.",
+  "quickAnswer": "A 120V swing opener is cheaper to buy but needs power run to the gate, and a 150-ft trench with conduit, wire and a GFCI circuit runs about $2,250 at roughly $15/LF. A solar kit skips the trench and typically needs a 20 to 30 watt panel, 4 or more peak sun hours and a battery replaced every 3 to 5 years. Use AC when the gate sits within about 75 ft of power, and solar when it is farther or when trenching crosses roots, rock or hardscape.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic view of a wooden double swing driveway gate on a rural property with a small solar panel mounted on the cedar post and a gate opener arm attached, golden morning light, gravel drive, no text, no logos, no watermarks",
+    "alt": "Wooden double swing driveway gate with a small solar panel on a post and an opener arm attached"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Real Question Is Distance to Power" },
+    { "type": "p", "text": "Opener motors themselves are similar in price. What separates a 120V AC swing opener from a solar one is the trench. An AC system needs a protected circuit from the house panel to the gate, and the cost of that circuit scales with every foot between the two. A solar system trades that trench for a panel, a larger battery and a little less margin in December. On a short run next to the garage, AC wins easily. On a 200-ft driveway through oak roots, solar often wins by thousands." },
+    { "type": "h2", "text": "AC Power: Trench Depth and Cost" },
+    { "type": "p", "text": "Most AC swing openers run a 24V DC motor off a 120V transformer and control board, so the gate side usually only needs a 120V outlet or a low-voltage line from a nearby transformer. The code on burial depth depends on the wiring method. For 120V residential circuits up to 20 amps with GFCI protection, the National Electrical Code allows 12 inches in earth, 18 inches when run in PVC conduit and 24 inches for direct-burial UF cable. Low-voltage lines run at 30 volts or less can go 6 inches deep. Local codes vary, and an electrician or permit may be required, so budget a $125 permit allowance." },
+    { "type": "p", "text": "A complete trench with PVC conduit, wire, a GFCI breaker, a weatherproof box and restoration typically runs $10 to $25 per linear foot. At $15/LF, a 150-ft run costs about $2,250. Adding a driveway crossing, concrete saw cut or rock pushes it higher, and dense clay or tree roots add about 12 percent, with rock adding about 25 percent. Always call 811 before you trench, as a mini-excavator finds buried gas, water and fiber lines instantly." },
+    { "type": "h2", "text": "Solar Power: Panel, Battery and Sun Hours" },
+    { "type": "p", "text": "A typical solar swing kit uses a 12V battery of 7 to 35 amp-hours and a 10 to 30 watt panel. Energy math is simple. An opener drawing 4 amps for 20 seconds uses about 0.022 amp-hours per cycle, so 20 cycles per day is only about 0.45 Ah. Standby is the real drain: a control board pulling 80 milliamps all day burns about 1.9 Ah. Together that is roughly 2.4 Ah per day." },
+    { "type": "p", "text": "A 20-watt panel in 4 peak sun hours produces about 80 Wh, and after about 25 percent system losses roughly 60 Wh, or 5 Ah at 12 volts. That is twice the daily load in summer in the Sun Belt. In Minnesota or Washington in December with 2 peak sun hours, the panel produces only 2.5 Ah, which just matches the load with zero margin. A 35 Ah battery gives about 14 days of autonomy at 2.4 Ah per day, while an 18 Ah battery gives about 7 days. Size the panel up to 30 watts and the battery up to at least 18 Ah if you live north of the 42nd parallel or the gate sits in shade." },
+    { "type": "table", "caption": "20-year cost model for one 12-ft double swing gate, 150 ft from power", "headers": ["Item", "120V AC opener", "Solar opener"], "rows": [
+      ["Opener hardware (typical range)", "$900-$1,400", "$1,100-$1,700"],
+      ["Trench, conduit, wire, GFCI", "$2,250 at $15/LF", "$0"],
+      ["Permit and inspection allowance", "$125", "$0-$125"],
+      ["Electricity over 20 years", "About $150-$300", "$0"],
+      ["12V battery replacements", "$0-$200 (backup box)", "$300-$500 (4-6 swaps)"],
+      ["Estimated 20-year total", "About $3,400-$4,400", "About $1,400-$2,300"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Break-even distance", "text": "At $15/LF trenching, AC overtakes solar on cost only when the gate is within about 40 to 60 ft of a usable circuit. Beyond about 75 ft, solar is cheaper over 20 years in nearly every scenario." },
+    { "type": "h2", "text": "Safety, Backup and Gate Weight" },
+    { "type": "p", "text": "Both types must meet UL 325 entrapment protection, which means at least two independent monitored protection methods such as inherent reverse sensing plus photo eyes or edge sensors. Do not skip photo eyes to save $100. Swing openers are rated by leaf length and weight, typically 12 to 16 ft or 400 to 500 lb per leaf for residential models. A 6-ft wood leaf weighs about 90 lb, which is well within range, but a solid cedar 8-ft leaf on a windy slope can overload a light-duty motor, so choose a model rated at least 30 percent above your leaf weight." },
+    { "type": "p", "text": "AC openers lose function in outages unless you add a battery backup box, which holds 12V of reserve for about 20 to 100 cycles depending on size. Solar openers already carry that battery. Many AC installs add one anyway, and the battery backup math is covered in our gate hardware guides." },
+    { "type": "h2", "text": "Protect the Gate Leaves Themselves" },
+    { "type": "p", "text": "Automation fails faster on sagging, swollen or rotted leaves than on weak motors. A wood gate frame needs a finish and fresh-cut protection. Brush copper naphthenate on every saw cut on hinge-post tops and the bottom rails, because ground-contact-rated preservatives are the only defense on exposed end grain. Apply a solid-color acrylic stain, which covers 250 to 350 sq ft per gallon, to hide mismatched repairs on leaves older than ten years. Back-brush oil stain into the pickets with a 5-inch pad or stiff-bristle brush so it penetrates the vertical grain." },
+    { "type": "ul", "items": [
+      "Re-coat gate leaves every 2 to 3 years, since they see more movement and sun than fence panels.",
+      "Keep a 2-inch gap between the gate frame and post for seasonal swell.",
+      "Mount the opener bracket to the post with through-bolts, not lag screws, to stop torque pull-out.",
+      "Install a surge protector at the AC transformer and a solar charge-controller fuse at the panel.",
+      "Test auto-reverse and photo eyes every month."
+    ] },
+    { "type": "steps", "items": [
+      { "name": "Measure the distance to the nearest usable circuit", "text": "Pace it off and add 15 percent for turns and driveway crossings." },
+      { "name": "Price the trench", "text": "Multiply the distance by $10 to $25/LF, add the permit, and compare against the solar kit premium." },
+      { "name": "Check winter sun", "text": "Find peak sun hours for your zip code in December and make sure the panel faces south without shade." },
+      { "name": "Size the battery and panel", "text": "Use 2.4 Ah/day as a baseline and choose at least a 20-watt panel and 18 Ah battery for northern states." },
+      { "name": "Commission and test", "text": "Set force limits, install photo eyes, and run 50 test cycles before you hand the remote to family." }
+    ] },
+    { "type": "cta", "text": "Plug your gate length, slope and soil into the Fence Cost Calculator, then add the trench or solar kit as a line item in the 20-Year Lifespan Calculator to see your real total." }
+  ],
+  "faqs": [
+    { "q": "How deep must I bury power to a gate opener?", "a": "For 120V residential circuits, the NEC generally allows 12 inches in earth on GFCI-protected 20-amp circuits, 18 inches in PVC conduit, and 24 inches for direct-burial UF cable. Low-voltage lines of 30 volts or less can be 6 inches deep. Check local amendments and call 811 first." },
+    { "q": "How long does a solar gate opener battery last?", "a": "A sealed 12V AGM battery typically lasts 3 to 5 years, shorter in extreme heat. An 18 Ah battery at roughly 2.4 Ah per day of use gives about a week of autonomy without sun, while a 35 Ah unit doubles that." },
+    { "q": "Can a solar opener work in cloudy northern states?", "a": "Yes, with a larger 20 to 30 watt panel and at least an 18 Ah battery. December sun in northern states may be only 2 peak sun hours, so size for winter, face the panel south, and keep it out of shade." },
+    { "q": "What do I need to meet safety codes on an automatic gate?", "a": "Install UL 325-compliant openers with two monitored entrapment protection methods, usually inherent reverse plus photo eyes or edge sensors. If the gate also serves a pool barrier, the IRC requires a self-closing, self-latching gate that opens outward." }
+  ],
+  "amazonProductIds": [
+    "5in-stain-brush-extension-pole-pad-kit",
+    "solid-color-acrylic-wood-fence-stain-5gal",
+    "copper-green-end-cut-wood-preservative"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/vinyl-fence-yellowing-chalking-and-brittleness/",
+    "/fence-material-comparisons-and-lifespan/western-red-cedar-grades-select-tight-knot/",
+    "/gate-hardware-latches-hinges-and-openers/best-hog-wire-gate-building-frame-kits/"
+  ]
+}

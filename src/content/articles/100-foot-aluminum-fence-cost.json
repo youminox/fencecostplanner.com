@@ -1,0 +1,177 @@
+{
+  "slug": "100-foot-aluminum-fence-cost",
+  "pillar": "fence-cost-by-yard-and-lot-size",
+  "path": "/fence-cost-by-yard-and-lot-size/100-foot-aluminum-fence-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "100-foot aluminum fence cost",
+  "title": "100-Foot Black Aluminum Fence Cost: 4ft Pool & Yard Pricing",
+  "seoTitle": "100-Foot Black Aluminum Fence Cost: 4ft Pool & Yard Math",
+  "metaDescription": "100-foot black aluminum fence cost runs $30–$52/LF ($3,400 at 4ft, $4,550 at 6ft) installed, or $2,000–$2,800 DIY with 36 concrete bags. Price your run.",
+  "excerpt": "A 100-foot black aluminum ornamental fence delivers rustproof HOA curb appeal and IRC pool-code safety for $3,400 installed at 4 feet or $4,550 at 6 feet on flat loam. Review 6-ft post spacing, 36-bag concrete math, gate upgrades, and tear-out tools.",
+  "quickAnswer": "A 100-foot aluminum fence cost averages $30 to $52 per linear foot ($3,000 to $5,200) installed in black powder-coated aluminum, landing at $3,400 ($34.00/LF) for 4-foot height and $4,550 ($45.50/LF) for 6-foot height on flat loam before gates. DIY materials total $2,000 at 4ft or $2,800 at 6ft, requiring 17 panels, 18 base posts, and 36 eighty-pound bags of concrete.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic eye-level afternoon photograph of a 100-foot 4-foot matte black powder-coated aluminum ornamental picket fence enclosing a residential US backyard patio and inground pool deck, crisp 2x2 aluminum posts and flush top rail, manicured green turf, soft natural sunlight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "100-foot 4-foot black aluminum ornamental fence bordering a US residential pool patio and lawn"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "100-Foot Black Aluminum Fence Cost by Height (4ft, 6ft & 8ft)"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are enclosing a compact courtyard, replacing a rusted front-yard wrought-iron run, or isolating a backyard swimming pool, **100 linear feet (LF)** of **Black Aluminum Ornamental** fencing hits the sweet spot between wrought-iron prestige and zero-rust maintenance. Using flat-loam estimator benchmarks at **6-foot panel spacing**, a **4-foot fence** runs **$3,400** installed (`$20.00/LF` materials + `$14.00/LF` labor = `$34.00/LF`), while a **6-foot perimeter fence** runs **$4,550** installed (`$28.00/LF` materials + `$17.50/LF` labor = `$45.50/LF`)—sitting squarely inside the **$30–$52/LF ($3,000–$5,200)** national quote range."
+    },
+    {
+      "type": "p",
+      "text": "Stepping up to **8-foot commercial-grade aluminum** reaches **$6,000 ($60.00/LF)** installed (`$3,800` materials + `$2,200` labor) for heavy-wall posts and thicker rails. DIY builders who set their own 2x2 posts and screw pre-assembled 6-foot racked panels save **$1,400** (`4ft`) to **$1,750** (`6ft`) in contractor labor before gates."
+    },
+    {
+      "type": "table",
+      "caption": "100-Foot Black Aluminum Ornamental Fence Cost by Height (Flat Yard, Loam, No Gates)",
+      "headers": [
+        "Fence Height & Spec",
+        "DIY Material Rate",
+        "DIY Material Total",
+        "Contractor Labor Rate",
+        "Installed Total",
+        "Combined Rate / LF"
+      ],
+      "rows": [
+        ["4 ft Black Aluminum (Pool/HOA)", "$20.00/LF", "$2,000", "$14.00/LF", "$3,400", "$34.00/LF"],
+        ["6 ft Black Aluminum (Perimeter)", "$28.00/LF", "$2,800", "$17.50/LF", "$4,550", "$45.50/LF"],
+        ["8 ft Black Aluminum (Heavy)", "$38.00/LF", "$3,800", "$22.00/LF", "$6,000", "$60.00/LF"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 100 LF of Aluminum Uses 17 Panels & 18 Posts",
+      "text": "Standard residential aluminum panels span **6 feet wide** rather than 8 feet. Across 100 linear feet, you buy **17 panels** (16 full 6-ft sections totaling 96 ft plus one field-trimmed 4-ft end bay, or 17 equalized bays) and **18 base posts**—raising post count compared to wood or vinyl."
+    },
+    {
+      "type": "h2",
+      "text": "Complete 100-LF Post, Panel & 36-Bag Concrete Takeoff"
+    },
+    {
+      "type": "p",
+      "text": "Every 6-foot aluminum post requires **2.0 bags of 80-lb concrete** (`$7.25/bag`) because open-picket metal fences transfer wind and gate-swing stress straight into narrow 2x2 or 2.5x2.5 post footings. On a **100-LF** run with **18 base posts**, budget **36 bags of 80-lb concrete (`$261.00`)**, increasing to **38 to 40 bags (`$275.50–$290.00`)** if you add dedicated heavy-wall gate hinge posts."
+    },
+    {
+      "type": "table",
+      "caption": "DIY Material & Concrete Takeoff for 100 LF Black Aluminum (6-ft OC)",
+      "headers": [
+        "Takeoff Component",
+        "Estimating Formula (100 LF @ 6-ft OC)",
+        "Quantity",
+        "Standard Spec",
+        "Notes"
+      ],
+      "rows": [
+        ["6-Ft Pre-Assembled Panels", "ceil(100 LF ÷ 6 ft)", "17 panels", "AAMA 2604 black powder-coat", "Trim 1 panel to 4 ft at end bay"],
+        ["Line / Corner / End Posts", "17 bays + 1 terminal", "18 posts", "2\" x 2\" aluminum (.060\"–.075\")", "Order blank/line/corner punchings"],
+        ["Heavy-Wall Gate Posts", "Upgrade for walk/drive openings", "2 posts (if gated)", "2\" or 2.5\" (.125\" wall)", "Prevents gate latch sag"],
+        ["80-lb Concrete Mix Bags", "2.0 bags × 18 base posts", "36 bags", "$7.25 / bag ($261.00 total)", "Add 2–4 bags for deep gates"],
+        ["Caps & Self-Tapping Screws", "1 cap + 6–8 screws per post", "18+ sets", "410 stainless painted black", "Included with most panel kits"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gates, Slope Racking, Soil & Old-Fence Tear-Out Costs"
+    },
+    {
+      "type": "p",
+      "text": "Welded aluminum gates match panel profiles seamlessly and resist warping, though their custom welded construction costs more than chain-link: a single **walk gate** adds **$460** installed (`$3,860` at 4ft / `$5,010` at 6ft), while adding a **double drive gate** (**`+$1,320`**) raises combined installed totals with both gates to **$5,180** (`4ft`) or **$6,330** (`6ft`)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Moderate Slope / Racked (+14%):** Adds **$476** at 4ft (`$3,876`) or **$637** at 6ft (`$5,187`)—aluminum rackable panels angle smoothly up to 25–30 degrees so bottom rails hug sloped lawns.",
+        "**Steep Slope / Stepped (+28%):** Adds **$952** at 4ft (`$4,352`) or **$1,274** at 6ft (`$5,824`) when steep drops require taller posts and stepped panel brackets.",
+        "**Dense Clay or Roots (+12%) / Rocky Caliche (+25%):** Clay adds **$408** (`4ft`) / **$546** (`6ft`), while rocky limestone adds **$850** (`4ft`) / **$1,138** (`6ft`).",
+        "**Tear-Out, Permit & Survey:** Removing 100 LF of rotted wood or rusted iron costs **$450** (`$4.50/LF`), permits average **$125**, and a boundary pin survey adds **$650**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "IRC Pool Codes, HOA Approval & 811 Digging Rules",
+      "text": "Black aluminum is **HOA-friendly**, **pool-code eligible**, and rated to **130 mph wind gusts** thanks to open picket spacing. To pass **IRC swimming pool barrier inspections** on a 4-foot (48-inch) fence, order the **pool-code profile** (flush bottom rail, at least **45 inches** between bottom and middle horizontal rails to eliminate footholds, picket gaps under **4 inches**, self-closing hinges, and a magnetic latch mounted **54 inches** above grade). Call **811** 2 to 3 days before digging 18 holes, and dig footings below frost depth (36–48 inches in northern states) or one-third post length."
+    },
+    {
+      "type": "h2",
+      "text": "35-Year Lifespan, 20-Year Upkeep & Tear-Out / Mixing Tools"
+    },
+    {
+      "type": "p",
+      "text": "With a **35-year rated lifespan**, black aluminum carries virtually zero upkeep: estimator benchmarks budget **$0.30/LF ($30)** per **12-year** wash, touch-up paint, and gate-hinge tune-up cycle, keeping 20-year installed ownership near **$3,430** (`4ft`) or **$4,580** (`6ft`). On a 100-LF replacement project, pulling old wood posts or rusted metal footings yourself saves the **$450** contractor tear-out fee. A [heavy-duty lever-action fence post and concrete slug puller jack](https://www.amazon.com/s?k=heavy+duty+fence+post+puller+lever+jack&tag=fencecostplanner.com-20) (`3,000 lb` mechanical chain/lever lift with wide steel footing) extracts stubborn rotted posts and attached concrete balls vertically without tearing up lawn turf. If your 100-foot line crosses compacted clay, tree roots, or Southwestern caliche, pairing a rotary demolition hammer with an [SDS-Max forged clay spade chisel bit](https://www.amazon.com/s?k=SDS+Max+clay+spade+chisel+bit+digging&tag=fencecostplanner.com-20) (`4.5\" x 17\"` tempered alloy steel) breaks through hardpan in minutes. Finally, blending 36 concrete bags cleanly in a [heavy-duty HDPE concrete mixing tub and perforated hoe](https://www.amazon.com/s?k=heavy+duty+plastic+concrete+mixing+tub+mortar+hoe&tag=fencecostplanner.com-20) mixes two 80-lb bags per batch off your grass and pool pavers."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 100-LF Black Aluminum Installation Guide"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify IRC Pool Specs, HOA Rules & 811 Marks",
+          "text": "Confirm HOA approval and IRC 45-inch rail spacing if enclosing a pool, then wait for 811 underground utility marks along all 100 feet."
+        },
+        {
+          "name": "Layout 6-ft Centers & End-Bay Trim",
+          "text": "Pull string lines and mark 18 post centers at 6 feet OC, placing the trimmed 4-foot bay in the least visible rear corner rather than beside a gate."
+        },
+        {
+          "name": "Bore Holes & Mix Concrete Off the Lawn",
+          "text": "Dig 8-to-10-inch holes 30–36 inches deep (or below northern frost line) and batch-mix 2 bags of 80-lb concrete per post in a mixing tub."
+        },
+        {
+          "name": "Set & Rack Panels as You Go",
+          "text": "Unlike wood, aluminum panels slide into routed post holes—set post 1, insert panel 1, plumb post 2, and work progressively down the line."
+        },
+        {
+          "name": "Install Gate Hardware & Self-Closing Latches",
+          "text": "Set heavy-wall gate posts in concrete, cure 24 hours, then mount self-closing hinges and 54-inch pool-compliant magnetic latches."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate 4ft pool-code vs. 6ft perimeter aluminum pricing against vinyl and cedar in our [Fence Cost Calculator](/fence-cost-calculator/) or run an exact panel-and-bag sheet in the [Material & Post Takeoff Calculator](/fence-material-and-post-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 100-foot black aluminum pool fence cost installed?",
+      "a": "A 100-foot 4ft pool-code black aluminum fence averages $3,400 installed ($34.00/LF) before gates, or $3,860 with one self-closing walk gate ($460). Expect $4,550 installed for 6-foot height before gates."
+    },
+    {
+      "q": "How many posts and bags of concrete do I need for 100 feet of aluminum fence?",
+      "a": "Because aluminum panels are 6 feet wide, 100 linear feet uses 17 panels (16 full plus one trimmed 4-ft bay) and 18 base posts. At 2.0 bags of 80-lb concrete per post, buy 36 bags ($261.00 at $7.25/bag), plus 2–4 extra bags for heavy-wall gate posts."
+    },
+    {
+      "q": "Why do aluminum panels rack instead of stepping on a 100-foot sloped yard?",
+      "a": "Most residential aluminum panels feature hidden internal pivot pins that let rails angle up to 25–30 degrees while pickets remain dead vertical. Racking keeps the bottom rail tight to sloped turf so small pets cannot slip underneath."
+    },
+    {
+      "q": "Can small dogs squeeze through a standard 100-foot aluminum fence?",
+      "a": "Standard ornamental pickets leave roughly 3-13/16 to 4 inches of clear gap, which small breeds like Chihuahuas or Yorkies can slip through. Order 'puppy-picket' panels with narrow ~1.75-inch bottom spacing along the lower 18 inches if you have toy breeds."
+    }
+  ],
+  "amazonProductIds": [
+    "lever-action-fence-post-puller-jack",
+    "cordless-sds-max-rotary-hammer-clay-spade",
+    "heavy-duty-concrete-mixing-tub-hoe"
+  ],
+  "related": [
+    "/fence-cost-by-yard-and-lot-size/",
+    "/fence-cost-calculator/",
+    "/fence-cost-by-yard-and-lot-size/quarter-acre-wood-privacy-fence-cost/",
+    "/fence-cost-by-yard-and-lot-size/half-acre-vinyl-privacy-fence-cost/",
+    "/gate-hardware-latches-hinges-and-openers/best-chain-link-rolling-gate-cantilever-rollers/"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "pulling-old-concrete-fence-post-footings-cost",
+  "pillar": "gate-grading-removal-and-add-on-costs",
+  "path": "/gate-grading-removal-and-add-on-costs/pulling-old-concrete-fence-post-footings-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to remove concrete fence post footings",
+  "title": "Removing Old Concrete Post Slugs vs. Shifting New Post Spacing by 1 Foot",
+  "seoTitle": "Cost to Remove Concrete Fence Post Footings vs. Shifting 1 Ft",
+  "metaDescription": "Cost to remove concrete fence post footings runs $25–$85 per slug ($650–$2,200/yard). Learn when to pull slugs vs. shift 12 inches and run the Fence Cost Calculator.",
+  "excerpt": "Removing old concrete fence post footings costs $25 to $85 per slug—or $650 to $2,200 across a 200-LF yard—due to heavy digging and landfill weight. Shifting new post spacing by 12 inches avoids most extraction fees.",
+  "quickAnswer": "Removing old concrete fence post footings costs $25 to $85 per footing ($650 to $2,200 for a 26-post, 200-LF yard) when performed with a hydraulic post puller or mini-excavator. Cutting old posts 2 inches below grade and shifting your new 8-foot post layout by 12 inches costs $0 in extraction fees—and works cleanly everywhere except fixed corner, end, and gate posts.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic outdoor photo of a cylindrical 150-pound concrete fence post footing slug being lifted out of a backyard lawn hole using a heavy-duty orange steel lever post puller and chain, fresh soil and turf around the hole, bright daylight, no text or watermarks",
+    "alt": "Concrete fence post footing being pulled from a residential yard with a steel lever post puller"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cost to Remove Concrete Fence Post Footings (Per Slug & Full Yard)"
+    },
+    {
+      "type": "p",
+      "text": "Each 36-inch-deep fence post footing poured with two to three 80-lb bags of concrete weighs 160 to 240 lbs once cured in clay or rocky soil. Pulling 25 to 30 of those concrete slugs out of a backyard is backbreaking work—and hauling 2.5 tons of concrete to a landfill adds steep tipping fees. That is why contractors charge $25 to $85 per footing on top of basic panel tear-out."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Concrete Footing Removal Cost vs. 12-Inch Layout Shift (200-LF / 26 Posts)",
+      "headers": [
+        "Extraction / Layout Method",
+        "Cost Per Footing",
+        "26-Post Yard Total",
+        "Backfill & Turf Repair",
+        "Best Use Case"
+      ],
+      "rows": [
+        [
+          "DIY Lever Jack / Farm Jack Puller",
+          "$0 – $15 (Tool/Dump)",
+          "$120 – $350",
+          "High (Need 1–2 yds topsoil)",
+          "Small yards, 1–6 broken posts"
+        ],
+        [
+          "Pro Hydraulic Puller / Skid-Steer",
+          "$25 – $55",
+          "$650 – $1,430",
+          "Included (Soil tamped)",
+          "Full-yard replacement w/ 6-ft gate access"
+        ],
+        [
+          "Mini-Excavator / Hand Dig (Tight Lot)",
+          "$50 – $85",
+          "$1,300 – $2,210",
+          "Moderate turf disturbance",
+          "Bell-bottomed piers, roots, or caliche"
+        ],
+        [
+          "Cut 2\" Below Grade + Shift Layout 12\"",
+          "$0 – $10 (Sawzall)",
+          "$0 – $260",
+          "Minimal (Covers w/ 2\" sod)",
+          "Standard line posts in open lawn"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Shifting New Posts by 1 Foot Works—And When It Doesn't"
+    },
+    {
+      "type": "p",
+      "text": "The smartest way to save $650 to $1,500 on a fence replacement is to shift your new post centers 12 to 18 inches down the line from the old footings. You cut the old wood or steel posts 2 inches below soil level with a reciprocating saw, tamp 2 inches of topsoil over the buried concrete, and auger clean new holes in undisturbed dirt."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Where shifting works: All intermediate line posts along straight 40-ft to 150-ft fence runs. Undisturbed soil 12 inches away actually holds a new post tighter than a huge crater left by pulling an old slug.",
+        "Where you MUST pull the old slug: Property-line corners, house tie-in posts, and gate hinge/latch posts. You cannot shift a corner post 12 inches onto your neighbor's lot or narrow a 42-inch walk gate opening.",
+        "Watch out for buried utility lines: Always call 811 before augering shifted post holes, especially near house corners where gas, fiber, and sprinkler lines converge."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Pour New Concrete Directly Over a Shallow Cut Stub",
+      "text": "If you abandon an old concrete footing 2 inches below grade, never try to auger your new post hole in the same spot. You need at least 10 to 12 inches of undisturbed earth between the old concrete edge and the new auger bit."
+    },
+    {
+      "type": "h2",
+      "text": "Disposal & Landfill Weight Math for Old Concrete Piers"
+    },
+    {
+      "type": "p",
+      "text": "Pulling 26 concrete slugs out of the ground is only half the job—each 180-lb pier adds up to roughly 2.3 tons of inert concrete debris. Many municipal trash haulers prohibit concrete in standard household dumpsters, forcing you to rent a dedicated heavy-debris concrete roll-off ($425–$650) or haul loads to a concrete recycler ($35–$65 per load)."
+    },
+    {
+      "type": "h2",
+      "text": "DIY Concrete Slug Extraction Without Ruining Your Back"
+    },
+    {
+      "type": "p",
+      "text": "If you have 4 to 8 corner or gate footings that must come out, skip the hand shovel and use mechanical leverage:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Leave 18 Inches of Old Post Above Ground",
+          "text": "Do not saw the old post flush before pulling! Leaving an 18-inch to 24-inch stub gives a chain or high-lift farm jack a clean bite point."
+        },
+        {
+          "name": "Use a High-Lift Farm Jack + Chain ($75–$120)",
+          "text": "Set a 48-inch steel farm jack on a 2x10 scrap wood pad to distribute weight on your lawn, wrap a Grade-70 tow chain around the concrete neck or post stub, and ratchet straight up."
+        },
+        {
+          "name": "Break Bell-Bottomed Concrete in Clay Soil",
+          "text": "If a mushroomed concrete collar refuses to budge, dig down 12 inches on one side only and flood the hole with water overnight to break soil suction."
+        },
+        {
+          "name": "Upgrade Gate Hardware While Resetting Gate Posts",
+          "text": "When replacing old gate footings, reset 6x6 posts 36 inches deep and upgrade to pool-safe or heavy-duty hardware such as a MagnaLatch Top-Pull Safety Gate Latch, Adjustable Tension Self-Closing Gate Hinges, or a Two-Sided Key-Lockable Gravity Gate Latch."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hidden Backfill Cost After Pulling 26 Slugs",
+      "text": "Pulling 26 concrete footings leaves 26 gaping craters that swallow roughly 1.5 to 2 cubic yards of dirt. If you aren't setting new posts in those exact holes, budget $90 to $180 for screened topsoil and grass seed."
+    },
+    {
+      "type": "h2",
+      "text": "Setting New Posts After Extraction: Compaction & Foam vs. Concrete"
+    },
+    {
+      "type": "p",
+      "text": "If you pull an old concrete slug and must set a new gate or corner post in that exact same footprint, tamp crushed gravel into the bottom 4 inches of the oversized cavity so the new pier rests on firm bearing soil. Pour 3 to 4 bags of 80-lb wet-mixed concrete ($7.25/bag) for gate posts, or use expanding polyurethane post foam on standard line posts once the surrounding soil is compacted."
+    },
+    {
+      "type": "cta",
+      "text": "Comparing full concrete extraction against a shifted post layout? Run your linear footage, tear-out toggle, and concrete bag count in the Fence Cost Calculator or Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to remove concrete fence post footings?",
+      "a": "Professional extraction costs $25 to $85 per concrete footing depending on yard access, soil hardness, and disposal fees—totaling $650 to $2,200 for a 200-linear-foot yard with 26 posts."
+    },
+    {
+      "q": "Is it okay to leave old concrete fence footings in the ground?",
+      "a": "Yes, for intermediate line posts. Cutting the old post 2 inches below grade and shifting your new 8-foot post spacing by 12 inches is standard industry practice and saves hundreds of dollars."
+    },
+    {
+      "q": "Can I reuse old concrete fence post holes for a new fence?",
+      "a": "No—unless the old post was a galvanized steel pipe that you are replacing with the exact same diameter pipe, or you chisel out 100% of the old concrete slug. Pouring a new post inside a half-broken old footing traps water and fails early."
+    },
+    {
+      "q": "How do you pull a concrete fence post without a tractor?",
+      "a": "Wrap a tow chain around the base of the post (or lag-bolt a 2x4 cleat onto the wood) and lift it vertically using a 48-inch steel farm jack resting on a wide wooden block."
+    }
+  ],
+  "amazonProductIds": [
+    "magnalatch-pool-code-safety-gate-latch",
+    "heavy-duty-self-closing-gate-hinges-pair",
+    "two-sided-key-lockable-gravity-gate-latch"
+  ],
+  "related": [
+    "/gate-grading-removal-and-add-on-costs/",
+    "/fence-cost-calculator/",
+    "/gate-grading-removal-and-add-on-costs/smart-wifi-gate-opener-keypad-upgrade-cost/",
+    "/gate-grading-removal-and-add-on-costs/seasonal-storm-brace-damage-emergency-repair/",
+    "/gate-hardware-latches-hinges-and-openers/best-hinges-for-6ft-cedar-privacy-gates/"
+  ]
+}

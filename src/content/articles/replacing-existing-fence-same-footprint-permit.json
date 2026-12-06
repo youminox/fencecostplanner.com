@@ -1,0 +1,177 @@
+{
+  "slug": "replacing-existing-fence-same-footprint-permit",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/replacing-existing-fence-same-footprint-permit/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "do you need permit to replace existing fence",
+  "title": "Like-for-Like Fence Replacement: When Cities Waive Permits vs. Require New Ones",
+  "seoTitle": "Permit to Replace Existing Fence: Same-Footprint Rules",
+  "metaDescription": "Do you need a permit to replace an existing fence? Learn 50% repair thresholds, grandfathered setbacks, and $4.50/LF tear-out. Use our Calculator.",
+  "excerpt": "Avoid stop-work orders when rebuilding an old fence on the same footprint. Explains municipal 25%–50% replacement thresholds, lost grandfathered setbacks, pool-code triggers, and why 811 locates are still mandatory.",
+  "quickAnswer": "Most US cities waive building permits only for minor spot repairs—replacing a few rotted pickets, one or two 4x4 posts, or under 25% to 50% of a fence run—and require a new permit ($45–$150, $125 typical allowance) for a full tear-out and rebuild even on the exact same footprint. Changing height (e.g., 4 ft to 6 ft), switching materials (chain-link to solid vinyl), or replacing a grandfathered corner fence almost always triggers a fresh permit and current setback compliance.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Split-view realistic photograph of a US backyard fence replacement in progress: half of an old gray leaning wood fence torn out with fresh 36-inch post holes dug beside string lines, and newly installed 6-foot cedar privacy panels on the other half, bright morning sunlight, no text, no logos, no watermarks.",
+    "alt": "Backyard wood fence replacement showing old pickets next to newly installed cedar panels on string line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 'Same-Footprint' Myth That Triggers Stop-Work Orders"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners frequently assume that tearing down a 20-year-old fence and setting new posts in the exact same holes requires zero city paperwork. While that holds true for replacing five storm-damaged pickets or a single rotted 4x4 post, most US municipal building codes draw a sharp line between 'maintenance/repair' and 'replacement.'"
+    },
+    {
+      "type": "p",
+      "text": "Once your project replaces more than 25% to 50% of a continuous fence run—or swaps out more than 3 to 5 posts in a 12-month period—cities classify it as a new structure. If a building inspector spots a crew pulling 20 concrete plugs without a permit posted on the front window, they can issue an immediate stop-work order and double the permit fee."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Replacing a Grandfathered Fence Can Lose Your Old Setback",
+      "text": "If your 1985 fence sits 2 feet inside a corner sight triangle or straddles a modern 5-foot drainage easement, it may be legally 'grandfathered' only as long as it stands. Tearing down more than 50% of that run usually forfeits grandfathered status, forcing the replacement to meet today's setbacks and height caps."
+    },
+    {
+      "type": "h2",
+      "text": "Repair vs. Full Replacement Permit Rules Across US Cities"
+    },
+    {
+      "type": "p",
+      "text": "Use this benchmark table to gauge whether your project qualifies as permit-exempt maintenance or requires a full site-plan submission and HOA Architectural Review."
+    },
+    {
+      "type": "table",
+      "caption": "Like-for-Like Fence Replacement: Permit & HOA Trigger Matrix",
+      "headers": [
+        "Scope of Work",
+        "Typical City Permit Rule",
+        "HOA ARC Approval",
+        "Cost & Labor Impact"
+      ],
+      "rows": [
+        [
+          "Spot Repair (<25% of run; 1–3 posts)",
+          "Usually Permit-Exempt",
+          "Exempt if exact color/style match",
+          "$185–$450/post pro; $32–$55 DIY"
+        ],
+        [
+          "Full Tear-Out & Rebuild (Same Material/Height)",
+          "Permit Required in ~65% of Cities",
+          "Often Required (Check CC&Rs)",
+          "+$4.50/LF tear-out + $125 permit allowance"
+        ],
+        [
+          "Height Upgrade (e.g., 4 ft to 6 ft or 6 ft to 8 ft)",
+          "Permit Always Required",
+          "Strict ARC Approval Required",
+          "8-ft fences often need engineered wind footings"
+        ],
+        [
+          "Material Swap (Chain-Link to Cedar or Vinyl)",
+          "Permit Required in Most Cities",
+          "Strict ARC Approval Required",
+          "Changes wind load & sightline opacity"
+        ],
+        [
+          "Pool Enclosure Fence Replacement",
+          "Permit + Final Inspection Mandatory",
+          "Required + IRC Safety Compliance",
+          "Must meet 48\" height & 54\" self-latching gates"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why You Still Must Call 811 When Reusing Old Post Locations"
+    },
+    {
+      "type": "p",
+      "text": "Never skip an 811 utility locate just because 'there was already a fence here.' Over the past 15 to 20 years, telecom companies have bored shallow fiber-optic cables, and homeowners have added irrigation zones or low-voltage landscape wiring directly beneath old fence lines. Furthermore, a new 6-foot privacy fence typically requires 30- to 36-inch post depths—often 6 to 12 inches deeper than a 1990s chain-link or split-rail post."
+    },
+    {
+      "type": "p",
+      "text": "Pro tip for estimators: if old concrete plugs are impossible to extract without damaging nearby tree roots or utility lines, offset your new post layout by 12 to 18 inches along the string line (starting your first bay at 6 feet instead of 8 feet) so every new hole hits undisturbed soil."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Layout Gear for Clean Same-Footprint Rebuilds"
+    },
+    {
+      "type": "p",
+      "text": "If you are tackling a same-footprint replacement DIY, upgrading your fasteners and layout tools prevents the exact rot and leaning failures that killed the old fence:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Self-Leveling Outdoor Green Cross-Line Laser Level with Pulse Mode & Receiver: Projects crisp horizontal benchmarks up to 197 ft across the yard so your new post heights and top rails align cleanly across sloped grades.",
+        "Hot-Dipped Galvanized or 304 Stainless Ring-Shank Fence Nails (1-7/8\"–2-1/4\"): Ring-shank grip stops cedar boards from cupping loose over time, and 304 stainless eliminates black tannin streaks.",
+        "5-lb Tub #9 x 1-5/8\" & #9 x 2-1/2\" Star-Drive Exterior Fence Screws: Ceramic-coated ACQ-safe T-25 Torx screws for rails and high-wind picket corners—zero cam-out and zero rust bleed."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Same-Footprint Replacement Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call Zoning Before Pulling Old Posts",
+          "text": "Ask your city building desk two quick questions: 'What percentage of fence replacement triggers a permit?' and 'Is my existing fence line grandfathered or compliant with current setbacks?'"
+        },
+        {
+          "name": "Check HOA Covenants & Neighbor Tie-Ins",
+          "text": "If the old fence sits on a shared lot line, notify your neighbor in writing before demolition—especially if their fence ties into your corner post."
+        },
+        {
+          "name": "Submit an 811 Locate Ticket 72 Hours Ahead",
+          "text": "Mark your proposed fence line with white paint or flags so utility locators clear the full 36-inch digging depth."
+        },
+        {
+          "name": "Pull Old Footings & Crown New Concrete",
+          "text": "Budget $4.50/LF if hiring out tear-out and haul-away, and crown each new concrete collar slightly above grade to shed water away from 4x4 posts."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Budgeting a full tear-out and same-footprint fence rebuild? Factor in $4.50/LF demolition, permit allowances, and new post concrete in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I reuse my old 4x4 wood posts when replacing fence pickets and rails?",
+      "a": "Only if every post is rock-solid at ground level. Probe the base of each post with a flathead screwdriver; if the wood is soft within 2 inches of the concrete collar, replace the post now—new cedar pickets will outlast a 15-year-old post by a decade."
+    },
+    {
+      "q": "Do I need a new property survey if I replace a fence in the exact same spot?",
+      "a": "Usually not if your closing survey already shows the fence inside your property line. However, if the old fence was built before you bought the home and sits suspiciously close to a neighbor's driveway or alley, a $650 boundary stakeout prevents costly encroachment."
+    },
+    {
+      "q": "Can I replace a 6-foot wood fence with a 6-foot vinyl fence without a permit?",
+      "a": "In many cities, switching materials triggers a permit because vinyl privacy panels catch full wind loads and must meet local wind-rating and HOA material rules. Always verify before ordering non-returnable vinyl panels."
+    },
+    {
+      "q": "What happens if I replace my fence without a permit and get caught?",
+      "a": "Cities typically issue a stop-work order, charge a double permit fee ($250+ instead of $125), and require an exposed footing inspection—meaning you may have to dig beside cured concrete to prove 30- to 36-inch post depth."
+    }
+  ],
+  "amazonProductIds": [
+    "hot-dipped-galvanized-ring-shank-fence-nails",
+    "exterior-star-drive-coated-fence-screws-5lb",
+    "outdoor-green-rotary-cross-line-laser-level"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/neighbor-refuses-to-pay-for-shared-fence/",
+    "/fence-permits-property-lines-and-hoa-rules/hoa-fence-stain-color-palette-rules/",
+    "/gate-hardware-latches-hinges-and-openers/best-lockable-pool-gate-drop-rods/"
+  ]
+}

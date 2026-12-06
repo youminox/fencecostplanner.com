@@ -1,0 +1,154 @@
+{
+  "slug": "how-many-bags-of-concrete-per-fence-post",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/how-many-bags-of-concrete-per-fence-post/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many bags of concrete per fence post",
+  "title": "How Many Bags of Concrete Per Fence Post? 50-lb, 60-lb & 80-lb Bag Chart",
+  "seoTitle": "Bags of Concrete Per Fence Post: 50-lb, 60-lb & 80-lb Chart",
+  "metaDescription": "Calculate exact 50-lb, 60-lb, and 80-lb concrete bags per fence post by hole width and depth, with $7.25/bag math and post-volume subtraction.",
+  "excerpt": "Stop guessing at the pallet aisle and hauling home 15 extra bags of concrete—or running short mid-pour. Use our exact cylinder-minus-post volume chart covering 50-lb, 60-lb, and 80-lb concrete bags across all standard US fence post sizes.",
+  "quickAnswer": "A standard 4x4 fence post in a 10-inch wide, 30-to-36-inch deep hole needs 2 to 3 bags of 80-lb concrete ($14.50–$21.75/post at $7.25/bag), 2.5 to 4 bags of 60-lb concrete, or 3 to 4.5 bags of 50-lb fast-setting concrete. Subtract the post's displaced volume and add 10% waste for uneven auger walls.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic stack of 80-lb gray concrete mix bags on a wooden pallet in a suburban driveway next to freshly dug fence post holes and a mixing wheelbarrow, bright natural daylight, zero readable brand logos or text.",
+    "alt": "Pallet of concrete mix bags in a suburban driveway beside freshly dug fence post holes"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cubic-Foot Yields: 50-lb vs. 60-lb vs. 80-lb Concrete Bags"
+    },
+    {
+      "type": "p",
+      "text": "Concrete bags are sold by weight, but fence holes are filled by volume. Knowing the cured cubic-foot yield of each bag size lets you convert between 50-lb, 60-lb, and 80-lb bags accurately:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "80-lb Standard Concrete Bag: Yields 0.60 cubic feet (1,037 cubic inches). Best value per cubic foot ($7.25/bag = $12.08 per cu. ft.) when mixing by wheelbarrow or tub.",
+        "60-lb Standard Concrete Bag: Yields 0.45 cubic feet (778 cubic inches). Easier on your lower back—3 bags of 60-lb equal roughly 2.25 bags of 80-lb.",
+        "50-lb Fast-Setting Concrete Bag: Yields 0.375 cubic feet (648 cubic inches). Sets in 20–40 minutes without premixing, ideal for gate posts or solo builds, though it takes 1.6x as many bags as 80-lb mix."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Cylinder-Minus-Post Formula",
+      "text": "Concrete Volume (cu. ft.) = [π × (Hole Radius in inches)² × Concrete Depth in inches − (Post Width² × Concrete Depth)] ÷ 1,728. Divide by 0.60 for 80-lb bags, 0.45 for 60-lb bags, or 0.375 for 50-lb bags—then add 10% for flared hole walls."
+    },
+    {
+      "type": "h2",
+      "text": "Master Concrete Bag Chart by Hole Size & Bag Weight"
+    },
+    {
+      "type": "p",
+      "text": "The table below already subtracts the volume displaced by the post (3.5\"×3.5\" for 4x4, 5.5\"×5.5\" for 6x6) and assumes a 4-inch gravel drainage pad at the bottom of the hole with concrete poured to 1 inch above grade."
+    },
+    {
+      "type": "table",
+      "caption": "Concrete Bags Required Per Fence Post (After Subtracting Post Displacement)",
+      "headers": [
+        "Post & Hole Size",
+        "Net Concrete Volume",
+        "80-lb Bags (0.60 cu ft)",
+        "60-lb Bags (0.45 cu ft)",
+        "50-lb Bags (0.375 cu ft)"
+      ],
+      "rows": [
+        ["4x4 in 8\" × 24\" hole", "0.49 cu. ft.", "1.0 bag", "1.25 bags", "1.5 bags"],
+        ["4x4 in 10\" × 30\" hole", "1.14 cu. ft.", "2.0 bags", "2.75 bags", "3.25 bags"],
+        ["4x4 in 10\" × 36\" hole", "1.40 cu. ft.", "2.5 bags", "3.25 bags", "3.75 bags"],
+        ["4x4 in 12\" × 36\" hole", "2.10 cu. ft.", "3.5 bags", "4.75 bags", "5.75 bags"],
+        ["5x5 Vinyl in 12\" × 36\" hole", "1.83 cu. ft.", "3.25 bags", "4.25 bags", "5.0 bags"],
+        ["6x6 Gate in 14\" × 42\" hole", "3.20 cu. ft.", "5.5 bags", "7.25 bags", "8.75 bags"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wet-Mix vs. Dry-Pour vs. Expanding Polyurethane Foam"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners often ask whether they can dump dry concrete straight into the hole and pour water on top. For 50-lb fast-setting mixes labeled specifically for dry-pour, that method works in moist soil—though you should still jab a rebar rod or stick through the mix to eliminate dry pockets. Standard 80-lb concrete bags should always be wet-mixed before pouring; dry-pouring 80-lb mix leaves crumbly, uncured cores inside deep 36-inch holes."
+    },
+    {
+      "type": "p",
+      "text": "If hauling 5,000 pounds of concrete bags across a landscaped yard is impractical, two-part expanding polyurethane foam pouches ($19.50/pouch) replace roughly two bags of concrete per pouch and cure rigid in 15–30 minutes—though foam is best reserved for line posts rather than heavy 6x6 driveway gates."
+    },
+    {
+      "type": "h2",
+      "text": "Post-Base & Stiffener Hardware That Protects Concrete Footings"
+    },
+    {
+      "type": "p",
+      "text": "Setting posts in concrete only lasts if the post itself resists rot and hinge sag:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "6x6 Gate Post Standoffs: When bolting a heavy gate post onto a poured concrete pier or curb, a Heavy-Duty 6x6 Structural Post Base Anchor for Gate & Corner Posts elevates the wood 1 inch off the concrete to prevent end-grain wicking.",
+        "Vinyl Gate Reinforcement: Always drop an Internal Galvanized Steel 5x5 Vinyl Gate Post Stiffener Insert (8 ft) down inside hollow 5x5 PVC gate posts before pouring concrete around the exterior.",
+        "Repairing Rotted Wood in Old Footings: If an older 4x4 snapped at ground level but the concrete collar is still solid, drive a Heavy-Gauge Steel 4x4 Fence Post Repair Anchor Stake into the existing concrete instead of jackhammering out 200 lbs of cured footing."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Ordering & Pouring Concrete Without Waste"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Separate line posts from gate/corner posts",
+          "text": "Count your 10-inch line holes and 14-inch gate holes separately so you do not under-order for your heavy terminal footings."
+        },
+        {
+          "name": "Add 10% overage for auger flare and spill",
+          "text": "Rocky soil and tree roots often widen holes by 1–2 inches; rounding your total bag count up by 10% prevents a mid-pour hardware store run."
+        },
+        {
+          "name": "Slope the top collar above grade",
+          "text": "Trowel the top of every pour into a slight dome 1 inch above the lawn so rainwater sheds away from the wood post."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Skip the manual cylinder math—enter your fence length, post spacing, and hole size into our Material & Post Takeoff Calculator to get your exact 80-lb or 60-lb concrete bag count."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 1 bag of 80-lb concrete enough for a fence post?",
+      "a": "Only for a shallow 4-ft fence post in an 8-inch wide by 24-inch deep hole. Any 6-ft or 8-ft privacy fence post in a 10-inch or 12-inch hole at 30 to 42 inches deep requires 2 to 5 bags of 80-lb concrete."
+    },
+    {
+      "q": "How many 80-lb bags of concrete come on a pallet?",
+      "a": "A standard US home-center pallet holds 42 bags of 80-lb concrete (3,360 lbs total—which exceeds the payload of most half-ton pickup trucks, so check your truck's payload sticker or schedule flatbed delivery)."
+    },
+    {
+      "q": "Can I mix 80-lb concrete right in the fence post hole?",
+      "a": "No—dry-pouring and poking standard 80-lb concrete in the hole leaves unmixed pockets and weakens compressive strength. Always wet-mix 80-lb bags in a wheelbarrow, mixing tub, or drum mixer before pouring."
+    },
+    {
+      "q": "How long should concrete cure before hanging fence rails and gates?",
+      "a": "Standard 80-lb concrete reaches enough initial set to attach light 2x4 rails after 24 hours, but wait a full 48 to 72 hours before hanging heavy walk gates or double driveway gates on the hinge post."
+    }
+  ],
+  "amazonProductIds": [
+    "heavy-duty-6x6-post-base-standoff-anchor",
+    "vinyl-fence-post-internal-steel-insert-stiffener",
+    "simpson-ez-mender-post-repair-plate"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/converting-square-feet-lot-to-fence-linear-feet/",
+    "/fence-post-concrete-and-takeoff-math/frost-depth-map-for-us-fence-footings/",
+    "/gate-hardware-latches-hinges-and-openers/best-latches-for-chain-link-walk-gates/"
+  ]
+}

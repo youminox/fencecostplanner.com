@@ -1,0 +1,167 @@
+{
+  "slug": "how-to-tell-if-fence-needs-repair-or-replacement",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/how-to-tell-if-fence-needs-repair-or-replacement/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "repair vs replace old fence cost",
+  "title": "Repair vs. Full Replacement: The 35% Structural Rule for Aging Fences",
+  "seoTitle": "Repair vs Replace Old Fence: The 35% Structural Rule With $/LF Math",
+  "metaDescription": "Repair vs replace old fence cost: use the 35% post-and-dollar rule on a 100 LF pine fence ($3,550 teardown-and-rebuild), then run your yard in the calculator.",
+  "excerpt": "Most failing fences are not a coin flip. A 35% rule on failed posts and on repair dollars tells you whether to patch or rebuild, and this guide shows the math on a real 100 LF run.",
+  "quickAnswer": "Replace the fence when more than 35% of the posts have failed at the ground line or when the repair quote exceeds 35% of full replacement cost. On a 100 LF, 6-ft treated pine fence, replacement runs about $3,550 ($31/LF installed plus $4.50/LF tear-out), so the repair ceiling is roughly $1,240; below that, patching wins on annual cost.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a weathered gray 6-ft wood privacy fence in a suburban backyard, one 4x4 post leaning with visible ground-line rot and a hand holding a flathead screwdriver probing the soft wood, low-angle morning sunlight, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Homeowner probing a rotted wood fence post at the ground line with a screwdriver to decide between repair and replacement"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 35% structural rule, stated in numbers"
+    },
+    {
+      "type": "p",
+      "text": "Fence contractors rarely say it out loud, but they run the same two tests on every aging fence. First: what share of the posts has lost its grip on the ground? Second: does the repair bill approach the price of starting over? When either number crosses roughly 35%, patching stops making financial sense, because the remaining sound components (rails, pickets, hardware) are usually the same age as the failed ones and are about to follow."
+    },
+    {
+      "type": "p",
+      "text": "Posts are the structure. A privacy fence on 8-ft spacing carries about 13 posts per 100 LF, and each one resists wind load as a cantilever fixed at the footing. Once rot or frost heave compromises more than one post in three, the load shifts onto neighbors, rails start pulling out of their fasteners, and every storm adds a new failure. The 35% post threshold on a 100 LF run is 4.55 posts, so five or more bad posts means replace."
+    },
+    {
+      "type": "h2",
+      "text": "Field tests you can finish in 20 minutes"
+    },
+    {
+      "type": "p",
+      "text": "Walk the entire line with a flathead screwdriver, a 4-ft level, and a tape measure before you call anyone. Do it after rain if you can, because soft wood is easiest to find when it is wet. Score each post as sound, repairable, or failed, then count."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Probe test: push the screwdriver into the post at the soil line. More than 1/2 inch of easy penetration in a 4x4 means the cross-section is compromised; if you can sink it 1 inch or more on two faces, score the post as failed.",
+        "Lean test: push the top of the post firmly. More than 2 inches of movement at 6 ft of height means the footing has broken loose or the wood below grade is gone.",
+        "Rail test: look for rails pulling away from posts, nail heads standing proud, or rail ends that crumble. Rail failure at more than a third of the bays is a replacement signal even if posts pass.",
+        "Picket test: replace-in-kind picket damage under 15% of the boards is cosmetic. Cupping, splitting, and fastener rust on more than 30% means the whole panel skin is at end of life.",
+        "Gate test: a gate that has sagged 1 inch or more at the latch edge, despite a new diagonal brace, usually points to a failed hinge post and a failed footing."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Repair vs. replace math on a 100 LF pine fence"
+    },
+    {
+      "type": "p",
+      "text": "Use the benchmark for a 6-ft treated pine privacy fence: $14.00/LF material plus $17.00/LF labor equals $31/LF installed. Add $4.50/LF to haul off the old fence, and 100 LF costs $3,550 to replace (before a typical $125 permit allowance). The 35% dollar ceiling on repairs is therefore about $1,243. The table prices post work at a $250 per-post professional average, which includes digging out the old footing, a fresh 4x4, and 2 bags of 80-lb concrete."
+    },
+    {
+      "type": "table",
+      "caption": "Repair vs. replacement on a 100 LF, 6-ft treated pine privacy fence (13 posts)",
+      "headers": ["Condition", "Failed posts", "Repair estimate", "Share of $3,550 replacement", "Verdict"],
+      "rows": [
+        ["Cosmetic: 15 loose pickets", "0 of 13", "$120", "3%", "Repair"],
+        ["Light: two ground-line rots", "2 of 13 (15%)", "$560", "16%", "Repair"],
+        ["Moderate: four rotted posts, 6 pickets", "4 of 13 (31%)", "$1,050", "30%", "Repair, borderline"],
+        ["Heavy: five posts, 3 rails", "5 of 13 (38%)", "$1,300", "37%", "Replace"],
+        ["Severe: sagging line, rusted screws", "8 of 13 (62%)", "$2,100", "59%", "Replace"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 35% and not 50%",
+      "text": "Repairs buy less life than new work. A new fence at $3,550 is expected to last 15 years, or about $237 per year. A $1,300 repair that buys only 4 more years costs $325 per year, 37% more expensive than starting fresh. At $1,050 buying 5 years, the cost is $210 per year, so patching wins. The break-even sits near the 35% line."
+    },
+    {
+      "type": "h2",
+      "text": "Remaining life changes the answer"
+    },
+    {
+      "type": "p",
+      "text": "The same repair quote means different things depending on age and material. Treated pine rated at 15 years that is already 12 years old has about 3 years of useful skin left, so a $1,000 post fix only makes sense if you plan to sell or rebuild soon. Western red cedar at $38.50/LF installed carries a 20-year benchmark, so a 12-year-old cedar fence with two failed posts still has meaningful value and deserves repair. Vinyl, rated at 30 years, almost never needs structural replacement for wear; its failures are usually a single impact-damaged rail or a gate post that was never reinforced."
+    },
+    {
+      "type": "p",
+      "text": "Also check what sits behind the fence. If you need a new survey ($650 allowance) or the neighbor has built an addition near the line, replacement gives you a chance to confirm the property boundary. If the old fence sits on a boundary you doubt, repair work can lock in a bad location, while a rebuild lets you reset it."
+    },
+    {
+      "type": "h2",
+      "text": "How to repair a failing section without wasting money"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 before any digging",
+          "text": "Utilities can run along property lines. A free 811 locate takes 2 to 3 business days in most states, and it covers resetting posts even in old holes if you plan to enlarge them."
+        },
+        {
+          "name": "Remove the failed post and clear the footing",
+          "text": "Cut screws or nails, pull the rails, and break the old concrete plug with a digging bar. If the plug is sound and the post has rotted only above it, a steel repair stake driven alongside the post can save two hours of work."
+        },
+        {
+          "name": "Reset below the frost line",
+          "text": "Dig to one-third of the post length or the local frost depth, whichever is greater: typically 30 inches in the Mid-South and 42 to 48 inches in the northern tier. Add 4 inches of gravel, set a ground-contact rated 4x4, and pour 2 bags of 80-lb concrete per post."
+        },
+        {
+          "name": "Reattach rails with structural hardware",
+          "text": "Use exterior structural screws or galvanized rail brackets. Reusing rusted nails recreates the original failure."
+        },
+        {
+          "name": "Recheck in one season",
+          "text": "Mark the repaired posts with a pencil line on a neighboring panel and check them after the first heavy rain for movement."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware that extends the life of the sound posts"
+    },
+    {
+      "type": "p",
+      "text": "On a fence that passes the 35% test, the cheapest insurance is hardware at the high-stress points. A galvanized or black 6x6 structural post base lifts gate posts one inch off a slab so end grain never sits in standing water, and stainless 3/8-inch wedge anchors with 2 inches of minimum embedment resist the corrosion that eats ordinary zinc-plated bolts within a few seasons. If you have a chain-link run tied into a wood fence, a carriage-bolt tension band kit for 2-3/8 inch terminal posts keeps the transition tight so wind does not rack the wood section. Check each product's published specs, including steel gauge, finish, and post size, against your actual posts before ordering."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Pool gates and HOA approvals still apply to repairs",
+      "text": "If the fence is a pool barrier, the IRC requires a minimum 48-inch height and self-closing, self-latching gates; a sagging gate that no longer latches is a code violation, not just a nuisance. Many HOAs also require approval for full replacement even when the footprint is unchanged, while like-for-like repairs often do not. Confirm which applies before ordering materials."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your linear feet, slope, and soil type in the Fence Cost Calculator to see your exact replacement number, then compare it to the 35% repair ceiling. For a long-range view, run both options through the 20-Year Lifespan Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I replace just the rotted posts and keep the pickets and rails?",
+      "a": "Yes, when the rails and pickets are structurally sound. Brace the panel with a 2x4 scrap, cut the fasteners, pull the post, and reuse the rails if they hold a screw. Expect to replace a few pickets that split during removal. If the rails crumble at the ends, treat the panel as new construction."
+    },
+    {
+      "q": "How deep should a replacement post go, and how much concrete does it need?",
+      "a": "A common rule is to bury one-third of the post, or to the local frost line if that is deeper. For a 6-ft fence that means a 9-ft post with 3 ft in the ground, in a hole about 10 inches in diameter. That hole holds roughly 2 to 2.5 bags of 80-lb concrete after you subtract the volume of the post itself, so plan on 2 bags per post at the low end and 3 for loose soil."
+    },
+    {
+      "q": "Is it cheaper to repair a leaning fence or brace it?",
+      "a": "Bracing with a diagonal 2x4 or a steel repair stake is the cheapest fix when the post is sound and the footing has only shifted. It does not cure rot. If the probe test shows soft wood at the ground line, bracing only delays the failure, so move straight to a post reset."
+    },
+    {
+      "q": "Does replacing a fence require a permit?",
+      "a": "Often yes. A permit allowance of about $125 is a good working number, but many municipalities require one only for fences over 6 ft or those near pool barriers or corner sight triangles. Call the building department, and check HOA rules separately, because HOA approval is a private requirement the city will not enforce."
+    }
+  ],
+  "amazonProductIds": [
+    "chain-link-tension-brace-bands-hardware-kit",
+    "stainless-steel-concrete-wedge-anchors-38",
+    "heavy-duty-6x6-post-base-standoff-anchor"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/composite-vs-western-red-cedar-fence/",
+    "/fence-material-comparisons-and-lifespan/board-on-board-vs-shadowbox-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-heavy-duty-drop-rods-for-double-gates/"
+  ]
+}

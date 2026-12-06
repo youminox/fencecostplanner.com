@@ -1,0 +1,157 @@
+{
+  "slug": "contractor-payment-schedule-deposit-rules",
+  "pillar": "diy-vs-professional-fence-installation-costs",
+  "path": "/diy-vs-professional-fence-installation-costs/contractor-payment-schedule-deposit-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "standard fence contractor deposit percentage",
+  "title": "Standard Fence Contractor Deposit & Draw Schedule: Protecting Your Budget",
+  "seoTitle": "Standard Fence Contractor Deposit Percentage & Draw Schedule Rules",
+  "metaDescription": "Learn the standard fence contractor deposit percentage (10%–33%), milestone draws, and lien waivers. Verify fair $/LF totals in our Fence Cost Calculator.",
+  "excerpt": "Handing over 50% cash before a single post hole is dug strips away your leverage if a fence crew delays your start date or skips inspection specs. Here is the industry-standard deposit percentage, milestone draw schedule, and punch-list holdback used on US residential fence contracts.",
+  "quickAnswer": "The standard fence contractor deposit percentage in the US is 10% to 33% upon contract signing (often capped by state law—such as 10% or $1,000 in California, or 33% max in several home-improvement states), followed by a 33%–40% progress draw once materials are delivered and posts are set in concrete, and a final 30%–35% balance paid only after gate walkthrough and lien waiver sign-off.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up natural-light photo of a homeowner and fence contractor reviewing a printed fence estimate and gate latch on a newly completed cedar privacy fence in a US suburban yard, measuring tape and clipboard visible, shallow depth of field, no readable text or logos.",
+    "alt": "Homeowner and contractor inspecting a completed cedar fence gate latch during final walkthrough"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Deposit Percentages Matter More Than You Think"
+    },
+    {
+      "type": "p",
+      "text": "On a $6,000 residential fence installation, materials (posts, rails, pickets, 80-lb concrete bags, and gate hardware) typically represent $2,500 to $3,000, while labor and overhead make up the other $3,000 to $3,500. Established fence contractors carry 30-day net trade accounts at their regional supply house—they do not need 50% or 75% of your cash upfront to buy lumber."
+    },
+    {
+      "type": "p",
+      "text": "When a contractor demands half or more upfront before setting a single post, it is often a sign of cash-flow trouble or a transient operator using your deposit to finish last month's job. Worse, if the crew walks off mid-build, recovering a large cash deposit costs more in small-claims court than the remaining work."
+    },
+    {
+      "type": "h2",
+      "text": "Standard 3-Draw Fence Payment Schedule ($6,000 Project Example)"
+    },
+    {
+      "type": "table",
+      "caption": "Recommended Milestone Draw Schedule for a $6,000 (160–180 LF) Residential Fence",
+      "headers": [
+        "Payment Milestone",
+        "Standard Share",
+        "Dollar Example ($6,000)",
+        "What Must Be Completed Before Paying"
+      ],
+      "rows": [
+        [
+          "1. Contract Signing Deposit",
+          "10%–33% (check state cap)",
+          "$600–$1,980",
+          "Signed scope, COI verified, permit/811 scheduled"
+        ],
+        [
+          "2. Material Drop / Posts Set",
+          "33%–40%",
+          "$2,000–$2,400",
+          "Lumber/panels on site & posts set 36\" in concrete"
+        ],
+        [
+          "3. Final Walkthrough Balance",
+          "30%–35%",
+          "$1,800–$2,100",
+          "Pickets fastened, gates swing/latch, spoil hauled"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check State Statutory Deposit Caps First",
+      "text": "Several US states legally cap residential contractor deposits regardless of what a form contract says. For example, California caps home-improvement down payments at 10% or $1,000 (whichever is less), and states like Massachusetts, Maryland, and Pennsylvania enforce strict 33% statutory caps. Never waive your state's deposit limit."
+    },
+    {
+      "type": "h2",
+      "text": "What to Verify Before Releasing Each Milestone Draw"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Before Draw 1 (Deposit): Confirm the contract lists exact LF, post burial depth (36 inches or local frost line), concrete bag count (1.5 to 2 bags of 80-lb mix per post), tear-out rate ($4.50/LF), and permit/survey responsibility ($125 / $650).",
+        "Before Draw 2 (Posts Set): Walk the fence line before paying the progress draw. Check that 4x4 posts are plumb, 6x6 gate posts are set at walk/drive openings, and concrete collars slope slightly away from the wood.",
+        "Before Draw 3 (Final Balance): Test every walk gate ($75 hardware kit) and double drive gate ($165 hardware kit) five times. Confirm self-closing hinges latch cleanly (mandatory under IRC pool-barrier codes), check that no sharp nail tips protrude, and obtain a signed Unconditional Lien Waiver if the contractor used subcontractors or a supply house."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Inspection Benchmarks for DIY & Walkthrough Verification"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are inspecting a contractor's finished fence before releasing the final 30% check or building the run yourself, objective measurement tools remove guesswork. A 330-Foot Open-Reel Fiberglass Surveyor Tape + 500-ft Mason String Line (dual-coated fiberglass reel with stakes and line level) lets you verify exact linear footage and confirm the post line does not drift across your property boundary."
+    },
+    {
+      "type": "p",
+      "text": "To check that top rails and picket tops follow a dead-level line or smooth rack across a 150-to-200-foot yard, a Self-Leveling Outdoor Green Cross-Line Laser Level with Pulse Mode & Receiver (IP54 rugged rubber housing, up to 197 ft range with receiver, self-levels in 3 seconds) spots a 1.5-inch dip instantly. And on wood fences, inspect fasteners closely: pros who use 5-lb Tub #9 x 1-5/8\" & #9 x 2-1/2\" Star-Drive Exterior Fence Screws (ceramic-coated, ACQ-safe T-25 Torx screws) deliver rails and pickets that will not pop loose after two summers."
+    },
+    {
+      "type": "h2",
+      "text": "4 Contract Clauses That Protect Your Deposit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pay by Credit Card or Check—Never Cash or Zelle",
+          "text": "Credit cards provide chargeback protection if a contractor abandons the job; checks create a clear paper trail tied to the company name."
+        },
+        {
+          "name": "Include a Start-Date & Completion Window",
+          "text": "Write an explicit start date and a 14-day weather-adjusted completion window so your deposit is not tied up indefinitely."
+        },
+        {
+          "name": "Require a Final Lien Waiver",
+          "text": "Before handing over the final 30% check, have the contractor sign a lien waiver confirming all lumberyards and subcontractors have been paid in full."
+        },
+        {
+          "name": "Hold Back 10% for Punch-List Fixes",
+          "text": "If a gate drags or two cracked pickets need swapping, hold back 10% of the contract total until those specific punch-list items are fixed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Benchmark your contractor's total project price and milestone draw amounts against local $/LF and material math in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a 50% deposit normal for a fence contractor?",
+      "a": "No. While some small crews ask for 50% to cover materials, the US residential standard is 10% to 33% upfront (and 50% exceeds legal deposit caps in several states). Negotiate a 25%–33% deposit with a second draw only after materials arrive on your driveway."
+    },
+    {
+      "q": "Should I pay for materials directly at the supply house?",
+      "a": "Paying the lumberyard directly or via joint check can protect you from supplier mechanics' liens if you are worried about a newer contractor's credit—just confirm who handles returns and damaged boards."
+    },
+    {
+      "q": "When should I pay the final balance on a fence job?",
+      "a": "Pay the final 30% to 35% only after all pickets and rails are fastened, gates swing and latch smoothly, excess concrete and tear-out debris are hauled away, and you receive your warranty and lien waiver."
+    },
+    {
+      "q": "What if a fence contractor hits rock and asks for more money mid-job?",
+      "a": "Legitimate rock or caliche excavation adds roughly 25% to digging labor. Protect your budget by locking a written per-hole rock rate into the original contract before paying your initial deposit."
+    }
+  ],
+  "amazonProductIds": [
+    "exterior-star-drive-coated-fence-screws-5lb",
+    "outdoor-green-rotary-cross-line-laser-level",
+    "fiberglass-330ft-tape-measure-layout-kit"
+  ],
+  "related": [
+    "/diy-vs-professional-fence-installation-costs/",
+    "/fence-cost-calculator/",
+    "/diy-vs-professional-fence-installation-costs/evaluating-fence-roi-when-selling-a-house/",
+    "/diy-vs-professional-fence-installation-costs/hoa-shared-fence-cost-negotiation-guide/",
+    "/gate-hardware-latches-hinges-and-openers/best-bolt-on-j-bolt-hinges-for-steel-gates/"
+  ]
+}

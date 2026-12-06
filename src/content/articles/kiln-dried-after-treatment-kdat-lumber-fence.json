@@ -1,0 +1,171 @@
+{
+  "slug": "kiln-dried-after-treatment-kdat-lumber-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/kiln-dried-after-treatment-kdat-lumber-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kdat lumber fence cost worth it",
+  "title": "KDAT (Kiln-Dried After Treatment) Fence Lumber: Extra Cost vs. Zero Shrink",
+  "seoTitle": "KDAT Lumber Fence Cost: Is Kiln-Dried After Treatment Worth the Premium",
+  "metaDescription": "KDAT lumber fence cost worth it? Estimate the $2-$4/LF premium against 3/16-inch picket gaps on 100 LF of treated pine. Price your fence in the calculator.",
+  "excerpt": "KDAT boards cost more than standard wet-treated pine but shrink, cup, and gap far less. See how much the premium adds per linear foot and when it beats cedar.",
+  "quickAnswer": "Kiln-dried-after-treatment (KDAT) pine usually adds roughly 15% to 30% to the lumber price, or about $2 to $4 per LF on a 6-ft privacy fence. It is worth it when you want a tight privacy fence without 3/16-inch picket gaps, but not for posts, which should stay ground-contact rated.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic view of a newly built treated pine privacy fence with tight, uniform picket spacing on one side and visible shrinkage gaps on a neighboring wet-treated section, lumber stack with a kiln-dried tag in soft focus behind, bright overcast daylight, eye-level angle, no text, no logos, no watermarks",
+    "alt": "Treated pine privacy fence comparing tight kiln-dried picket joints with shrunken wet-treated pickets showing gaps"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What KDAT lumber is and why it exists"
+    },
+    {
+      "type": "p",
+      "text": "Standard pressure-treated pine is soaked with preservative and sold wet, often at 25% to 40% moisture content. As it dries in your fence, it shrinks across the grain, twists, and cups. KDAT stands for kiln-dried after treatment: after the preservative cycle, boards go through a drying kiln until they reach about 19% moisture or less. The wood arrives close to the moisture content it will have in service, so most of the shrinking happens before you ever pick up a drill."
+    },
+    {
+      "type": "p",
+      "text": "That distinction matters most for pickets, rails, and any board where gaps or warping are visible. It matters least for ground-contact posts, because those spend their lives in wet soil, and the preservative retention (the UC4A rating for ground contact) matters more than moisture content."
+    },
+    {
+      "type": "h2",
+      "text": "Shrinkage math on 100 LF of privacy fence"
+    },
+    {
+      "type": "p",
+      "text": "A 6-ft privacy fence uses 5.5-inch pickets butted tight. For 100 LF you need 1,200 inches divided by 5.5, or about 219 pickets. As a green board dries from roughly 30% to about 12% in service, it can lose around 3% to 4% of its width, which is 3/16 inch on a 5.5-inch board. Across 219 joints that opens about 41 inches of gap, equivalent to 3.4 LF of the fence line. That is why a new treated fence that looked solid at install shows sunlight through it by next spring."
+    },
+    {
+      "type": "table",
+      "caption": "Shrinkage and gap comparison on 100 LF of 6-ft privacy fence, 219 pickets",
+      "headers": ["Lumber type", "Moisture at install", "Typical width loss per picket", "Total gap over 100 LF", "Visible effect"],
+      "rows": [
+        ["Wet-treated pine", "25% to 40%", "3/16 inch", "about 41 inches", "Sunlight lines, cupping, twisting"],
+        ["KDAT pine", "19% or less", "1/16 inch or less", "about 14 inches", "Tight joints, little cupping"],
+        ["Kiln-dried cedar", "12% to 19%", "1/16 inch", "about 14 inches", "Tight joints, premium look"],
+        ["Board-on-board wet pine", "25% to 40%", "3/16 inch, overlapped by 1.5 inches", "No sight-through if overlap holds", "Covers gaps, uses 300 pickets"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Board-on-board is the traditional fix for shrink gaps: a 1.5-inch overlap on each side means 4 inches of effective coverage per picket, so you need 1,200 divided by 4, or 300 pickets per 100 LF instead of 219. That adds 81 pickets to the bill, about a 37% increase in picket count, which usually exceeds the cost of going to KDAT pickets for a standard butt-joint fence."
+    },
+    {
+      "type": "h2",
+      "text": "The premium: KDAT vs. standard treated vs. cedar"
+    },
+    {
+      "type": "p",
+      "text": "Benchmark material for 6-ft treated pine privacy is $14.00/LF and labor is $17.00/LF, so $31.00/LF installed. If pickets and rails make up roughly 60% of the material cost ($8.40/LF) and KDAT adds about 25% to those parts, the premium is around $2.10/LF, or $210 per 100 LF. At the extremes of 15% to 30%, you pay $1.26 to $2.52/LF on pickets and rails alone, and up to about $4/LF if you also upgrade the lumber on thicker framing. Cedar privacy runs $20.50/LF in material, a premium of $6.50/LF over pine, or 46%."
+    },
+    {
+      "type": "table",
+      "caption": "Installed cost per 100 LF of 6-ft privacy fence: three lumber choices",
+      "headers": ["Choice", "Material per LF", "Labor per LF", "Installed per LF", "100 LF total", "Rated life"],
+      "rows": [
+        ["Standard wet-treated pine", "$14.00", "$17.00", "$31.00", "$3,100", "15 years"],
+        ["KDAT pine (pickets and rails, est.)", "$16.10", "$17.00", "$33.10", "$3,310", "15 to 18 years"],
+        ["Western red cedar", "$20.50", "$18.00", "$38.50", "$3,850", "20 years"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "When KDAT beats cedar on cost",
+      "text": "KDAT adds about $210 per 100 LF to a $3,100 fence, a 7% increase. Cedar adds $750, a 24% increase, for a 5-year longer expected life. If your priority is tight joints and low warp rather than the 20-year rot resistance of cedar, KDAT delivers most of the visual result at about 28% of the premium."
+    },
+    {
+      "type": "h2",
+      "text": "What KDAT does not fix"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Posts still need ground-contact preservative retention (UC4A or UC4B for severe exposure or termite zones); KDAT is a drying process, not a preservative upgrade.",
+        "Boards can reabsorb moisture. A KDAT stack left uncovered in rain at the yard or on your driveway for a week can climb back toward 25%, so check the tag and keep the lumber stickered and covered.",
+        "Cut ends need field treatment. Brush copper naphthenate on every cross-cut, especially on rails and bottoms of pickets.",
+        "Finish timing is faster but not instant. KDAT can usually take stain in 2 to 4 weeks, versus 4 to 8 weeks for wet-treated pine, but test with a moisture meter."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to buy and install KDAT lumber for a fence"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify the stamp",
+          "text": "Look for a KDAT or 19% MC end tag. Ask the yard whether boards were dried after treatment or merely stored; some yards sell air-dried stock as kiln-dried."
+        },
+        {
+          "name": "Check availability early",
+          "text": "KDAT is a special-order item at many yards, so allow 1 to 2 weeks. Lead time varies by region."
+        },
+        {
+          "name": "Sticker and cover the stack",
+          "text": "Store boards flat on spacers, off the ground, under a tarp, until install day."
+        },
+        {
+          "name": "Fasten with ring-shank nails or exterior screws",
+          "text": "Use coated or stainless fasteners rated for treated lumber. Space screws about 1 inch from picket edges to avoid splitting."
+        },
+        {
+          "name": "Clean, then finish",
+          "text": "Wash with an oxygenated cleaner to remove mill glaze, rinse, let dry 24 hours, and apply stain with a pad or back-brush."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Prep gear that makes the finish last"
+    },
+    {
+      "type": "p",
+      "text": "KDAT boards often have a slick, planed surface that rejects stain unless cleaned. An oxygenated cleaner and brightener that makes 5 to 10 gallons from a concentrate dissolves mill glaze and gray surface oxidation in a 15-minute scrub-and-rinse cycle. A 2000 to 2300 PSI electric washer delivering 1.2 to 1.7 GPM with 25-degree and 40-degree tips is plenty for fence prep without splintering softwood. A 5-inch stain brush or pad on an extension pole lets you back-work oil stain into the vertical grain faster than spraying alone."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Spend the premium where gaps show",
+      "text": "If a budget forces a choice, buy KDAT pickets for the side of the fence facing your patio or the street, and use standard treated rails and posts. You get the look where it counts and save on the framing."
+    },
+    {
+      "type": "cta",
+      "text": "Use the Material & Post Takeoff Calculator to count pickets, rails, and concrete bags for your exact run, then compare pine, KDAT, and cedar totals in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is KDAT lumber worth it for a 6-ft privacy fence?",
+      "a": "Usually yes for pickets and rails if you want a tight privacy fence with minimal gaps. On 100 LF, the estimated $210 premium prevents roughly 3.4 LF of gap-opening shrinkage. If you plan board-on-board with its 1.5-inch overlap, shrinkage is hidden anyway and standard lumber may be enough."
+    },
+    {
+      "q": "Can I use KDAT lumber for posts set in concrete?",
+      "a": "Only if it carries a ground-contact rating (UC4A or higher) on the tag. KDAT describes the drying, not the preservative retention, so confirm both. For gate and corner posts, use 6x6 ground-contact stock and 3 bags of 80-lb concrete."
+    },
+    {
+      "q": "How long should I wait to stain KDAT fence boards?",
+      "a": "Typically 2 to 4 weeks, or until a pin meter reads below 15% and a water drop soaks in within 30 seconds. Clean the boards first, because the kiln-dried surface can be slick and repel stain."
+    },
+    {
+      "q": "Will KDAT pickets still cup or warp?",
+      "a": "Much less than wet-treated, but not never. Wide boards, one-sided exposure, and loose fastening can still cup. Use two screws per picket per rail on 1x6 boards and hang boards bark-side out to resist the cupping direction."
+    }
+  ],
+  "amazonProductIds": [
+    "oxygenated-wood-fence-cleaner-brightener",
+    "electric-pressure-washer-2100psi-fence-prep",
+    "5in-stain-brush-extension-pole-pad-kit"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/chain-link-vs-wood-privacy-fence/",
+    "/fence-material-comparisons-and-lifespan/hog-wire-vs-split-rail-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-heavy-duty-black-strap-hinges-wood/"
+  ]
+}

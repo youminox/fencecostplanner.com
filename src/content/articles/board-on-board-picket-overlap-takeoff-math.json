@@ -1,0 +1,162 @@
+{
+  "slug": "board-on-board-picket-overlap-takeoff-math",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/board-on-board-picket-overlap-takeoff-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many pickets for board on board fence",
+  "title": "Board-on-Board Picket Calculator Math: 1\", 1.5\" & 2\" Overlap Quantities",
+  "seoTitle": "Board-on-Board Picket Takeoff: 1\", 1.5\" & 2\" Overlap Math",
+  "metaDescription": "Board-on-board privacy fence picket math: compare 1\", 1.5\", and 2\" overlaps on 5.5\" cedar boards ($3.45 ea) plus nail totals in our Takeoff Calculator.",
+  "excerpt": "Board-on-board fencing eliminates seasonal shrinkage gaps by overlapping two layers of 5.5-inch cedar pickets, increasing lumber requirements by 20% to 55%. Calculate exact board counts for 1-inch, 1.5-inch, and 2-inch overlaps across 100 to 300 linear feet.",
+  "quickAnswer": "For a standard board-on-board fence using 5.5-inch pickets with a 1.5-inch total overlap (0.75-inch on each edge), each front-and-back pair advances 8.0 inches, requiring 3.00 pickets per linear foot—compared to 2.18 for a flat fence. On a 200 LF run at $3.45 per cedar picket, that equals 600 pickets ($2,070) before waste, or 648 pickets ($2,235.60) with an 8% cull buffer.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up angled view of a newly built Western Red Cedar board-on-board privacy fence in an American suburban backyard, showing overlapping vertical 5.5-inch pickets creating crisp shadow lines, top cap trim, warm afternoon sunlight, zero text or logos",
+    "alt": "Close-up of overlapping Western Red Cedar pickets on a board-on-board privacy fence"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Overlap Formula: Effective Coverage Per Picket Pair"
+    },
+    {
+      "type": "p",
+      "text": "In a board-on-board (double-layered) privacy fence, you first install a base layer of pickets spaced roughly 3.5 to 4.5 inches apart, then center a second layer of cap pickets over the gaps. Because each cap picket overlaps both adjacent base pickets, you lose twice the edge overlap per pair. If you overlap 0.75 inches on each side (1.5 inches total overlap per cap board), two 5.5-inch pickets (11.0 inches of raw wood) cover only 8.0 inches of fence line—or 4.0 inches per picket on average."
+    },
+    {
+      "type": "p",
+      "text": "Using the formula Pickets Per LF = 12 / (Picket Width − Edge Overlap), a 5.5-inch picket with a 1.5-inch combined overlap (1.5 inches lost per picket pair, or 1.5 inches net overlap per board) works out to 12 / (5.5 − 1.5) = 3.00 pickets per linear foot. Dropping to a tight 1.0-inch overlap drops usage to 2.67 pickets/LF, while an aggressive 2.0-inch overlap jumps to 3.43 pickets/LF—nearly 57% more lumber than a standard side-by-side fence."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "1.5-Inch Overlap Standard Benchmark ($10.35/LF Pickets)",
+      "text": "At $3.45 per 5.5-inch cedar picket, a 1.5-inch overlap board-on-board fence requires 3.00 pickets per LF ($10.35/LF before waste), adding $2.83/LF over a standard flat privacy fence in exchange for zero daylight gaps as lumber seasons."
+    },
+    {
+      "type": "h2",
+      "text": "Picket Takeoff Table: 1\", 1.5\" & 2\" Overlaps (100–300 LF)"
+    },
+    {
+      "type": "p",
+      "text": "Check your exact board count and material budget below before ordering pallets. Always add 8% waste for bowed or split boards, and remember that board-on-board fences add roughly 35% more wind-load weight per section—requiring 3 rails on 6-foot fences and 4 rails on 8-foot fences."
+    },
+    {
+      "type": "table",
+      "caption": "Board-on-Board 5.5\" Cedar Picket Takeoff (Includes 8% Waste Buffer at $3.45/Picket)",
+      "headers": [
+        "Overlap Spec",
+        "Pickets / LF (Net)",
+        "100 LF (+8% Waste)",
+        "200 LF (+8% Waste)",
+        "300 LF (+8% Waste)"
+      ],
+      "rows": [
+        [
+          "1.0\" Overlap (0.5\"/edge)",
+          "2.67 / LF",
+          "289 pickets ($997)",
+          "577 pickets ($1,991)",
+          "865 pickets ($2,984)"
+        ],
+        [
+          "1.5\" Overlap (0.75\"/edge)",
+          "3.00 / LF",
+          "324 pickets ($1,118)",
+          "648 pickets ($2,236)",
+          "972 pickets ($3,353)"
+        ],
+        [
+          "2.0\" Overlap (1.0\"/edge)",
+          "3.43 / LF",
+          "371 pickets ($1,280)",
+          "741 pickets ($2,556)",
+          "1,112 pickets ($3,836)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fastener Length, Nail Counts, and Top-Cap Framing"
+    },
+    {
+      "type": "p",
+      "text": "Standard 1-5/8 inch picket nails work for the base layer, but the overlapping cap pickets must shoot through 5/8 inch of cap picket, 5/8 inch of base picket, and bite at least 1 inch into the 2x4 rail. Switch to 2-1/4 inch or 2-1/2 inch hot-dipped galvanized or stainless steel ring-shank nails (or #8 x 2-1/2 inch exterior screws at $38.00 per box) for the outer layer so boards never pull loose in summer heat."
+    },
+    {
+      "type": "p",
+      "text": "On a 200 LF fence with 648 pickets and 3 rails per section, budget 3,888 fasteners (6 per picket). Because board-on-board fences trap extra weight on the posts, reinforce any existing concrete footings or repair ground-line-rotted posts with 12-gauge steel repair anchor stakes, and bolt perimeter patio posts down with heavy-duty 3/16-inch powder-coated steel post base flanges."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set base pickets with a 4.0-inch spacer block when building a 1.5-inch overlap (each 5.5-inch cap picket covers the 4.0-inch gap plus 0.75 inch on each side).",
+        "Add a 2x6 top cap rail and 1x4 trim fascia to hide the staggered top edges and shed rain off the double layer.",
+        "Budget 25% more exterior oil stain (150 sq ft/gal coverage) because the stepped edges add extra surface area compared to a flat wall.",
+        "For light 4-foot front-yard decorative runs, no-dig 30-inch galvanized ground spikes can hold 4x4 posts without concrete."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Layout for Uniform Overlap Across 8-Foot Bays"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cut Two Spacer Jigs",
+          "text": "Rip a 4.0-inch spacer block for the base layer (for 1.5-inch overlap) and mark a 0.75-inch gauge line for centering cap boards."
+        },
+        {
+          "name": "Install the Base Layer Plumb",
+          "text": "Nail or screw the inner pickets across the entire 8-foot bay using 1-5/8 inch fasteners, checking plumb every four boards."
+        },
+        {
+          "name": "Center and Fasten Cap Pickets",
+          "text": "Drive 2-1/2 inch stainless or galvanized fasteners through the overlapping edges of each cap picket directly into the 2x4 rails."
+        },
+        {
+          "name": "Finish With Top Cap and Trim",
+          "text": "Screw a 2x6 cedar cap board across the top of the posts to lock the fence line straight and shield end-grain from rain."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact fence footage and overlap width in our Material & Post Takeoff Calculator to compare board-on-board picket counts, screw boxes, and total lumber cost."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best overlap width for a board-on-board cedar fence?",
+      "a": "A 1.5-inch total overlap (0.75 inches on each edge of the cap picket) is the industry sweet spot. It guarantees zero sightlines even after cedar shrinks 1/4 inch in dry summer weather, without burning as much lumber as a 2.0-inch overlap."
+    },
+    {
+      "q": "Does a board-on-board fence require thicker 6x6 posts?",
+      "a": "Standard 4x4 ground-contact posts ($17.50 each) at 6-foot or 8-foot centers work well for 6-foot-tall fences if set 30 to 36 inches deep in concrete. Upgrade to 6x6 posts for 8-foot-tall board-on-board fences, high-wind corridors, and all gate hinge posts."
+    },
+    {
+      "q": "Can I build a board-on-board fence on a sloped yard?",
+      "a": "Yes. Rack the 2x4 rails to follow moderate slopes (+14% factor) and hang both base and cap pickets plumb—never angle the pickets. On steep hills (+28% factor), step each 8-foot bay cleanly."
+    },
+    {
+      "q": "How much more does a board-on-board fence cost per linear foot than a flat fence?",
+      "a": "In materials alone, moving from 2.18 to 3.00 cedar pickets per LF plus longer fasteners and a 2x6 top cap adds roughly $4.50 to $6.00 per linear foot over a standard dog-ear privacy fence."
+    }
+  ],
+  "amazonProductIds": [
+    "simpson-ez-mender-post-repair-plate",
+    "black-powder-coated-4x4-concrete-post-base",
+    "no-dig-4x4-ground-spike-post-anchors"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/aluminum-fence-racking-limit-vs-step-down/",
+    "/fence-post-concrete-and-takeoff-math/gate-wheel-support-capacity-by-gate-weight/",
+    "/gate-hardware-latches-hinges-and-openers/best-180-degree-swing-gate-hinges/"
+  ]
+}

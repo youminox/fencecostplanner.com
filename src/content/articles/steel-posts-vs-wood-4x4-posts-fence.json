@@ -1,0 +1,57 @@
+{
+  "slug": "steel-posts-vs-wood-4x4-posts-fence",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/steel-posts-vs-wood-4x4-posts-fence/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "steel posts vs wood 4x4 posts fence",
+  "title": "Galvanized Steel Posts vs. 4x4 Wood Posts for Cedar Fences: 25-Yr Math",
+  "seoTitle": "Steel Posts vs 4x4 Wood Posts for Cedar Fence: 25-Year Cost",
+  "metaDescription": "Steel posts vs 4x4 wood posts under a cedar fence: $38.50/LF base cost, 14 posts per 100 LF, rot-replacement math. Run your yard in the calculator.",
+  "excerpt": "Western red cedar pickets can last 20 years, but a pressure-treated 4x4 buried in wet soil often does not. This guide prices galvanized steel posts against wood 4x4s on a 100 LF cedar privacy fence and shows when the upgrade pays back.",
+  "quickAnswer": "A 6-ft western red cedar privacy fence runs about $38.50/LF installed ($20.50 material plus $18 labor), which is $3,850 for 100 LF with 14 posts at 8-ft spacing and 2 bags of 80-lb concrete per post. Swapping to galvanized steel posts adds roughly $4/LF up front for posts and rail brackets, but it removes the ground-line rot that typically forces wood-post replacement at year 12-18. If your soil stays wet or you plan to keep the fence 25 years, steel posts usually win the lifespan math.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a galvanized steel pipe fence post set in a concrete footing beside a rotted pressure-treated 4x4 wood post at the ground line, cedar privacy fence rails in background, low camera angle, overcast natural light, damp soil, no text, no logos, no watermarks",
+    "alt": "Galvanized steel fence post in concrete next to a rotted wood 4x4 post at the soil line of a cedar privacy fence"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Real Weak Point of a Cedar Fence" },
+    { "type": "p", "text": "Western red cedar pickets and rails resist rot well above the ground. The post is another story. Most cedar fences are built on pressure-treated southern yellow pine 4x4 posts, and the failure zone is an inch or two above and below grade, where oxygen, moisture, and fungus all meet. When that zone rots through, the fence leans even though the pickets still look fine. That is why the post material decides whether a cedar fence lasts 12 years or 25." },
+    { "type": "p", "text": "Steel posts do not rot, but they cost more, they change how you attach rails, and they have their own enemy: rust at the ground line if the zinc coating is scratched or cut. Neither material is a clear winner without numbers, so let us run them." },
+    { "type": "h2", "text": "Base Cost and Post Count" },
+    { "type": "p", "text": "Our cedar privacy benchmark for a 6-ft fence is $20.50 per LF in material and $18 per LF in labor, a $38.50/LF midpoint inside the $32-$48/LF installed range. On 100 LF that is $3,850. At 8-ft spacing, 100 LF needs 13 sections and 14 posts, and each post takes about 2 bags of 80-lb concrete. That is 28 bags at $7.25, or $203." },
+    { "type": "p", "text": "The wood post line item is simple: 14 pressure-treated 4x4 posts at $17.50 each is $245. For steel we assume round 2-3/8 in. galvanized line posts at a planning figure of about $32 each, or $448 for 14. Steel also needs rail brackets. A 6-ft fence has three rails per section, and each rail needs two brackets, so 13 sections need 78 brackets, which is four 20-packs or three 24-packs plus a few spares." },
+    { "type": "table", "caption": "Upfront post-system cost for 100 LF of 6-ft cedar privacy fence at 8-ft spacing", "headers": ["Line item", "Wood 4x4 posts", "Galvanized steel posts"], "rows": [["Posts (14 total)", "$245 at $17.50 each", "About $448 at an assumed $32 each"], ["Concrete (28 bags)", "$203 at $7.25 each", "$203 at $7.25 each"], ["Rail connection", "Screws or nails through rails", "78 clamp or saddle brackets, roughly $190 budget"], ["Cut-end protection", "Brush-on copper naphthenate on every cut", "Cold galvanizing spray on every cut or drilled hole"], ["Post-system total", "About $450", "About $840"], ["Premium per LF", "Baseline", "About $3.90/LF over wood"]] },
+    { "type": "h2", "text": "What Happens by Year 20 and Year 25" },
+    { "type": "p", "text": "Our cedar benchmark is a 20-year fence life with a stain or seal every 3 years at about $2.75 per LF. Over 20 years that is six or seven maintenance cycles, and at $2.75 per LF each cycle costs about $275 per 100 LF, so a strict schedule runs well over $1,500. That maintenance cost is the same for either post type. The post choice changes the replacement risk." },
+    { "type": "p", "text": "Pressure-treated 4x4s rated for ground contact commonly last 15 to 20 years in well-drained soil and 8 to 12 years in poorly drained clay. When a post fails you are paying for a new post, a hole, a bag or two of concrete, and 2 to 3 hours of labor to dig out the old footing and re-hang rails. A realistic cost is $120 to $180 per post. Replace half of the 14 posts and you have spent about $1,000, and the rest are close behind." },
+    { "type": "table", "caption": "25-year post cost outlook, 100 LF cedar fence, 14 posts", "headers": ["Scenario", "Wood 4x4", "Steel posts"], "rows": [["Posts and concrete at install", "$448", "$651"], ["Rail brackets", "Not required", "About $190"], ["Mid-life post replacement", "7 posts at $150 = $1,050 (years 12-18)", "None expected"], ["Final replacement before year 25", "Remaining 7 posts at $150 = $1,050", "Touch-up zinc paint only, about $30"], ["25-year post total", "About $2,550", "About $870"]] },
+    { "type": "p", "text": "In wet or clay soil, the steel system returns its roughly $390 upfront premium several times over. In dry, sandy, well-drained soil where wood posts last 20 years and you plan to sell in 10, the premium may never pay back. Be honest about your drainage before you decide." },
+    { "type": "callout", "variant": "benchmark", "title": "Burial rule that applies to both materials", "text": "Bury at least one-third of the post length and never less than 24 in. for a 6-ft fence. In frost country, go below the frost line, often 36 to 48 in., or the footing heaves. A 10 in. diameter hole with 4 in. of gravel under the post drains better than a flat concrete bottom." },
+    { "type": "h2", "text": "Installation Differences You Will Notice" },
+    { "type": "p", "text": "Wood posts are forgiving. You can screw or nail rails right through them, adjust with a hand saw, and fix a layout mistake on the spot. Steel posts demand accurate layout because clamp brackets and saddle hardware set the rail height. A 2x4 rail on a steel post uses a clamp-style bracket that bolts around the pipe with self-tapping fasteners. Between wood posts, a hidden saddle bracket supports the 1.5 by 3.5 in. rail from underneath, which is especially useful on racked sections where rails follow the slope." },
+    { "type": "ul", "items": ["Wood posts: treat every field cut with copper naphthenate, and keep the post top capped or beveled so water sheds.", "Steel posts: cut ends and drilled holes lose their zinc, so hit them with a cold galvanizing compound before setting.", "Both: keep concrete 2 in. below grade and slope the top away from the post so water does not pool at the collar.", "Both: brace plumb for 24 to 48 hours before hanging heavy rails or gates.", "Staining day: lay drop cloths over patios and AC units before spraying the cedar, since oil stain overspray is hard to clean off concrete."] },
+    { "type": "h2", "text": "Gates, Wind and Everyday Reality" },
+    { "type": "p", "text": "Western red cedar privacy fences carry a 75 mph benchmark rating, and the wind test is usually passed or failed at the posts. Steel posts resist ground-line breakage far better than a rotting 4x4, but a steel line post in a loose footing will still lean in saturated ground. Concrete diameter matters more than post material. For walk gates, a steel pipe frame is rigid, but for a wood gate hung from a wood post, a heavier post helps. The walk gate benchmark is $380 added, and a double drive gate is $950 added, regardless of post type." },
+    { "type": "p", "text": "Aesthetics matter too. Steel posts either disappear behind pickets or look industrial if exposed. Many HOAs require wood-look posts, which can mean covering steel with a cedar sleeve. Check your covenants before you buy a single pipe." },
+    { "type": "steps", "items": [{ "name": "Test your drainage", "text": "Dig one 24 in. test hole, fill it with water, and time how long it takes to drain. Anything over 8 hours points to steel or a gravel base." }, { "name": "Price both post packages", "text": "Use $17.50 per wood 4x4 and your local steel quote, then add 78 brackets for steel on a 6-ft fence." }, { "name": "Protect every cut", "text": "Brush copper naphthenate on wood cuts and spray cold galvanizing on steel cuts, even if the end will be buried." }, { "name": "Set and crown concrete", "text": "Use 2 bags per post, slope the top, and let it cure before loading." }] },
+    { "type": "cta", "text": "Plug your linear footage, soil type, and fence height into the Fence Cost Calculator, then run the 20-Year Lifespan Calculator to see exactly when steel posts pay for themselves on your yard." }
+  ],
+  "faqs": [
+    { "q": "How deep should fence posts be buried for a 6-ft cedar fence?", "a": "Follow the one-third rule, which means at least 24 in. for a 6-ft fence, and go below the local frost line where frost is a concern. In northern states that is often 36 to 48 in. Bury shallower and the posts will lean in wind or heave in winter." },
+    { "q": "Do steel fence posts rust at the ground line?", "a": "Hot-dip galvanized posts resist rust well, but any field cut or scratched zinc can start corroding, especially in wet soil. Coat cuts with cold galvanizing compound, keep concrete from trapping water at the collar, and touch up scratches with zinc-rich paint before burial." },
+    { "q": "Can I mix steel line posts with wood gate posts?", "a": "Yes, and it is common. Use steel for line posts where rot is the main risk, and set larger wood posts or steel gate posts with proper hinge hardware at gates. Make sure the rail height at the transition matches so pickets run straight." },
+    { "q": "Do I need to call 811 before setting posts?", "a": "Yes. Every post hole is a ground disturbance, so call 811 a few business days before digging. Utilities often run shallow along property lines where fences go, and a hit can cost far more than the fence." }
+  ],
+  "amazonProductIds": ["copper-green-end-cut-wood-preservative", "galvanized-cold-spray-rust-inhibitor-paint", "canvas-drop-cloths-9x12-2pk-spraying"],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/swing-driveway-gate-vs-sliding-cantilever-gate-fence/",
+    "/fence-material-comparisons-and-lifespan/how-long-does-pressure-treated-pine-fence-last/",
+    "/gate-hardware-latches-hinges-and-openers/best-solar-panel-kits-for-gate-openers/"
+  ]
+}

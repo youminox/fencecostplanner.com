@@ -1,0 +1,171 @@
+{
+  "slug": "utility-easement-rules-for-backyard-fences",
+  "pillar": "fence-permits-property-lines-and-hoa-rules",
+  "path": "/fence-permits-property-lines-and-hoa-rules/utility-easement-rules-for-backyard-fences/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "can you build a fence on a utility easement",
+  "title": "Building a Fence Across a Utility or Drainage Easement: Removal & Gate Rules",
+  "seoTitle": "Can You Build a Fence on a Utility Easement? Removal & Gate Rules",
+  "metaDescription": "Can you build a fence on a utility easement? Learn removal risk, 10-ft drive gate rules, drainage swale clearances + run our Fence Cost Calculator.",
+  "excerpt": "In most US subdivisions, you are legally allowed to build a fence across a rear or side utility easement—but you do so at your own financial risk. If a power, gas, fiber, or drainage crew needs access to buried lines, they can cut or tear down your fence without paying to rebuild it unless you plan removable panels and wide access gates.",
+  "quickAnswer": "Yes, you can usually build a fence across a standard residential utility easement, provided you call 811 first and do not block surface drainage swales or utility pedestals. However, the utility company holds superior access rights: if they must trench inside the easement, they can remove your fence panels without reimbursing your $28–$45/LF replacement cost, so installing a 10-to-12-foot double drive gate or removable sections is smart insurance.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime backyard view of a residential 6-foot wood privacy fence with a wide 10-foot double drive gate positioned near a green pad-mounted utility transformer box outside the fence perimeter, clean lawn grass, natural sunlight, zero text or watermarks.",
+    "alt": "Backyard fence with a 10-foot double access gate near a residential utility easement corridor"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What a Utility Easement Means for Your Backyard Fence"
+    },
+    {
+      "type": "p",
+      "text": "Nearly every suburban US lot has a 5-to-15-foot Public Utility Easement (PUE) or Drainage Easement (DE) recorded along the rear or side property lines. You still own that land and pay property taxes on it, so fencing across it is generally permitted by city zoning—unlike permanent structures such as concrete patios, sheds, or swimming pools, which are strictly banned inside easements."
+    },
+    {
+      "type": "p",
+      "text": "The catch is legal priority. An easement grants utility companies and municipal public works crews the permanent right to enter, excavate, and drive heavy equipment along that corridor. If a fiber contractor or water department crew needs to dig up a pipe inside your easement, they are not required to pay for tearing out or rebuilding your fence."
+    },
+    {
+      "type": "table",
+      "caption": "Easement Types & Residential Fence Rules",
+      "headers": [
+        "Easement Type",
+        "Fence Allowed?",
+        "Key Design Restriction",
+        "Owner Risk If Excavated"
+      ],
+      "rows": [
+        [
+          "Public Utility Easement (Electric/Gas/Fiber)",
+          "Usually Yes (with 811)",
+          "Keep 3–5 ft clear around green pedestals/meters",
+          "Utility can remove fence at owner's cost"
+        ],
+        [
+          "Surface Drainage / Swale Easement",
+          "Conditional",
+          "Leave 2–4 in bottom gap; no solid retaining curbs",
+          "City can remove fences that dam stormwater"
+        ],
+        [
+          "Sanitary Sewer / Water Main Easement",
+          "Conditional (check HOA/city)",
+          "Wide 10–12 ft access gate often required",
+          "Heavy excavator access can crush concrete footings"
+        ],
+        [
+          "High-Voltage Transmission / Pipeline",
+          "Restricted (Written Permit)",
+          "Strict post-depth & metal-grounding rules",
+          "Unauthorized fences removed immediately"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Drainage Easements: Why Bottom Ground Clearance Matters"
+    },
+    {
+      "type": "p",
+      "text": "Drainage easements are far stricter than standard electric or telecom easements. If your rear lot line sits in a graded stormwater swale, building a solid wood or vinyl fence flush to the dirt—or pouring a continuous concrete mow strip—acts like a dam and floods your neighbor's basement."
+    },
+    {
+      "type": "p",
+      "text": "To pass inspection in a drainage easement, keep bottom pickets or vinyl rails raised 2 to 4 inches above grade (or use open ornamental aluminum/welded wire) so sheet-flow rainwater passes freely underneath."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Fence Around a Green Transformer Box or Utility Pedestal",
+      "text": "Electric utilities require at least 8 to 10 feet of clearance in front of pad-mounted transformer doors (for hot-stick access) and 3 feet on all other sides. Fencing a transformer inside your locked backyard can trigger immediate utility disconnect notices or forced fence removal."
+    },
+    {
+      "type": "h2",
+      "text": "Smart Ways to Design a Fence Over an Easement"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Build a 10-to-12-foot double drive gate ($165 hardware kit): Giving utility crews a clear 10-foot drive opening often saves your entire back fence line from being cut down with a chainsaw.",
+        "Use screwed-on or bracketed wood panels: If panels are attached with star-drive exterior screws rather than ring-shank nails, you can unbolt two 8-foot sections in 15 minutes before trenching starts.",
+        "Stop your fence at the inside edge of the easement: If your lot is deep enough and a 10-foot rear easement is heavily congested with gas and sewer mains, setting your fence just inside the easement eliminates 100% of removal risk."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Low-Impact & Easy-Removal Fencing Options for Easements"
+    },
+    {
+      "type": "p",
+      "text": "If you want privacy or pet containment across a utility corridor without risking an expensive custom teardown, modular chain-link and wire options keep replacement costs low. An existing chain-link fence across an easement is easy for utility crews to unhook and re-stretch—and you can add 90% privacy blockage in 30 minutes using a 6 ft x 50 ft 170-GSM HDPE privacy screen with brass grommets and zip ties, or slide in UV-inhibited bottom-locking PVC privacy slats (10 LF per box) that unclip if a section must be opened."
+    },
+    {
+      "type": "p",
+      "text": "For drainage swales where solid boards would block stormwater flow, 14-gauge black vinyl-coated welded wire (4 ft x 50 ft rolls, 2\"x4\" mesh) mounted to wood frames keeps dogs contained while letting heavy runoff pass through unobstructed."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Easement Check Before You Dig"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull Your Recorded Subdivision Plat & Title Policy",
+          "text": "Look for dashed lines labeled '10' P.U.E.,' 'D.E.,' or 'Utility & Drainage Easement' along your rear and side boundaries."
+        },
+        {
+          "name": "Check HOA & Municipal Easement Approval",
+          "text": "Some cities require a simple 'Encroachment Agreement' acknowledging that you accept removal risk before issuing a fence permit over a sewer or drainage easement."
+        },
+        {
+          "name": "Call 811 & Keep Posts 18–24 Inches Clear of Marks",
+          "text": "Have all buried gas, electric, water, and fiber lines painted, and shift post centers so 80-lb concrete collars never encase a live utility conduit."
+        },
+        {
+          "name": "Add a Wide Access Gate or Screw-Mounted Panels",
+          "text": "Include a 10-to-12-foot double gate or removable panels so crews can enter without demolishing your posts."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Planning a backyard fence across an easement with a 10-foot access gate? Run your exact linear footage and gate hardware in our Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the utility company pay to rebuild my fence if they dig up the easement?",
+      "a": "No. In almost every US jurisdiction, utility companies and municipalities are only required to restore basic grade/soil after excavation—they are not legally obligated to replace fences, landscaping, or concrete footings built inside a recorded easement."
+    },
+    {
+      "q": "Can I build a fence over a buried sewer or water line easement?",
+      "a": "Many cities allow fences across sanitary sewer easements as long as no post hole sits directly on top of the pipe and you install a 10-to-12-foot double gate for maintenance trucks. Always check with your local water/sewer authority first, as some prohibit any permanent concrete footings over major trunk mains."
+    },
+    {
+      "q": "What if my neighbor already fenced across our shared rear utility easement?",
+      "a": "Your neighbor faces the same removal risk if utilities dig there. Before tying into their line or extending your fence, check your plat map for easement widths and call 811 so your own post holes stay clear of active lines."
+    },
+    {
+      "q": "Do I still have to mow the grass if I put my fence inside the utility easement?",
+      "a": "Yes. Because you own the underlying land, you remain responsible for mowing and maintaining any unfenced strip of your lot outside your fence, even inside a utility easement."
+    }
+  ],
+  "amazonProductIds": [
+    "hdpe-6ft-50ft-fence-privacy-screen",
+    "black-pvc-chain-link-privacy-slats",
+    "black-vinyl-coated-welded-wire-roll-4x50"
+  ],
+  "related": [
+    "/fence-permits-property-lines-and-hoa-rules/",
+    "/fence-cost-calculator/",
+    "/fence-permits-property-lines-and-hoa-rules/lakefront-and-golf-course-view-fence-rules/",
+    "/fence-permits-property-lines-and-hoa-rules/adverse-possession-risk-from-misplaced-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-sliding-driveway-gate-opener-kits/"
+  ]
+}

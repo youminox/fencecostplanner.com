@@ -1,0 +1,164 @@
+{
+  "slug": "double-driveway-gate-post-footing-depth",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/double-driveway-gate-post-footing-depth/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "double gate post size and footing depth",
+  "title": "Why Double Driveway Gates Need 6x6 Posts Set 36\"–48\" Deep in Concrete",
+  "seoTitle": "Double Gate Post Size & Footing Depth: 6x6 Concrete Math (36\"–48\")",
+  "metaDescription": "Learn why double driveway gates require 6x6 posts set 36\"–48\" deep in 12\" concrete footings. Includes 80-lb bag math, torque loads, and auger tips.",
+  "excerpt": "A pair of 5-foot or 6-foot driveway gate leaves acts like a cantilevered sail every time it swings open. Setting standard 4x4 posts at 24 inches is the fastest way to make a double gate sag and drag; this guide breaks down 6x6 post sizing, footing depth, and concrete bag math.",
+  "quickAnswer": "Double driveway gates spanning 10 to 12 feet require minimum 6x6 pressure-treated posts (or 3-inch to 4-inch Schedule 40 steel posts) set 36 to 48 inches deep in 12-to-14-inch-diameter concrete footings. Plan on 4 to 6 bags of 80-lb concrete ($7.25/bag, or $29 to $43.50) per gate post to resist the cantilevered weight and wind-load torque.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Low-angle photograph of a wide 12-foot double cedar wood driveway gate supported by massive 6x6 pressure-treated timber posts set in sloped concrete collars beside a residential gravel and concrete driveway, afternoon sun, crisp shadows, no text or watermarks",
+    "alt": "Double cedar driveway gate hung on heavy 6x6 wood posts with sloped concrete footings"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Cantilever Physics Behind Double Gate Post Failure"
+    },
+    {
+      "type": "p",
+      "text": "A 6-foot-tall by 5-foot-wide cedar gate leaf weighs roughly 75 to 110 pounds dry—and up to 140 pounds after a week of rain. When that leaf swings 90 degrees away from the latch, its entire weight hangs off a 5-foot lever arm pulling sideways on the top hinge."
+    },
+    {
+      "type": "p",
+      "text": "A nominal 4x4 post (actually 3.5 x 3.5 inches) has less than half the bending stiffness of a 6x6 post (5.5 x 5.5 inches). Worse, if you bury a gate post only 24 inches deep, the soil near the surface compresses under that leverage, tilting the post inward by 1/2 inch—which drops the far tip of a 6-foot leaf by nearly 2 inches onto the driveway."
+    },
+    {
+      "type": "h2",
+      "text": "Footing Depth & 80-lb Concrete Bag Math by Gate Span"
+    },
+    {
+      "type": "p",
+      "text": "Use the engineering table below to match your double driveway gate span to the right post lumber or steel pipe, hole diameter, burial depth, and 80-lb concrete bag count (at $7.25/bag benchmark)."
+    },
+    {
+      "type": "table",
+      "caption": "Double Driveway Gate Post & Concrete Footing Specifications (Per Post)",
+      "headers": [
+        "Total Gate Opening",
+        "Minimum Post Size",
+        "Hole Diameter",
+        "Footing Depth",
+        "80-lb Bags / Post"
+      ],
+      "rows": [
+        [
+          "8 ft – 10 ft (Two 4'–5' Leaves)",
+          "6x6 Treated (.40–.60 UC4B) or 3\" Sch 40 Steel",
+          "12 inches",
+          "36 inches (or frost line)",
+          "4 bags ($29.00/post)"
+        ],
+        [
+          "12 ft (Two 6' Leaves)",
+          "6x6 Treated or 3.5\"–4\" Sch 40 Steel",
+          "12 – 14 inches",
+          "42 inches",
+          "5 bags ($36.25/post)"
+        ],
+        [
+          "14 ft – 16 ft (RV / Trailer Gate)",
+          "4\" Sch 40 Steel Pipe (Concrete-Filled)",
+          "14 – 16 inches",
+          "48 inches",
+          "6–7 bags ($43.50–$50.75)"
+        ],
+        [
+          "Northern Frost Zones (MN, MI, NY)",
+          "6x6 or 4\" Steel (Below Frost Line)",
+          "12 – 14 inches",
+          "42 – 48 inches",
+          "5–6 bags ($36.25–$43.50)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 6x6 Posts Still Need UC4B Ground-Contact Treatment"
+    },
+    {
+      "type": "p",
+      "text": "Not all pressure-treated 6x6 lumber is rated for burial. Standard above-ground deck posts (UC3B) will rot at the concrete collar within 4 to 7 years. Always check the staple-on end tag for UC4A (ground contact) or UC4B (heavy-duty ground contact / critical structural), and set the post on a 4-to-6-inch bed of #57 crushed gravel so standing water drains out the bottom of the hole instead of soaking the end grain."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Budgeting Double Gate Hardware & Concrete",
+      "text": "A pair of 6x6x10' posts, 10 bags of 80-lb concrete ($72.50), gravel drainage base, and a heavy-duty double driveway gate hardware kit ($165 benchmark with cane bolts and strap hinges) typically adds $310 to $380 in materials compared to a standard line bay."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Excavation & Concrete Pour for 6x6 Gate Posts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate Utilities via 811 and Check Slope",
+          "text": "Digging 36 to 48 inches deep puts you squarely in telecom, irrigation, and gas-line territory. Call 811 first, and verify that your gate leaves will clear any uphill driveway grade."
+        },
+        {
+          "name": "Bore 12-Inch Holes and Break Hardpan",
+          "text": "Use a 12-inch auger or manual post-hole digger alongside a 69-inch forged steel San Angelo digging bar to fracture limestone, caliche, or compacted clay at the 36-to-48-inch mark."
+        },
+        {
+          "name": "Add 6 Inches of #57 Gravel and Bell the Bottom",
+          "text": "Flare the bottom 6 inches of the hole slightly wider ('belling') to resist frost uplift, then pour and tamp 6 inches of #57 crushed stone for drainage."
+        },
+        {
+          "name": "Mix Wet Concrete, Plumb, and Crown Above Grade",
+          "text": "Never dry-pour 5 bags of concrete into a deep gate hole. Mix batches thoroughly in a tub or wheelbarrow, brace the 6x6 post plumb on two adjacent faces, and trowel a sloped concrete collar 2 inches above grade to shed rainwater away from the wood."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Digging & Driving Tools for Deep Gate Footings"
+    },
+    {
+      "type": "p",
+      "text": "Because 12-inch-wide by 42-inch-deep holes hit dense subsoil and rock seams, a 17-lb forged San Angelo digging and tamping bar is indispensable for chiseling hardpan and compacting gravel. If your fence perimeter transitions into acreage woven wire or round pipe runs after the driveway gate, manual 22-lb weighted T-post drivers or gas-powered percussive pile drivers let you set the remaining line posts fast without mixing extra concrete."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact concrete bag counts for 6x6 gate posts and 4x4 line posts in our Material & Post Takeoff Calculator, or price your full driveway gate project in the Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a 4x4 post for a 10-foot double driveway gate?",
+      "a": "No. Each 5-foot leaf creates too much leverage for a 3.5-inch-square 4x4 post. Even if buried 36 inches deep, a 4x4 will flex and twist under seasonal moisture changes, causing the center cane bolts and latches to misalign."
+    },
+    {
+      "q": "Should I tie the two 6x6 gate posts together with an overhead header?",
+      "a": "If you do not need tall RV or box-truck clearance, adding an overhead timber arch or steel header ties both posts into a rigid portal frame. For open-top driveway gates, deep 36-to-48-inch footings and 6x6 posts do the job cleanly."
+    },
+    {
+      "q": "How long should I wait before hanging heavy double gates on new concrete?",
+      "a": "Wait at least 48 to 72 hours for standard 4,000 PSI bagged concrete (and 24 hours minimum for fast-setting mixes) before hanging 100-lb gate leaves so hinge vibration does not crack uncured concrete."
+    },
+    {
+      "q": "Do double driveway gates need a caster wheel?",
+      "a": "On smooth concrete or asphalt driveways, a spring-loaded gate wheel helps take static load off the hinges when closed. On gravel, grass, or sloped driveways, caster wheels often snag or dig ruts—rely on deeper 6x6 posts and proper diagonal compression bracing instead."
+    }
+  ],
+  "amazonProductIds": [
+    "san-angelo-69in-digging-tamping-bar",
+    "heavy-duty-steel-t-post-driver-22lb",
+    "gas-powered-t-post-pile-driver"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-many-expanding-foam-pouches-per-fence-post/",
+    "/fence-post-concrete-and-takeoff-math/sloped-concrete-collar-crown-above-grade/",
+    "/gate-hardware-latches-hinges-and-openers/best-double-driveway-gate-wheel-and-rod-combos/"
+  ]
+}

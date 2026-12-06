@@ -1,0 +1,178 @@
+{
+  "slug": "best-vehicle-exit-sensor-wands-for-gates",
+  "pillar": "gate-hardware-latches-hinges-and-openers",
+  "path": "/gate-hardware-latches-hinges-and-openers/best-vehicle-exit-sensor-wands-for-gates/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best buried driveway gate exit wand",
+  "title": "Best Buried Driveway Gate Exit Wands (50-Ft & 100-Ft Direct Burial)",
+  "seoTitle": "Buried Driveway Exit Wands: 50-Ft vs 100-Ft Sensor & Opener Guide",
+  "metaDescription": "Buried driveway gate exit wand specs, 50-ft vs 100-ft trenching math, and 12V/24V opener compatibility. Estimate your gate setup in our Fence Cost Calculator.",
+  "excerpt": "Compare 50-ft and 100-ft electromagnetic vehicle exit wands for hands-free driveway egress without remotes. Learn exact burial depths, gravel vs. asphalt routing, and how to pair sensors with 12V/24V gate openers.",
+  "quickAnswer": "A buried electromagnetic driveway exit wand detects moving metal (cars, trucks, and utility trailers) within a 10-to-12-foot radius to trigger automatic gate opening from inside your property without a remote. Choose a 50-ft direct-burial lead for standard 10–14 ft single-car driveways or a 100-ft lead for wide circular drives, burying the PVC-housed probe 2 inches deep at the driveway edge and at least 25 feet back from the swing arc.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic residential gravel driveway in the US with a freshly dug 2-inch shallow trench beside the tire track showing a black cylindrical direct-burial vehicle exit sensor wand and PVC conduit leading toward an open automatic wrought-iron driveway gate, overcast natural daylight, zero text or logos",
+    "alt": "Direct-burial electromagnetic vehicle exit sensor wand positioned beside a gravel driveway leading to an automatic gate"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Electromagnetic Exit Wands Work (And Why They Beat Loops)"
+    },
+    {
+      "type": "p",
+      "text": "Unlike traditional saw-cut inductive loops that require slicing large rectangles into cured concrete or asphalt, an electromagnetic exit wand is a compact magnetometer probe sealed inside a waterproof direct-burial cylinder. It monitors the earth's natural magnetic field continuously; when a large ferrous object—such as a pickup truck, SUV, or delivery van—rolls past the probe, the distortion triggers a relay signal to your gate opener control board."
+    },
+    {
+      "type": "p",
+      "text": "Because the wand only responds to moving magnetic mass, it ignores pedestrians, deer, dogs, falling leaves, and stationary parked cars. That makes it the cleanest hands-free exit solution for families, guests, and delivery drivers leaving a fenced property without needing a remote clicker or keypad code."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Placement Rule: Keep 25+ Feet From the Moving Gate",
+      "text": "Never bury an exit wand within 15 feet of a steel or iron gate leaf. As the gate itself swings or rolls past, its own metal mass will trip the magnetometer and lock the gate in an endless open-close loop. Place the wand 25 to 50 feet back along the exit lane."
+    },
+    {
+      "type": "h2",
+      "text": "Gate Opener & Hardware Compatibility Comparison"
+    },
+    {
+      "type": "p",
+      "text": "Before ordering a 50-ft or 100-ft exit wand, confirm your gate opener's control board accepts a standard normally-open (NO) dry-contact exit trigger and provides 12V/24V accessory power—or choose a kit designed specifically for low-draw solar systems."
+    },
+    {
+      "type": "table",
+      "caption": "Compatible Gate Openers, Track Hardware & Mechanical Support Specs",
+      "headers": [
+        "Product / Kit",
+        "Material & Construction",
+        "Capacity / Spec",
+        "Gate Type Fit",
+        "Included Hardware"
+      ],
+      "rows": [
+        [
+          "Solar-Ready Automatic Swing Gate Opener Kit",
+          "Anodized 12V/24V Actuator Arm",
+          "Up to 16 ft / 850 lb",
+          "Single or Dual Swing",
+          "Control Box + 2 Remotes"
+        ],
+        [
+          "Rolling & Cantilever Gate Track Wheel Kit",
+          "Galvanized Malleable Steel",
+          "Fits 1-5/8\" or 2\" Pipe",
+          "Rolling & Track Gates",
+          "Dual Rollers + Rear Guide"
+        ],
+        [
+          "12-Inch Heavy-Duty Strap Hinges (Pair)",
+          "3/16\" Powder-Coated Steel",
+          "Up to 150 lb per Pair",
+          "Wood & Composite Gates",
+          "3/8\" Black Lag Screws"
+        ],
+        [
+          "Self-Latching Gravity Gate Latch + Pull Cord",
+          "Zinc-Plated Black Steel",
+          "Left or Right Swing",
+          "Wood & Vinyl Walk Gates",
+          "Stainless Pull Cable"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "50-Ft vs. 100-Ft Direct-Burial Lead Selection"
+    },
+    {
+      "type": "p",
+      "text": "Choosing between a 50-foot and 100-foot sensor cable is not just about how far back you want the gate to start opening—it also accounts for vertical routing up the gate post, crossing under the driveway apron, and leaving a service loop inside the control box. Splicing a factory-sealed direct-burial wand cable underground introduces moisture failure points, so always buy the length that reaches the control board in one unbroken run."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "50-Ft Lead: Best for straight 10-to-12-ft wide single-lane driveways where the control box sits on the same side as the exit sensor, placing the probe 30–35 feet from the gate.",
+        "100-Ft Lead: Essential when the wand must cross under a 16-ft driveway, mount 50–70 feet back for fast-moving vehicles, or pair with slow-cycling dual swing gates (which take 15–20 seconds to clear).",
+        "Side-of-Driveway vs. Center-Lane Burial: You do not need to dig up asphalt or concrete pavers. Burying the probe 2 inches deep in the dirt or gravel shoulder within 12–24 inches of the pavement edge detects vehicles reliably across a 10-to-12-ft lane.",
+        "Solar Standby Draw: Standard wands draw 1–2 milliamps (nearly zero), whereas older high-draw coils can pull 30+ mA. For solar openers, verify low-milliamp standby specs or pair with a 20W–30W solar panel."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sensitivity Tuning & Preventing False Triggers"
+    },
+    {
+      "type": "p",
+      "text": "Most exit wands include a sensitivity potentiometer on the control board or a separate range adjustment module. Set the detection radius just wide enough to catch a compact sedan traveling down the center of your driveway—typically 6 to 10 feet. Over-cranking sensitivity to 14 feet can cause passing garbage trucks on a nearby street or a riding lawnmower near the fence line to open your gate unexpectedly."
+    },
+    {
+      "type": "p",
+      "text": "If you have rocky soil or limestone (+25% digging difficulty multiplier), rent a narrow trenching spade or angle grinder with a masonry blade if crossing a thin expansion joint, and sleeve the 50-ft or 100-ft cable in 1/2-inch schedule 40 PVC conduit anywhere it runs shallower than 6 inches."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Burying and Testing a Driveway Exit Wand"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 and Bench-Test Before Digging",
+          "text": "Locate underground utilities first. Then wire the wand temporarily to the gate opener control box above ground, lay the probe flat on the grass, and test-drive a car past it to confirm relay activation."
+        },
+        {
+          "name": "Cut a Shallow Trench Parallel to the Driveway",
+          "text": "Dig a 6-to-12-inch deep trench for the cable run and a 2-to-3-inch deep pocket for the wand body, positioned parallel to the driveway edge at least 25 feet from the gate."
+        },
+        {
+          "name": "Level the Probe and Backfill Without Rocks",
+          "text": "Set the wand horizontally (or vertically per manufacturer specs) inside a short protective PVC sleeve if rocky, backfill with fine soil or sand so sharp stones do not nick the jacket, and tamp gently."
+        },
+        {
+          "name": "Dial In Sensitivity and Auto-Close Timer",
+          "text": "Adjust sensitivity with both a small sedan and a full-size truck. Set your opener's auto-close timer to 15–30 seconds and verify safety photo-eyes are active before leaving the gate unattended."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimating a full driveway fence and gate upgrade? Plug your linear footage, gate count, and rocky or clay soil multipliers into our Fence Cost Calculator for an instant material and labor breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I bury a driveway exit wand under gravel or asphalt?",
+      "a": "Yes. Under gravel, bury the wand 2 to 4 inches deep inside a protective PVC sleeve if heavy dump trucks use the lane. Next to asphalt or concrete pavers, you do not need to cut the pavement—burying the wand in the dirt shoulder 12 inches off the edge detects vehicles reliably."
+    },
+    {
+      "q": "Will a buried exit wand detect a bicycle, golf cart, or riding mower?",
+      "a": "A riding mower or steel-frame golf cart moving slowly within 3 to 5 feet of the probe will usually trigger it if sensitivity is set to medium-high. Aluminum-frame bicycles and pedestrians do not have enough ferrous metal mass to trip the sensor."
+    },
+    {
+      "q": "Do I still need safety photo-eyes if I install an exit wand?",
+      "a": "Yes. An exit wand only triggers the gate to open—it does not stop the gate from closing on a stopped vehicle or trailer. Under UL 325 residential gate safety standards, you should always pair automatic gates with infrared photo-eyes or edge sensors."
+    },
+    {
+      "q": "How does an exit wand affect a solar gate opener battery?",
+      "a": "Modern low-power exit wands draw roughly 1 to 2 milliamps in standby, adding negligible load to a 12V deep-cycle battery. Just ensure your solar panel is at least 20W to 30W to cover the extra daily open/close cycles from guests and delivery drivers."
+    }
+  ],
+  "amazonProductIds": [
+    "solar-automatic-swing-gate-opener-kit",
+    "heavy-duty-chain-link-sliding-gate-kit",
+    "heavy-duty-strap-hinges-12in-black-pair",
+    "gravity-self-latching-fence-gate-latch"
+  ],
+  "related": [
+    "/gate-hardware-latches-hinges-and-openers/",
+    "/fence-cost-calculator/",
+    "/gate-hardware-latches-hinges-and-openers/best-rubber-gate-stops-and-anti-rattle-bumpers/",
+    "/gate-hardware-latches-hinges-and-openers/best-wrought-iron-weld-on-barrel-hinges/",
+    "/fence-cost-by-material-and-style/high-tensile-smooth-wire-horse-fence-cost/"
+  ]
+}

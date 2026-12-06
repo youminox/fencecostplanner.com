@@ -1,0 +1,180 @@
+{
+  "slug": "how-many-pickets-for-100-to-300-linear-feet",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/how-many-pickets-for-100-to-300-linear-feet/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many fence pickets do i need",
+  "title": "How Many Fence Pickets Do I Need? 5.5\" Dog-Ear Counts for 100–300 LF",
+  "seoTitle": "How Many Fence Pickets for 100–300 LF? 5.5\" Dog-Ear Takeoff",
+  "metaDescription": "5.5-inch dog-ear cedar pickets ($3.45 each) for 100 to 300 LF: get exact counts with 5%–10% waste, nail totals, and slope adjustments in our Takeoff Calculator.",
+  "excerpt": "A nominal 6-inch dog-ear fence picket actually measures 5.5 inches wide, meaning you need 2.18 pickets per linear foot—not 2.0. Use these exact takeoff tables for 100 to 300 LF runs, including waste buffers, gate cutouts, and fastener counts.",
+  "quickAnswer": "For a standard side-by-side privacy fence using 5.5-inch wide dog-ear cedar pickets ($3.45 each), you need 2.18 pickets per linear foot: 218 pickets for 100 LF ($752), 436 for 200 LF ($1,504), and 655 for 300 LF ($2,260) before waste. Add a 5% to 8% waste allowance for warped, split, or knotty boards—bringing a 200 LF order to 460–470 pickets.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US residential backyard scene showing neatly stacked bundles of 6-foot Western Red Cedar 5.5-inch dog-ear fence pickets beside a partially framed 3-rail pressure-treated fence line, bright morning sunlight on grass, crisp architectural detail, zero text or logos",
+    "alt": "Stacked bundles of 5.5-inch dog-ear cedar fence pickets beside a framed 3-rail fence line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 5.5-Inch Nominal Trap: Exact Picket-Per-Foot Math"
+    },
+    {
+      "type": "p",
+      "text": "The most common DIY ordering mistake is multiplying linear feet by 2 because lumberyards label standard pickets as 1x6 boards. A surfaced 1x6 dog-ear picket measures 5.5 inches wide, not 6 inches. Divide 12 inches per foot by 5.5 inches and you get 2.1818 pickets per linear foot. On a 200 LF fence, using 2.0 instead of 2.18 leaves you 36 pickets short—enough to stall your build over two entire 8-foot sections."
+    },
+    {
+      "type": "p",
+      "text": "If you are installing a spaced picket fence (such as a 4-foot front-yard dog-ear fence with a 1-inch or 1.5-inch air gap), include the gap in the denominator: 12 / (5.5 + 1.5) = 1.71 pickets per linear foot. Note also that wet pressure-treated pine pickets shrink roughly 1/8 inch to 3/16 inch in width as they dry, so always butt green treated pickets tight together during installation."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "2026 Cedar Picket Material Benchmark ($3.45/Picket)",
+      "text": "At $3.45 per 6-foot Western Red Cedar 5.5-inch dog-ear picket, picket lumber alone costs $7.52 per linear foot before waste, or $8.12 per linear foot with an 8% cull/waste buffer."
+    },
+    {
+      "type": "h2",
+      "text": "Picket Takeoff Table for 100 to 300 Linear Feet"
+    },
+    {
+      "type": "p",
+      "text": "Even if your yard includes a 4-foot walk gate ($75 hardware kit) and an 8-foot double drive gate ($165 hardware kit), do not subtract gate widths from your picket count. Gates still require full picket coverage across the gate frame, plus extra trim cuts at the hinge and latch stiles. Use the table below to size your lumber drop."
+    },
+    {
+      "type": "table",
+      "caption": "5.5-Inch Dog-Ear Picket Takeoff by Fence Length ($3.45 Cedar Benchmark)",
+      "headers": [
+        "Fence Run",
+        "Exact Picket Count",
+        "With 8% Waste Buffer",
+        "Cedar Picket Cost",
+        "6-Nail Fasteners (3 Rails)"
+      ],
+      "rows": [
+        [
+          "100 LF",
+          "218 pickets",
+          "236 pickets",
+          "$814.20",
+          "1,416 nails / screws"
+        ],
+        [
+          "150 LF",
+          "327 pickets",
+          "354 pickets",
+          "$1,221.30",
+          "2,124 nails / screws"
+        ],
+        [
+          "200 LF",
+          "436 pickets",
+          "471 pickets",
+          "$1,624.95",
+          "2,826 nails / screws"
+        ],
+        [
+          "250 LF",
+          "545 pickets",
+          "589 pickets",
+          "$2,032.05",
+          "3,534 nails / screws"
+        ],
+        [
+          "300 LF",
+          "655 pickets",
+          "708 pickets",
+          "$2,442.60",
+          "4,248 nails / screws"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Slope, Gaps, and Stain Coverage Affect Your Total Bill"
+    },
+    {
+      "type": "p",
+      "text": "On a flat yard (0%–4% grade), pickets hang plumb at full 6-foot height with minimal bottom trimming. On a moderate slope (+14% factor) where you rack panels to follow the contour, pickets stay full count, though you will spend more time scribing bottom edges or stepping panels on steep grades (+28% factor). When stepping 8-foot sections down a steep hill, order 10% extra pickets to replace boards split during angle cuts."
+    },
+    {
+      "type": "p",
+      "text": "Once your pickets are up, budget stain using the 150 sq ft per gallon coverage benchmark. A 200 LF, 6-foot-tall fence has 1,200 square feet per side (2,400 sq ft total for both faces), requiring 16 gallons of penetrating oil stain for a full two-sided coat—or 8 gallons if your neighbor shares only the inside face."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Budget 6 fasteners per picket on a 3-rail 6-foot fence (2 per rail), using stainless steel or hot-dipped galvanized ring-shank nails to prevent black tannin streaks on cedar.",
+        "If using exterior deck screws ($38.00 per 5-lb box, ~450 screws), a 200 LF fence needs 7 boxes ($266.00) and avoids nail-gun compressor setup.",
+        "Inspect pallet bundles upon delivery and set aside bowed or bark-edged pickets for short cuts above retaining walls or gate diagonals.",
+        "Check local HOA rules for 'good neighbor' finish requirements before nailing all pickets to one side."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Faster Post Prep Before Hanging Your Pickets"
+    },
+    {
+      "type": "p",
+      "text": "Picket installation moves fast—most crews hang 100 LF of dog-ear pickets in 3 to 4 hours—so post-hole digging and concrete mixing are what dictate your weekend timeline. Use a brushless cordless 8-inch earth auger for 15 to 40 backyard holes, keep a serrated V-tip shovel handy to slice through perimeter tree roots, and blend stiff 80-lb concrete batches cleanly in 5-gallon buckets with a variable-speed paddle mixer for your gate posts."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Net Perimeter and Gates",
+          "text": "Measure total linear feet with a 100-foot tape and mark every 8-foot post center plus 48-inch walk gate openings."
+        },
+        {
+          "name": "Apply the 2.18 Multiplier + 8% Waste",
+          "text": "Multiply total LF by 2.1818, then multiply by 1.08 so warped boards never leave a gap on Sunday afternoon."
+        },
+        {
+          "name": "Set a Top Chalk Line or Laser",
+          "text": "Snap a level string line 1 inch above the top rail so every dog-ear tip aligns cleanly across 100 to 300 LF."
+        },
+        {
+          "name": "Check Plumb Every 5 Pickets",
+          "text": "Wood pickets vary by up to 1/8 inch in width; check plumb with a 4-foot level every five boards and adjust slightly to stay vertical."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact yard footage, gate openings, and slope factor through our Material & Post Takeoff Calculator to generate a complete picket, rail, post, and fastener shopping list."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I leave a gap between cedar fence pickets?",
+      "a": "If the cedar pickets are dry (kiln-dried or air-dried), leave a tiny 1/16-inch to 1/8-inch gap—about the thickness of a framing nail—so they do not buckle when swelling in winter rain. If installing wet pressure-treated pine pickets, butt them tight together because they will shrink 1/8 to 3/16 inch as they dry."
+    },
+    {
+      "q": "How many pickets come on a standard lumberyard pallet?",
+      "a": "Most US lumberyards and home centers band 5.5-inch dog-ear pickets in pallets of 360 to 420 boards. A 200 LF fence (471 pickets with waste) typically requires one full pallet plus 50 to 110 loose boards."
+    },
+    {
+      "q": "Can I use 1-5/8 inch screws instead of nails for 5.5-inch pickets?",
+      "a": "Yes. 1-5/8 inch #8 coated exterior or 304 stainless steel screws hold far better than smooth-shank nails and prevent pickets from cupping off the 2x4 rails over 10 to 15 years."
+    },
+    {
+      "q": "Do I subtract gate widths when calculating fence pickets?",
+      "a": "No. A 4-foot walk gate or 10-foot double drive gate still gets covered with pickets across the gate frame, so keep the full linear footage in your picket takeoff."
+    }
+  ],
+  "amazonProductIds": [
+    "cordless-mud-concrete-paddle-mixer",
+    "root-slayer-serrated-fence-shovel",
+    "ego-40v-60v-cordless-earth-auger-8in"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/vinyl-privacy-panel-rackability-degree-limits/",
+    "/fence-post-concrete-and-takeoff-math/chain-link-mesh-stretch-tension-bar-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-uphill-rising-gate-hinges-for-slopes/"
+  ]
+}

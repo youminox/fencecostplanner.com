@@ -1,0 +1,148 @@
+{
+  "slug": "t-post-spacing-for-deer-and-livestock-wire",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/t-post-spacing-for-deer-and-livestock-wire/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "t post spacing for wire fence",
+  "title": "T-Post Spacing Math: 8-Ft vs. 10-Ft vs. 12-Ft Intervals for Dogs & Deer",
+  "seoTitle": "T-Post Spacing Math: 8-Ft vs. 10-Ft vs. 12-Ft Wire Fence",
+  "metaDescription": "T-post spacing for wire fence runs comparing 8-ft, 10-ft, and 12-ft intervals for dogs, deer, and livestock plus post counts per 330-ft roll. Calculate yours.",
+  "excerpt": "Compare 8-ft, 10-ft, and 12-ft T-post spacing intervals for residential dog yards, 8-ft deer exclusion runs, and livestock pastures. Includes exact post counts per 330-ft wire roll and steel-to-wood transition tips.",
+  "quickAnswer": "For residential dogs or goats, space 1.25 lb/ft or 1.33 lb/ft studded T-posts every 8 feet (41 T-posts per 330-ft roll). For light cattle or 8-ft deer mesh on flat ground, 10-ft spacing (33 posts per roll) or 12-ft spacing (27 posts per roll) cuts post costs by 20% to 34%, though spacing beyond 10 feet increases wire sag in snow or heavy brush.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic perspective down a long rural-suburban US property line showing green and white-tipped studded steel T-posts spaced evenly along taut woven-wire deer fencing, wooden corner H-brace visible in the distance, crisp morning light over tall meadow grass, no text, no logos.",
+    "alt": "Studded steel T-posts supporting a woven-wire deer and livestock fence along a property line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How T-Post Spacing Changes Fence Rigidity & Cost"
+    },
+    {
+      "type": "p",
+      "text": "Choosing the right t post spacing for wire fence projects balances two opposing forces: steel post cost and lateral wire stiffness. Every studded T-post you skip saves $6.50 to $11.00 (depending on 6-ft vs. 10-ft post length) plus driving time, yet every extra foot of span reduces the wire's resistance to a dog pushing underneath or a deer hitting the top strand at full speed."
+    },
+    {
+      "type": "p",
+      "text": "The math is straightforward: divide your straight-run linear footage (excluding 8-ft corner H-brace spans) by your chosen interval, then subtract 1 if both ends terminate at wood brace posts. On a standard 330-foot (20-rod) roll of woven wire with two 8-ft H-braces consuming 16 feet, you have 314 feet of open line. At 8-ft spacing you need 39 T-posts; at 10-ft spacing you need 31 T-posts; at 12-ft spacing you drop to 26 T-posts."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "1.25 lb/ft vs. 1.33 lb/ft T-Post Weight Rule",
+      "text": "Always check steel weight per foot, not just height. Light 0.95 lb/ft garden T-posts bend easily under tensioned wire. Use heavy-duty 1.25 lb/ft or 1.33 lb/ft studded T-posts for dogs, livestock, and 7-ft to 8-ft deer fencing."
+    },
+    {
+      "type": "h2",
+      "text": "8-Ft vs. 10-Ft vs. 12-Ft Spacing Comparison (Per 330-Ft Roll)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a 330-foot straight run anchored by wood H-braces at each end (leaving ~314 feet of line run), comparing 8-ft, 10-ft, and 12-ft T-post intervals across 6-ft dog/livestock posts ($7.25 avg) and 10-ft deer posts ($11.50 avg)."
+    },
+    {
+      "type": "table",
+      "caption": "T-Post Takeoff per 330-Ft Roll (Excluding End H-Braces)",
+      "headers": [
+        "Spacing Interval",
+        "Line T-Posts Needed",
+        "Best Use Case",
+        "Sag & Slope Risk"
+      ],
+      "rows": [
+        [
+          "8-Ft OC (96 in)",
+          "39–41 posts",
+          "Dogs, goats, hogs, rolling slopes",
+          "Minimal sag; holds tight on 14% grades"
+        ],
+        [
+          "10-Ft OC (120 in)",
+          "31–33 posts",
+          "8-ft deer fence, sheep, horses",
+          "Moderate; add 1 wood post every 5th T-post"
+        ],
+        [
+          "12-Ft OC (144 in)",
+          "26–27 posts",
+          "Flat cattle pasture, high-tensile wire",
+          "High sag in snow; avoid for dogs or slopes"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Height & Burial Depth: 6-Ft vs. 8-Ft vs. 10-Ft T-Posts"
+    },
+    {
+      "type": "p",
+      "text": "T-posts rely on an anchor plate welded near the bottom of the shaft to resist overturning. For that spade plate to lock in undisturbed soil, you must drive the entire plate 6 to 8 inches below grade—usually 18 to 24 inches total burial for 4-ft to 5-ft fences, and 24 to 30 inches for 7-ft to 8-ft deer fences. That means a 4-ft woven-wire dog fence uses 6-ft T-posts, a 5-ft livestock fence uses 6.5-ft or 7-ft T-posts, and an 8-ft deer exclusion fence requires 10-ft T-posts."
+    },
+    {
+      "type": "p",
+      "text": "In soft loam, a manual 15-lb T-post pounder seats a post in 10 to 15 strokes. In dense clay (+12% labor factor) or rocky limestone/caliche (+25% factor), hitting rock at 14 inches bends the T-post flange. When you encounter rock shelves, pre-drill a 2-inch pilot hole with a rotary hammer or switch to wood posts set in 80-lb concrete ($7.25/bag)."
+    },
+    {
+      "type": "h2",
+      "text": "Mixing Wood Line Posts & Top Rails for Longevity"
+    },
+    {
+      "type": "p",
+      "text": "On runs longer than 150 feet, many fence pros alternate one treated 4x4 or 4-inch round wood post every 40 to 50 feet (every 4th or 5th T-post) to resist lateral wind and snow load. If you are building a hybrid wood-and-wire yard fence—for example, running 2x4 cedar rails along the top of steel posts—use Simpson PGT2E-R Steel Pipe-to-2x4 Wood Fence Rail Tie Brackets (20-Pack) on 2-3/8\" steel line posts to bolt horizontal 2x4s cleanly without welding."
+    },
+    {
+      "type": "p",
+      "text": "Whenever your layout mixes 4x4 wood corner or gate posts into a T-post run, protect the vulnerable end-grain from rain checking by capping them with Black Powder-Coated Cast Aluminum Pyramid 4x4 Fence Post Caps (12-Pack) or Solid Copper & Cedar Pyramid 4x4 Fence Post Caps (Pack of 6–12) for architectural cedar builds."
+    },
+    {
+      "type": "h2",
+      "text": "Slope Adjustment: Why Rolling Terrain Forces 8-Ft Spacing"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Low spots and gullies: Never span a dip with 12-ft spacing; tensioned wire bridges across the hollow like a guitar string, creating a 6-inch gap underneath for coyotes or dogs.",
+        "Hill crests: Place an extra T-post right at the peak and another at the toe of every grade break so the bottom wire hugs the contour.",
+        "Moderate (+14%) and steep (+28%) slopes: Drop spacing to 6–8 feet and add a bottom tension wire or ground stakes between posts."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want an exact post, wire roll, and H-brace count for your property? Enter your perimeter feet and slope grade into our Material & Post Takeoff Calculator or Fence Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I space T-posts 12 feet apart for a backyard dog fence?",
+      "a": "No. At 12-ft spacing, a medium or large dog can easily push the bottom of woven or welded wire outward enough to slip under. Stick to 8-ft spacing (or 6-ft for determined diggers) and pin the bottom wire between posts with landscape staples or a dig guard."
+    },
+    {
+      "q": "How deep should a T-post be driven into the ground?",
+      "a": "Drive every T-post until the welded steel anchor plate is completely buried 6 to 8 inches below the soil surface—typically 18 to 24 inches deep for 6-ft to 7-ft posts, and 24 to 30 inches deep for 10-ft deer fence posts."
+    },
+    {
+      "q": "How many T-post clips do I need per post?",
+      "a": "Plan on 4 to 5 galvanized wire clips per 4-ft fence T-post (top, bottom, and every 12 inches in between) and 7 to 8 clips per 8-ft deer fence T-post. Most 1.25 lb/ft T-posts include 5 clips per post at retail, but buy 10% extra for dropped or over-twisted clips."
+    },
+    {
+      "q": "Do I need concrete for T-posts?",
+      "a": "No. T-posts are designed to be driven into undisturbed soil so their spade plate locks laterally. Only your wood corner, end, and gate H-brace posts need concrete footings (typically 3 to 4 bags of 80-lb concrete per post)."
+    }
+  ],
+  "amazonProductIds": [
+    "pyramid-black-aluminum-4x4-post-caps-12pk",
+    "solid-copper-4x4-pyramid-post-caps",
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/how-many-2x4-rails-for-4ft-6ft-8ft-fence/",
+    "/fence-post-concrete-and-takeoff-math/post-length-needed-for-sloped-yards/",
+    "/gate-hardware-latches-hinges-and-openers/best-decorative-spear-and-ring-gate-handles/"
+  ]
+}

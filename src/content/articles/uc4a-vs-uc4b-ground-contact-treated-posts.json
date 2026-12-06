@@ -1,0 +1,169 @@
+{
+  "slug": "uc4a-vs-uc4b-ground-contact-treated-posts",
+  "pillar": "fence-material-comparisons-and-lifespan",
+  "path": "/fence-material-comparisons-and-lifespan/uc4a-vs-uc4b-ground-contact-treated-posts/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "uc4a vs uc4b pressure treated posts",
+  "title": "UC4A vs. UC4B Ground-Contact Treated Fence Posts: Why Lumber Stamps Matter",
+  "seoTitle": "UC4A vs. UC4B Treated Fence Posts: AWPA Stamp Guide",
+  "metaDescription": "UC4A vs. UC4B pressure-treated fence posts: compare AWPA chemical retention, $17.50/post math, wet clay rot risk, and run our Post Takeoff Calculator.",
+  "excerpt": "Two green pressure-treated 4x4 posts sitting side by side at a US lumberyard can have completely different lifespans underground. Reading the AWPA Use Category stamp—UC4A vs. UC4B—determines whether your fence lasts 12 years or 25+ years.",
+  "quickAnswer": "UC4A (Ground Contact General Use) is the standard retention level for residential fence posts in well-drained loam, while UC4B (Ground Contact Heavy Duty) carries roughly 50% higher copper preservative retention for wet clay, irrigated lawns, salt-spray zones, and structural 6x6 gate posts. Never use UC3B (Above Ground) lumber for fence posts—it can rot through in 3 to 5 years.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up photograph of the end-tag lumber staple stamp on a stack of green pressure-treated 4x4 fence posts at a clean outdoor US lumberyard, natural overcast daylight showing wood grain and copper-tinted preservative edge, sharp focus, no readable brand logos or legible text",
+    "alt": "Stack of pressure-treated 4x4 fence posts showing copper preservative treatment at a lumberyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What AWPA Use Categories Actually Mean on Your Post Tag"
+    },
+    {
+      "type": "p",
+      "text": "The American Wood Protection Association (AWPA) classifies pressure-treated lumber by exposure severity, not color. The green or brown tint on Southern Yellow Pine 4x4 posts ($17.50/post benchmark) comes from copper-based preservatives—typically Micronized Copper Azole (MCA/MCQ) or Copper Azole Type C (CA-C)—but two identically tinted posts can hold vastly different chemical concentrations."
+    },
+    {
+      "type": "p",
+      "text": "When you buy 4x4s for a 6-foot pressure-treated pine privacy fence ($24–$38/LF installed; $14.00/LF material, $17.00/LF labor), every post needs a stapled plastic end-tag or ink stamp reading at least UC4A. Big-box stores sometimes stock UC3B (Above Ground) 4x4s in the same aisle for pergola rafters and deck handrails; burying a UC3B post in concrete is a guaranteed failure within five years."
+    },
+    {
+      "type": "h2",
+      "text": "UC4A vs. UC4B Chemical Retention & Cost Comparison"
+    },
+    {
+      "type": "table",
+      "caption": "AWPA Use Category comparison for residential US fence posts (Southern Yellow Pine)",
+      "headers": [
+        "AWPA Category",
+        "Official Name",
+        "Typical MCQ Retention",
+        "Typical CA-C Retention",
+        "Best Residential Use",
+        "Expected Ground-Line Life"
+      ],
+      "rows": [
+        [
+          "UC3B",
+          "Above Ground",
+          "0.06 pcf",
+          "0.06 pcf",
+          "2x4 horizontal rails only (never bury)",
+          "3–6 years if buried"
+        ],
+        [
+          "UC4A",
+          "Ground Contact General",
+          "0.15 pcf",
+          "0.15 pcf",
+          "Line 4x4 posts in well-drained loam",
+          "15–20 years"
+        ],
+        [
+          "UC4B",
+          "Ground Contact Heavy Duty",
+          "0.23 pcf",
+          "0.31 pcf (or 0.15–0.21)",
+          "6x6 gate posts, wet clay, irrigation, slopes",
+          "25–35+ years"
+        ],
+        [
+          "UC4C",
+          "Ground Contact Extreme",
+          "0.30+ pcf",
+          "0.41 pcf",
+          "Seawalls, piers, commercial pilings",
+          "40+ years"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Every End-Tag Before Loading Your Cart",
+      "text": "Never assume a 4x4 or 6x6 is ground-contact rated just because it is green. If the end-tag is missing, ask the lumberyard counter for the mill bundle tag; unrated or UC3B posts lack the copper loading required to survive concrete and soil moisture."
+    },
+    {
+      "type": "h2",
+      "text": "When to Pay Extra for UC4B Heavy-Duty Posts"
+    },
+    {
+      "type": "p",
+      "text": "UC4B posts are usually stocked at pro-oriented lumberyards and agricultural supply stores rather than big-box home centers, and they typically add $3 to $7 per 8-foot post ($78 to $182 on a 200 LF fence with 26 posts). That modest premium—less than $1/LF—pays off dramatically in four common US yard conditions:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dense clay or high water-table soils: Clay holds water around concrete footings (+12% digging factor) and accelerates copper leaching.",
+        "Daily lawn irrigation zones: Turf sprinklers that soak post collars three times a week create ideal fungal conditions.",
+        "Heavy 6x6 walk and double-drive gate posts: Replacing a rotted gate post means dismantling hinges, latches, and concrete footings ($320–$820 gate value).",
+        "Warm humid Southeast & Gulf Coast climates: Subtropical heat and Formosan termites test standard UC4A retention limits."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Fresh Saw Cuts Void Your Post's Chemical Shield"
+    },
+    {
+      "type": "p",
+      "text": "Pressure treatment forces copper into the outer sapwood shell of pine, leaving the inner heartwood largely untreated. The moment you trim 6 inches off the top of an 8-foot post—or worse, cut a post to length and bury the freshly cut end—you expose raw, untreated wood directly to rain or soil."
+    },
+    {
+      "type": "p",
+      "text": "Always put factory-treated ends underground and make any height trims at the top of the post. Immediately brush two coats of copper naphthenate end-cut wood preservative onto every fresh cut before installing post caps, and seal the fence rails and pickets with a deep-penetrating oil stain once the lumber dries below 15% moisture content."
+    },
+    {
+      "type": "h2",
+      "text": "20-Year Maintenance Math on Treated Pine Fences"
+    },
+    {
+      "type": "p",
+      "text": "Even with UC4A or UC4B posts underground, the above-ground pickets and 2x4 rails ($6.80/rail, $3.45/picket benchmark) still need UV and water protection every 3 years ($2.60/LF per cycle). Combining UC4B posts at corners and gates with a consistent 3-year penetrating oil stain schedule turns a 15-year treated pine fence into a 22-to-25-year asset."
+    },
+    {
+      "type": "p",
+      "text": "Run the 200 LF numbers carefully before choosing cheaper lumber. At 8-foot post spacing, a 200 LF fence uses 26 posts ($17.50/post = $455 for standard UC4A) and 52 bags of 80-lb concrete ($7.25/bag = $377). Stepping up to UC4B for the 4 corner and gate posts adds roughly $20 total, while upgrading all 26 posts adds $100 to $150. Compare that to tearing out and re-pouring a single rotted gate post at Year 9—which typically costs $350 to $550 in contractor labor alone, plus resetting the $320 walk gate or $820 double drive gate."
+    },
+    {
+      "type": "p",
+      "text": "When choosing a stain for treated pine, avoid thick film-forming paints that trap moisture inside damp Southern Yellow Pine and peel off in sheets after two winters. A deep-penetrating paraffinic oil stain (125–150 sq ft/gal coverage on rough lumber) or waterproofing semi-transparent resin sealer soaks into the wood fibers, repels rainwater, and lets you apply a maintenance coat every 3 years without scraping or sanding."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact 4x4 and 6x6 post count, 80-lb concrete bags, and stain gallon needs in our Material & Post Takeoff Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I bury the cut end of a UC4A or UC4B post if I seal it?",
+      "a": "Avoid it whenever possible. Even with two coats of copper naphthenate end-cut preservative, a field-treated cut never penetrates as deeply as pressure-treated factory ends. Always bury the factory end and trim only the top."
+    },
+    {
+      "q": "How long should I wait before staining new UC4A or UC4B pine posts?",
+      "a": "New pressure-treated pine is often soaking wet from the treatment cylinder. Wait 4 to 12 weeks in warm, dry weather—or until water droplets soak into the wood rather than beading on the surface—before applying penetrating oil stain."
+    },
+    {
+      "q": "Are 6x6 posts always UC4B?",
+      "a": "No. Many retail 6x6 timbers are only treated to UC4A or even UC3B for above-ground deck framing. Always verify the stapled end-tag reads UC4A or UC4B before using a 6x6 for a fence gate post."
+    },
+    {
+      "q": "What fasteners are required with UC4A and UC4B copper-treated posts?",
+      "a": "High-copper preservatives corrode standard bright or electro-galvanized nails rapidly. Always use hot-dipped galvanized (ASTM A153) or 304/316 stainless steel ring-shank nails and structural exterior screws."
+    }
+  ],
+  "amazonProductIds": [
+    "ready-seal-5gal-wood-fence-stain-cedar",
+    "ready-seal-1gal-pecan-dark-walnut-stain",
+    "olympic-maximum-waterproofing-fence-sealant-5gal"
+  ],
+  "related": [
+    "/fence-material-comparisons-and-lifespan/",
+    "/wood-vs-vinyl-fence-lifespan-calculator/",
+    "/fence-material-comparisons-and-lifespan/pressure-treated-pine-vs-vinyl-fence/",
+    "/fence-material-comparisons-and-lifespan/aluminum-vs-black-chain-link-fence/",
+    "/gate-hardware-latches-hinges-and-openers/best-magnetic-pool-safety-gate-latches/"
+  ]
+}

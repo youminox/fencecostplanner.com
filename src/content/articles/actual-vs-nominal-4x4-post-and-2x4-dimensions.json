@@ -1,0 +1,183 @@
+{
+  "slug": "actual-vs-nominal-4x4-post-and-2x4-dimensions",
+  "pillar": "fence-post-concrete-and-takeoff-math",
+  "path": "/fence-post-concrete-and-takeoff-math/actual-vs-nominal-4x4-post-and-2x4-dimensions/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "actual size of 4x4 fence post",
+  "title": "Nominal vs. Actual Lumber Sizes: 4x4 (3.5\"), 6x6 (5.5\") & 5.5\" Pickets",
+  "seoTitle": "Actual Size of a 4x4 Fence Post (3.5\"), 2x4 & 5.5\" Pickets",
+  "metaDescription": "4x4 fence posts measure 3.5\" x 3.5\" actual, 2x4 rails measure 1.5\" x 3.5\", and 6\" pickets run 5.5\" wide. Get exact takeoff math and run our fence calculator.",
+  "excerpt": "Lumberyard nominal callouts never match tape-measure reality, and building a fence off 4-inch or 6-inch assumptions breaks your post spacing and picket count fast. Here is the exact nominal-to-actual dimension table and takeoff math US fence builders use on every residential layout.",
+  "quickAnswer": "The actual size of a 4x4 fence post is 3.5 inches by 3.5 inches (after kiln-drying and S4S planing), while a 6x6 gate post measures 5.5 inches by 5.5 inches. Standard 2x4 horizontal rails measure 1.5 inches by 3.5 inches, and a nominal 1x6 dog-ear cedar or treated pine picket is 5.5 inches wide—meaning 100 linear feet (LF) requires 219 pickets at $3.45 each ($755.55) rather than 200.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up photorealistic photograph of a yellow contractor tape measure stretched across the top end grain of a pressure-treated 4x4 fence post showing 3.5 inches next to a 2x4 rail and cedar picket in a sunlit American suburban backyard, shallow depth of field, natural morning light, zero text overlays",
+    "alt": "Tape measure checking the actual 3.5-inch width of a nominal 4x4 pressure-treated fence post"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Nominal Lumber Dimensions Differ From Actual Tape Measurements"
+    },
+    {
+      "type": "p",
+      "text": "When a sawmill cuts rough green timber, a 4x4 starts near 4 inches by 4 inches. Once that timber is kiln-dried and surfaced on four sides (S4S) to smooth out mill marks and standardize framing tolerances, 1/2 inch of material is lost on dimensions from 2 to 6 inches—and 3/4 inch on boards 8 inches and wider. Pressure-treated Southern Yellow Pine (SYP) posts can swell slightly by 1/16 to 1/8 inch right off the wet pallet, then shrink back to 3.5 inches as they dry in the yard."
+    },
+    {
+      "type": "p",
+      "text": "If you lay out post centers or order steel brackets using nominal numbers instead of actual dimensions, two expensive failures happen on site. First, a 4-inch post saddle or cap will rattle loosely around a 3.5-inch post, trapping rainwater and accelerating rot. Second, estimating 1x6 pickets at 6.0 inches wide under-orders your lumber by roughly 9%, leaving you 18 to 20 pickets short on a typical 100-LF backyard run."
+    },
+    {
+      "type": "table",
+      "caption": "Nominal vs. Actual US Fence Lumber Dimensions & Unit Pricing Benchmarks",
+      "headers": [
+        "Lumber Member",
+        "Nominal Callout",
+        "Actual Dressed Size",
+        "Takeoff / Bracket Impact",
+        "Benchmark Unit Cost"
+      ],
+      "rows": [
+        [
+          "Line Post (Wood)",
+          "4x4 x 8 ft",
+          "3.5\" x 3.5\" x 96\"",
+          "Requires 3.5\" post cap & 10.5\"–12\" hole",
+          "$17.50 / post"
+        ],
+        [
+          "Gate / Corner Post",
+          "6x6 x 8 ft or 10 ft",
+          "5.5\" x 5.5\" x 96\"–120\"",
+          "Requires 5.5\" standoff anchor & 16\"+ hole",
+          "$38.00–$52.00 / post"
+        ],
+        [
+          "Horizontal Rail",
+          "2x4 x 8 ft",
+          "1.5\" x 3.5\" x 96\"",
+          "Fits 1.5\" x 3.5\" saddle or PGT pipe tie",
+          "$6.80 / rail"
+        ],
+        [
+          "Privacy Picket",
+          "1x6 x 6 ft",
+          "5/8\"–3/4\" x 5.5\" x 72\"",
+          "2.18 pickets per LF (219 per 100 LF)",
+          "$3.45 / cedar picket"
+        ],
+        [
+          "Cap / Trim Board",
+          "1x4 or 2x6",
+          "0.75\"x3.5\" / 1.5\"x5.5\"",
+          "Top cap overhang protects picket end grain",
+          "$5.20–$11.50 / 8 ft"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Actual 3.5-Inch Posts and 5.5-Inch Pickets Change Your Takeoff Math"
+    },
+    {
+      "type": "p",
+      "text": "Every fence takeoff starts with linear feet (LF) converted to inches: 100 LF equals 1,200 inches. Divide 1,200 inches by the actual 5.5-inch width of a dog-ear cedar or pine picket and you get 218.18 pickets—rounded up to 219 pickets before adding a 5% cull allowance for knots, splits, or end cuts (230 pickets total). At the $3.45 cedar picket benchmark, that 5.5-inch actual width adds $65.55 in picket cost per 100 LF compared to a mistaken 6-inch calculation."
+    },
+    {
+      "type": "p",
+      "text": "For horizontal framing, a standard 8-foot bay spans 96 inches center-to-center (O.C.) between 4x4 posts. Because each 4x4 post actually measures 3.5 inches wide, the clear daylight opening between post faces is 92.5 inches—leaving 3.5 inches of bearing if you toe-nail rails, or 1.75 inches on each post face if you butt rails flush at the centerline. Using Simpson Strong-Tie PGT2E-R pipe-to-rail ties on 2-3/8-inch OD steel posts or 16-gauge 2x4 saddle brackets on wood posts eliminates toe-nail splitting right at the 1.5-inch rail end."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Rough-Sawn Cedar Exception: Check Before Ordering Brackets",
+      "text": "Full-dimension rough-sawn Western Red Cedar posts ordered from specialty yards can measure a true 4.0\" x 4.0\" or 3.75\" x 3.75\" instead of 3.5\" x 3.5\". Always measure one post from your actual lumber drop before buying post caps, saddle brackets, or gate hinge straps."
+    },
+    {
+      "type": "h2",
+      "text": "Concrete Hole Sizing and 80-lb Bag Math Around 3.5\" vs. 5.5\" Posts"
+    },
+    {
+      "type": "p",
+      "text": "The standard US residential 3x hole-diameter rule sizes the auger bit to three times the actual post width: 3 × 3.5\" = 10.5 inches (so builders use a 10-inch or 12-inch auger for 4x4 line posts) and 3 × 5.5\" = 16.5 inches (16-inch or 18-inch hole for 6x6 gate posts). At a 30-inch burial depth, a 10-inch hole holds 1.36 cubic feet of volume, minus 0.21 cubic feet displaced by the 3.5\" x 3.5\" post, leaving 1.15 cubic feet of concrete—which takes 2.0 bags of 80-lb concrete ($7.25/bag = $14.50 per post). Upgrading to a 12-inch hole takes 3.0 bags ($21.75 per post)."
+    },
+    {
+      "type": "h2",
+      "text": "Matching Brackets, Steel Pipe Posts, and Gate Hardware to Actual Sizes"
+    },
+    {
+      "type": "p",
+      "text": "Many US contractors now swap wood 4x4 posts for 2-3/8-inch OD Schedule 40 galvanized steel pipe posts to avoid ground-line rot, then attach standard 1.5\" x 3.5\" 2x4 wood rails. In that hybrid build, pipe-to-rail brackets clamp directly onto the 2-3/8-inch pipe and cradle the 1.5-inch rail thickness without any custom notching. On all-wood fences, hidden 16-gauge steel saddle brackets support 2x4 stringers cleanly on racked slopes where mitered toe-nails would pull out."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Simpson Strong-Tie PGT2E-R Steel Pipe-to-2x4 Rail Ties (20-Pack): 12-gauge ZMAX galvanized brackets built for 2-3/8\" OD steel posts and nominal 2x4 rails using self-tapping bolts.",
+        "Hidden Galvanized & Black Steel 2x4 Rail Saddle Brackets (24-Pack): 16-gauge coated steel saddles sized for exact 1.5\" x 3.5\" dressed 2x4 rails on flat or racked bays.",
+        "Galvanized or Black Chain-Link Terminal Post Hardware Kit: Pressed-steel tension bands, brace bands, and dome caps sized for 2-3/8\" terminal posts and 1-3/8\" top rails."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Field Verification Before Digging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call 811 and mark property pins",
+          "text": "Submit an 811 utility locate ticket 2 to 3 business days before digging and confirm lot corners so your actual 3.5-inch post faces stay inside your setback."
+        },
+        {
+          "name": "Measure actual post and picket widths",
+          "text": "Pull a tape across 5 random posts and 5 pickets from the delivered stack to confirm 3.5\" posts and 5.5\" (or 5.375\" dry) pickets."
+        },
+        {
+          "name": "Set string line to outer post face, not center",
+          "text": "Pull mason's twine along the finished picket side of the fence; aligning the 3.5-inch post faces to the line keeps rails flush even if one post is 1/8 inch oversized."
+        },
+        {
+          "name": "Size gate openings for actual frame clearance",
+          "text": "For a 48-inch walk gate between 6x6 posts, set the clear inside distance at 48 inches (53.5 inches center-to-center) so hinges and latch gaps fit without trimming pickets."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact yard length, post spacing, and 5.5-inch picket width into our Material & Post Takeoff Calculator to generate a complete lumber, concrete bag, and hardware shopping list in seconds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is a 4x4 fence post only 3.5 inches by 3.5 inches?",
+      "a": "Under US softwood lumber standards, 4x4 is the rough-cut green dimension before kiln-drying and four-sided planing (S4S). Drying shrinkage and planing remove 1/4 inch from each face, leaving a uniform 3.5\" x 3.5\" finished post."
+    },
+    {
+      "q": "How many 5.5-inch pickets do I need per 8-foot fence section?",
+      "a": "An 8-foot section is 96 inches long. Dividing 96 by 5.5 inches equals 17.45 pickets, so plan on 18 pickets per 8-foot bay (or 2.18 pickets per linear foot) plus 5% extra for end cuts and warped boards."
+    },
+    {
+      "q": "Should I measure 8-foot post spacing center-to-center or inside-to-inside?",
+      "a": "Always lay out 8-foot (96-inch) post spacing center-to-center. Because standard 2x4 rails are 96 inches long, center-to-center layout lets each rail span from the center of one 3.5-inch post to the center of the next with zero waste."
+    },
+    {
+      "q": "What auger size should I use for an actual 3.5-inch 4x4 post?",
+      "a": "Use a 10-inch or 12-inch auger bit. Following the 3x rule (3 × 3.5\" = 10.5\"), a 10-inch or 12-inch hole gives at least 3.25 to 4.25 inches of concrete collar around every side of the post and resists frost heave."
+    }
+  ],
+  "amazonProductIds": [
+    "simpson-pgt-steel-post-to-2x4-rail-ties-20pk",
+    "fence-rail-saddle-brackets-2x4-24pk",
+    "chain-link-tension-brace-bands-hardware-kit"
+  ],
+  "related": [
+    "/fence-post-concrete-and-takeoff-math/",
+    "/fence-material-and-post-calculator/",
+    "/fence-post-concrete-and-takeoff-math/mixing-concrete-water-ratio-for-fence-posts/",
+    "/fence-post-concrete-and-takeoff-math/corner-post-concrete-footing-size-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-gate-closer-springs-and-hydraulic-dampers/"
+  ]
+}

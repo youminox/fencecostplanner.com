@@ -1,0 +1,177 @@
+{
+  "slug": "should-contractor-include-811-and-permits",
+  "pillar": "diy-vs-professional-fence-installation-costs",
+  "path": "/diy-vs-professional-fence-installation-costs/should-contractor-include-811-and-permits/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "do fence contractors pull permits",
+  "title": "Who Pulls Permits & Calls 811? Homeowner vs. Contractor Responsibility",
+  "seoTitle": "Do Fence Contractors Pull Permits & Call 811? Cost Breakdown",
+  "metaDescription": "Do fence contractors pull permits? Expect a $125 permit allowance plus $650 survey fees if pins are missing. See 811 rules, HOA delays & run our fence calculator.",
+  "excerpt": "In most US municipalities, licensed fence contractors handle the city building permit and 811 utility locate ticket as part of a turnkey contract, though permit fees ($75–$250) and HOA architectural approvals often remain homeowner-funded. Clarifying who pulls what before digging prevents $500+ stop-work fines and severed fiber or gas lines.",
+  "quickAnswer": "Reputable fence contractors typically pull the municipal building permit (adding a $125 average permit allowance) and submit the free 811 'Call Before You Dig' utility locate ticket 2 to 3 business days before augering. However, homeowners are almost always responsible for HOA architectural review submissions and paying the $650 average boundary survey if property corner pins cannot be located.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime scene of a suburban US front and side yard with yellow and orange 811 utility locate paint marks and small colored flags along a property line next to wooden layout stakes and string line, bright overcast natural light, 35mm DSLR, zero text or logos.",
+    "alt": "Colored 811 utility locate flags and layout string line along a suburban residential property boundary"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "811 Utility Locates vs. Municipal Fence Permits: Two Separate Steps"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners frequently lump 'calling 811' and 'pulling a fence permit' into the same bucket, but they are completely separate legal processes. Calling 811 (free nationwide across all 50 states) dispatches public utility locators to spray-paint and flag buried gas, electric, fiber-optic, and water mains—typically requiring 48 to 72 business hours of lead time."
+    },
+    {
+      "type": "p",
+      "text": "A municipal building or zoning permit, by contrast, verifies that your fence height (commonly capped at 6 feet in backyards and 3 to 4 feet in front yards), corner-lot sight-triangle setbacks, and IRC pool-barrier gate latches comply with city code. Budget a standard $125 permit allowance on pro quotes, though major metros can run $50 to $250 depending on whether a zoning inspection is required."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "811 Does NOT Mark Private Backyard Lines",
+      "text": "Public 811 locators stop at the utility meter. They will NOT flag private sprinkler zones, low-voltage landscape wiring, backyard pool heaters, septic lateral fields, or propane lines to a detached garage. Mark those yourself with white paint before the crew or auger arrives."
+    },
+    {
+      "type": "h2",
+      "text": "Who Handles Each Pre-Dig Task—and What It Costs"
+    },
+    {
+      "type": "p",
+      "text": "Whether you hire a full-service fencing crew or manage a DIY build, someone has to own each compliance step. Here is how responsibility and fees typically break down on US residential jobs."
+    },
+    {
+      "type": "table",
+      "caption": "Homeowner vs. Fence Contractor Pre-Installation Responsibility Matrix",
+      "headers": [
+        "Compliance Task",
+        "Typical Pro Contract Owner",
+        "DIY Owner",
+        "Standard Allowance / Fee"
+      ],
+      "rows": [
+        [
+          "811 Public Utility Locate Ticket",
+          "Contractor (must match excavator name)",
+          "Homeowner (48–72 hrs prior)",
+          "$0 (Free nationwide)"
+        ],
+        [
+          "City / County Fence Permit",
+          "Contractor pulls; billed to client",
+          "Homeowner at city portal",
+          "$125 avg ($50–$250)"
+        ],
+        [
+          "HOA Architectural Review (ARC)",
+          "Homeowner submits (pro supplies plat/specs)",
+          "Homeowner submits",
+          "$0–$75 HOA review fee"
+        ],
+        [
+          "Licensed Boundary Survey",
+          "Homeowner hires third-party surveyor",
+          "Homeowner",
+          "$650 avg ($450–$950)"
+        ],
+        [
+          "Private Sprinkler / Pool Line Marking",
+          "Homeowner flags before crew arrival",
+          "Homeowner",
+          "$0 (flags cost ~$12)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the Excavator Must Hold the 811 Ticket"
+    },
+    {
+      "type": "p",
+      "text": "If you hire a fence contractor, never let them talk you into calling 811 under your own name to 'save time.' In most US states, the legal excavator—the company operating the gas or hydraulic post-hole auger—must have the active 811 ticket in their business name. If your homeowner-pulled ticket is used and the crew strikes a buried gas line or fiber trunk, utility damage claims ($1,500 to $15,000+) can fall back on the ticket holder."
+    },
+    {
+      "type": "p",
+      "text": "When utilities are marked within 18 to 24 inches of your planned fence line, pros switch from power augers to hand-digging with insulated fiberglass clamshell diggers. If utility congestion or concrete easements make digging impossible along a short utility run—such as screening an AC condenser or trash enclosure—freestanding no-dig white vinyl privacy screen panels anchored with driven pipe stakes install in 45 to 90 minutes without deep excavation."
+    },
+    {
+      "type": "h2",
+      "text": "Surveys, Setbacks, and When No-Dig Alternatives Save Money"
+    },
+    {
+      "type": "p",
+      "text": "No reputable contractor will guess your property line from a neighbor's existing fence or a rough GIS parcel map. If your iron rebar corner pins are buried or missing, a licensed land survey adds a $650 average allowance to your project budget—far cheaper than tearing out 120 LF of new cedar fence ($4.50/LF tear-out plus wasted posts) after a neighbor's survey proves you encroached 14 inches."
+    },
+    {
+      "type": "p",
+      "text": "For homeowners renting or waiting on HOA approval for a full perimeter build, temporary or non-invasive privacy upgrades avoid permit triggers altogether. On an existing chain-link boundary fence, a 6ft x 50ft 170-GSM HDPE privacy screen installs with zip ties in 30 minutes for instant visual blockage, while bottom-locking UV-inhibited HDPE chain-link privacy slats slide into 2-inch diamond mesh in 10 LF boxes without altering post footings or property lines."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Request a copy of the city permit number and 811 confirmation ticket before any post hole is augered.",
+        "Check if your city exempts 'like-for-like' fence replacements; many waive permits if posts stay in the exact same footprint, while others require permits for any work over 4 feet tall.",
+        "Submit HOA ARC forms 3 to 6 weeks ahead—boards often meet once a month and require exact stain color, picket height, and 'finished side out' orientation."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Pre-Dig Checklist for Contractors and DIYers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate iron property pins or order a survey",
+          "text": "Use a metal detector at lot corners to find existing rebar pins; if missing, budget $650 for a licensed boundary survey before setting string lines."
+        },
+        {
+          "name": "Submit HOA and municipal permit applications",
+          "text": "Attach your plat map with marked fence lines, gate widths, and height specs; allow $125 for permit fees and 1–4 weeks for sign-off."
+        },
+        {
+          "name": "Call 811 and mark private yard lines",
+          "text": "Ensure the actual digger (you or your contractor) opens the 811 ticket 3 business days ahead, and flag private irrigation heads and low-voltage wires separately."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Factoring in a $125 permit allowance, $650 survey, or $4.50/LF tear-out? Plug your exact project numbers into our Fence Cost Calculator to see your true turnkey vs. DIY budget."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a fence contractor build without a permit if I sign a waiver?",
+      "a": "Some contractors will offer to skip the permit to speed up scheduling, but doing so shifts all legal risk onto the homeowner. If a neighbor complains or a city code inspector spots the new fence, the city can issue a stop-work order, double permit penalty fees, or force you to tear down sections violating height or setback rules."
+    },
+    {
+      "q": "How long is an 811 utility locate ticket valid?",
+      "a": "Depending on your state, an 811 locate ticket remains active for 10 to 30 calendar days once utilities mark the yard. If rain delays your fence build and paint marks fade or wash away before digging, you must call 811 for a free refresh ticket before resuming excavation."
+    },
+    {
+      "q": "Do I need a permit to replace an old fence in the exact same spot?",
+      "a": "It depends on your municipality. Roughly half of US cities exempt like-for-like fence repairs or replacements under 6 feet if you reuse the exact alignment, while others require a permit anytime new posts are set in concrete—especially on corner lots or around swimming pools."
+    },
+    {
+      "q": "What if my neighbor refuses to let me put fence posts on the property line?",
+      "a": "Unless local code or an HOA mandates shared boundary fencing, you can always set your fence 2 to 6 inches inside your own property line. Keeping the concrete footings entirely on your side avoids encroachment disputes and gives you full control over style and maintenance."
+    }
+  ],
+  "amazonProductIds": [
+    "no-dig-vinyl-ac-trash-privacy-screen",
+    "hdpe-6ft-50ft-fence-privacy-screen",
+    "black-pvc-chain-link-privacy-slats"
+  ],
+  "related": [
+    "/diy-vs-professional-fence-installation-costs/",
+    "/fence-cost-calculator/",
+    "/diy-vs-professional-fence-installation-costs/hoa-shared-fence-cost-negotiation-guide/",
+    "/diy-vs-professional-fence-installation-costs/diy-vs-pro-fence-installation-savings-math/",
+    "/gate-hardware-latches-hinges-and-openers/best-solar-panel-kits-for-gate-openers/"
+  ]
+}
