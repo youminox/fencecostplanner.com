@@ -4,7 +4,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 
 export const metadata: Metadata = {
   title: "Contact | FenceCostPlanner.com",
-  description: "Contact FenceCostPlanner.com publisher Carlos Lingan Borja at info@charlielingan.com.",
+  description: "Contact FenceCostPlanner.com publisher Carlos Eden Lingan Borja at info@charlielingan.com.",
   alternates: { canonical: `${SITE_URL}/contact/` },
 };
 

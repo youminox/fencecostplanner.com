@@ -4,7 +4,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 
 export const metadata: Metadata = {
   title: "Privacy Policy | FenceCostPlanner.com",
-  description: "Privacy Policy for FenceCostPlanner.com operated by Carlos Lingan Borja.",
+  description: "Privacy Policy for FenceCostPlanner.com operated by Carlos Eden Lingan Borja.",
   alternates: { canonical: `${SITE_URL}/privacy-policy/` },
 };
 

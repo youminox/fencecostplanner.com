@@ -84,6 +84,7 @@ export default function Footer() {
             Policies & Transparency
           </p>
           <ul className="mt-3 space-y-2 text-sm">
+            <li><Link href="/carlos-eden-lingan-borja/" className="hover:text-[#34d399]">Site Owner & Publisher</Link></li>
             <li><Link href="/about/" className="hover:text-[#34d399]">About Us</Link></li>
             <li><Link href="/contact/" className="hover:text-[#34d399]">Contact</Link></li>
             <li><Link href="/editorial-policy/" className="hover:text-[#34d399]">Editorial Policy</Link></li>
@@ -97,8 +98,15 @@ export default function Footer() {
 
       <div className="wrap mt-10 border-t border-white/10 pt-6 text-xs text-white/55 space-y-2">
         <p>{AFFILIATE_DISCLOSURE}</p>
+        <p className="text-white/80">
+          This website is owned by{" "}
+          <Link href="/carlos-eden-lingan-borja/" className="font-semibold text-[#34d399] underline decoration-[#34d399]/50 underline-offset-2 hover:text-white">
+            CARLOS EDEN LINGAN BORJA
+          </Link>
+          .
+        </p>
         <p>
-          © {new Date().getFullYear()} FenceCostPlanner.com — Owned and operated by {LEGAL_OWNER}, domiciled in {LEGAL_LOCATION} · {LEGAL_EMAIL}. All fence cost estimates are informational US benchmarks.
+          © {new Date().getFullYear()} FenceCostPlanner.com · Domiciled in {LEGAL_LOCATION} · {LEGAL_EMAIL}. All fence cost estimates are informational US benchmarks.
         </p>
       </div>
     </footer>

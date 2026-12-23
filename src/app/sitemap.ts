@@ -32,6 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     push(e.path, e.isPillar ? 0.9 : e.isTransactional ? 0.85 : 0.8, "monthly");
   }
 
+  push("/carlos-eden-lingan-borja/", 0.6, "monthly");
+
   for (const leg of [
     "/about/",
     "/contact/",

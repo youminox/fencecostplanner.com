@@ -18,11 +18,12 @@ export default function HtmlSitemapPage() {
       subtitle="Every interactive fence calculator, 13 category hubs, 500 cost guides, and 300 Amazon US fencing product guides."
       path="/html-sitemap/"
     >
-      <h2>Interactive Calculators</h2>
+      <h2>Interactive Calculators & Publisher Info</h2>
       <ul>
         <li><Link href="/fence-cost-calculator/">Installed vs. DIY Fence Cost Calculator</Link></li>
         <li><Link href="/fence-material-and-post-calculator/">Fence Post, Concrete & Material Takeoff Calculator</Link></li>
         <li><Link href="/wood-vs-vinyl-fence-lifespan-calculator/">20-Year Wood vs. Vinyl Lifespan Calculator</Link></li>
+        <li><Link href="/carlos-eden-lingan-borja/">Official Website Owner: CARLOS EDEN LINGAN BORJA</Link></li>
       </ul>
 
       {cats.map((c) => {
